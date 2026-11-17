@@ -1,0 +1,44 @@
+wersja pilot.py: 2.6
+
+kroki (etap, powt, stan, s, rytm):
+  tlo_start 1 PUSTKA 120 None
+  r1_stoj 0 STOJ_G 30 None
+  r1_reka 1 GA_REKA 6 (6, ['PODNIES_REKE'], 1, True)
+  r1_noga 1 GA_NOGA 6 (6, ['PODNIES_NOGE'], 1, True)
+  r1_noga 1 GA_NOGA 6 (6, ['PODNIES_NOGE'], 2, True)
+  r1_noga 1 GA_NOGA 6 (6, ['PODNIES_NOGE'], 3, True)
+  r1_reka 1 GA_REKA 6 (6, ['PODNIES_REKE'], 2, True)
+  r1_reka 1 GA_REKA 6 (6, ['PODNIES_REKE'], 3, True)
+  r1_reka 1 GA_REKA 6 (6, ['PODNIES_REKE'], 4, True)
+  r1_noga 1 GA_NOGA 6 (6, ['PODNIES_NOGE'], 4, True)
+  r1_reka 1 GA_REKA 6 (6, ['PODNIES_REKE'], 5, True)
+  r1_noga 1 GA_NOGA 6 (6, ['PODNIES_NOGE'], 5, True)
+  r1_reka 1 GA_REKA 6 (6, ['PODNIES_REKE'], 6, True)
+  r1_noga 1 GA_NOGA 6 (6, ['PODNIES_NOGE'], 6, True)
+  r1_reka 1 GA_REKA 6 (6, ['PODNIES_REKE'], 7, True)
+  r1_noga 1 GA_NOGA 6 (6, ['PODNIES_NOGE'], 7, True)
+  r1_noga 1 GA_NOGA 6 (6, ['PODNIES_NOGE'], 8, True)
+  r1_noga 1 GA_NOGA 6 (6, ['PODNIES_NOGE'], 9, True)
+  r1_reka 1 GA_REKA 6 (6, ['PODNIES_REKE'], 8, True)
+  r1_reka 1 GA_REKA 6 (6, ['PODNIES_REKE'], 9, True)
+  r1_reka 1 GA_REKA 6 (6, ['PODNIES_REKE'], 10, True)
+  r1_noga 1 GA_NOGA 6 (6, ['PODNIES_NOGE'], 10, True)
+  r1_noga 1 GA_NOGA 6 (6, ['PODNIES_NOGE'], 11, True)
+  r1_reka 1 GA_REKA 6 (6, ['PODNIES_REKE'], 11, True)
+  r1_noga 1 GA_NOGA 6 (6, ['PODNIES_NOGE'], 12, True)
+  r1_reka 1 GA_REKA 6 (6, ['PODNIES_REKE'], 12, True)
+  r1_noga 1 GA_NOGA 6 (6, ['PODNIES_NOGE'], 13, True)
+  r1_reka 1 GA_REKA 6 (6, ['PODNIES_REKE'], 13, True)
+  r1_reka 1 GA_REKA 6 (6, ['PODNIES_REKE'], 14, True)
+  r1_noga 1 GA_NOGA 6 (6, ['PODNIES_NOGE'], 14, True)
+  r1_reka 1 GA_REKA 6 (6, ['PODNIES_REKE'], 15, True)
+  r1_noga 1 GA_NOGA 6 (6, ['PODNIES_NOGE'], 15, True)
+  r1_stoj 1 STOJ_G 30 None
+  tlo_koniec 1 PUSTKA 120 None
+
+opisy stanow:
+  r1_noga      GA_NOGA        Na sygnal: PODNIES prawe kolano do pasa i opusc
+  r1_reka      GA_REKA        Na sygnal: PODNIES prawa reke bokiem nad glowe i opusc
+  r1_stoj      STOJ_G         STOJ na osi 1,0 m PRZODEM do anten, rece wzdluz ciala, nieruchomo
+  tlo_koniec   PUSTKA         STOJ 1 m ZA statywem, nieruchomo (wszyscy)
+  tlo_start    PUSTKA         STOJ 1 m ZA statywem, nieruchomo (wszyscy)

@@ -1,0 +1,20 @@
+wersja pilot.py: 2.6
+
+kroki (etap, powt, stan, s, rytm):
+  tlo_start 1 PUSTKA 300 None
+  ustaw 1 STOJ_OD 30 None
+  oddech8 1 OD8S 90 (8, ['WDECH', 'WYDECH'])
+  oddech10 1 OD10S 90 (10, ['WDECH', 'WYDECH'])
+  obecnosc 1 OD_SWOB 90 None
+  oddech8 2 OD8S 90 (8, ['WDECH', 'WYDECH'])
+  obecnosc 2 OD_SWOB 90 None
+  oddech10 2 OD10S 90 (10, ['WDECH', 'WYDECH'])
+  tlo_koniec 1 PUSTKA 300 None
+
+opisy stanow:
+  obecnosc     OD_SWOB        STOJ bez ruchu 40 cm przed antenami, oddychaj NATURALNIE, nie licz i nie sluchaj sygnalow (brak rytmu)
+  oddech10     OD10S          STOJ bez ruchu, oddychaj spokojnie i plytko: WDECH 5 s / WYDECH 5 s
+  oddech8      OD8S           STOJ bez ruchu, oddychaj spokojnie i plytko: WDECH 4 s / WYDECH 4 s
+  tlo_koniec   PUSTKA         STOJ 4,0 m od statywu, po stronie PRZECIWNEJ do osi, nieruchomo (wszyscy)
+  tlo_start    PUSTKA         STOJ 4,0 m od statywu, po stronie PRZECIWNEJ do osi, nieruchomo (wszyscy)
+  ustaw        STOJ_OD        STAN na tasmie 40 cm przed antenami, na osi, przodem do nich, rece wzdluz ciala

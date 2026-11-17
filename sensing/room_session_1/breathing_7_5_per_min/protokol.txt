@@ -1,0 +1,11 @@
+kroki (etap, powt, stan, s, rytm):
+  tlo_start 1 PUSTKA 90 None
+  ustaw 1 STOJ_OD 30 None
+  oddech 1 OD8S 896 (8, ['WDECH', 'WYDECH'])
+  tlo_koniec 1 PUSTKA 90 None
+
+opisy stanow:
+  oddech       OD8S           STOJ bez ruchu, oddychaj spokojnie i plytko: WDECH 4 s / WYDECH 4 s
+  tlo_koniec   PUSTKA         STOJ 1 m ZA statywem, nieruchomo (wszyscy)
+  tlo_start    PUSTKA         STOJ 1 m ZA statywem, nieruchomo (wszyscy)
+  ustaw        STOJ_OD        STAN na tasmie 40 cm przed antenami, na osi, przodem do nich, rece wzdluz ciala

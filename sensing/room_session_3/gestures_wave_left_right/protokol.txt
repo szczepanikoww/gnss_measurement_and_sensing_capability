@@ -1,0 +1,44 @@
+wersja pilot.py: 2.6
+
+kroki (etap, powt, stan, s, rytm):
+  tlo_start 1 PUSTKA 120 None
+  r1_stoj 0 STOJ_G 30 None
+  r1_prawa 1 GA_PRAWA 6 (6, ['MACHNIJ_PRAWA'], 1, True)
+  r1_prawa 1 GA_PRAWA 6 (6, ['MACHNIJ_PRAWA'], 2, True)
+  r1_lewa 1 GA_LEWA 6 (6, ['MACHNIJ_LEWA'], 1, True)
+  r1_lewa 1 GA_LEWA 6 (6, ['MACHNIJ_LEWA'], 2, True)
+  r1_lewa 1 GA_LEWA 6 (6, ['MACHNIJ_LEWA'], 3, True)
+  r1_prawa 1 GA_PRAWA 6 (6, ['MACHNIJ_PRAWA'], 3, True)
+  r1_lewa 1 GA_LEWA 6 (6, ['MACHNIJ_LEWA'], 4, True)
+  r1_prawa 1 GA_PRAWA 6 (6, ['MACHNIJ_PRAWA'], 4, True)
+  r1_prawa 1 GA_PRAWA 6 (6, ['MACHNIJ_PRAWA'], 5, True)
+  r1_lewa 1 GA_LEWA 6 (6, ['MACHNIJ_LEWA'], 5, True)
+  r1_prawa 1 GA_PRAWA 6 (6, ['MACHNIJ_PRAWA'], 6, True)
+  r1_lewa 1 GA_LEWA 6 (6, ['MACHNIJ_LEWA'], 6, True)
+  r1_lewa 1 GA_LEWA 6 (6, ['MACHNIJ_LEWA'], 7, True)
+  r1_lewa 1 GA_LEWA 6 (6, ['MACHNIJ_LEWA'], 8, True)
+  r1_prawa 1 GA_PRAWA 6 (6, ['MACHNIJ_PRAWA'], 7, True)
+  r1_prawa 1 GA_PRAWA 6 (6, ['MACHNIJ_PRAWA'], 8, True)
+  r1_lewa 1 GA_LEWA 6 (6, ['MACHNIJ_LEWA'], 9, True)
+  r1_lewa 1 GA_LEWA 6 (6, ['MACHNIJ_LEWA'], 10, True)
+  r1_lewa 1 GA_LEWA 6 (6, ['MACHNIJ_LEWA'], 11, True)
+  r1_prawa 1 GA_PRAWA 6 (6, ['MACHNIJ_PRAWA'], 9, True)
+  r1_prawa 1 GA_PRAWA 6 (6, ['MACHNIJ_PRAWA'], 10, True)
+  r1_prawa 1 GA_PRAWA 6 (6, ['MACHNIJ_PRAWA'], 11, True)
+  r1_lewa 1 GA_LEWA 6 (6, ['MACHNIJ_LEWA'], 12, True)
+  r1_prawa 1 GA_PRAWA 6 (6, ['MACHNIJ_PRAWA'], 12, True)
+  r1_lewa 1 GA_LEWA 6 (6, ['MACHNIJ_LEWA'], 13, True)
+  r1_lewa 1 GA_LEWA 6 (6, ['MACHNIJ_LEWA'], 14, True)
+  r1_lewa 1 GA_LEWA 6 (6, ['MACHNIJ_LEWA'], 15, True)
+  r1_prawa 1 GA_PRAWA 6 (6, ['MACHNIJ_PRAWA'], 13, True)
+  r1_prawa 1 GA_PRAWA 6 (6, ['MACHNIJ_PRAWA'], 14, True)
+  r1_prawa 1 GA_PRAWA 6 (6, ['MACHNIJ_PRAWA'], 15, True)
+  r1_stoj 1 STOJ_G 30 None
+  tlo_koniec 1 PUSTKA 120 None
+
+opisy stanow:
+  r1_lewa      GA_LEWA        Na sygnal: MACHNIJ raz LEWA reka (prosta, przod-tyl), potem bez ruchu
+  r1_prawa     GA_PRAWA       Na sygnal: MACHNIJ raz PRAWA reka (prosta, przod-tyl), potem bez ruchu
+  r1_stoj      STOJ_G         STOJ na osi 1,0 m PRZODEM do anten, rece wzdluz ciala, nieruchomo
+  tlo_koniec   PUSTKA         STOJ 1 m ZA statywem, nieruchomo (wszyscy)
+  tlo_start    PUSTKA         STOJ 1 m ZA statywem, nieruchomo (wszyscy)

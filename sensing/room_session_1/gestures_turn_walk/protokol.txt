@@ -1,0 +1,24 @@
+kroki (etap, powt, stan, s, rytm):
+  tlo_start 1 PUSTKA 120 None
+  r1_obrot 0 STOJ_G 30 None
+  r1_obrot 1 GA_OBROT 300 (12, ['OBROT_W_LEWO', 'OBROT_W_PRAWO'])
+  r1_obrot 1 STOJ_G 30 None
+  r1_chodz 1 GA_CHODZ 400 (8, ['IDZ'])
+  r1_chodz 1 STOJ_G 30 None
+  r2_chodz 1 GA_CHODZ 400 (8, ['IDZ'])
+  r2_chodz 1 STOJ_G 30 None
+  r2_obrot 1 GA_OBROT 300 (12, ['OBROT_W_LEWO', 'OBROT_W_PRAWO'])
+  r2_obrot 1 STOJ_G 30 None
+  tlo_koniec 1 PUSTKA 120 None
+
+opisy stanow:
+  r1_chodz     GA_CHODZ       Na sygnal: 2 kroki w LEWO wzdluz okna i 2 kroki z powrotem na znacznik
+  r1_chodz     STOJ_G         STOJ na osi 1,0 m PRZODEM do anten, rece wzdluz ciala, nieruchomo
+  r1_obrot     GA_OBROT       Na sygnal: OBROC sie o 360 st. w miejscu (kierunek jak na ekranie)
+  r1_obrot     STOJ_G         STOJ na osi 1,0 m PRZODEM do anten, rece wzdluz ciala, nieruchomo
+  r2_chodz     GA_CHODZ       Na sygnal: 2 kroki w LEWO wzdluz okna i 2 kroki z powrotem na znacznik
+  r2_chodz     STOJ_G         STOJ na osi 1,0 m PRZODEM do anten, rece wzdluz ciala, nieruchomo
+  r2_obrot     GA_OBROT       Na sygnal: OBROC sie o 360 st. w miejscu (kierunek jak na ekranie)
+  r2_obrot     STOJ_G         STOJ na osi 1,0 m PRZODEM do anten, rece wzdluz ciala, nieruchomo
+  tlo_koniec   PUSTKA         STOJ 1 m ZA statywem, nieruchomo (wszyscy)
+  tlo_start    PUSTKA         STOJ 1 m ZA statywem, nieruchomo (wszyscy)

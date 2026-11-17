@@ -1,0 +1,24 @@
+kroki (etap, powt, stan, s, rytm):
+  tlo_start 1 PUSTKA 120 None
+  r1_lewa 0 STOJ_G 30 None
+  r1_lewa 1 GA_LEWA 300 (6, ['MACHNIJ_LEWA'])
+  r1_lewa 1 STOJ_G 30 None
+  r1_prawa 1 GA_PRAWA 300 (6, ['MACHNIJ_PRAWA'])
+  r1_prawa 1 STOJ_G 30 None
+  r2_prawa 1 GA_PRAWA 300 (6, ['MACHNIJ_PRAWA'])
+  r2_prawa 1 STOJ_G 30 None
+  r2_lewa 1 GA_LEWA 300 (6, ['MACHNIJ_LEWA'])
+  r2_lewa 1 STOJ_G 30 None
+  tlo_koniec 1 PUSTKA 120 None
+
+opisy stanow:
+  r1_lewa      GA_LEWA        Na sygnal: MACHNIJ raz LEWA reka (prosta, przod-tyl), potem bez ruchu
+  r1_lewa      STOJ_G         STOJ na osi 1,0 m PRZODEM do anten, rece wzdluz ciala, nieruchomo
+  r1_prawa     GA_PRAWA       Na sygnal: MACHNIJ raz PRAWA reka (prosta, przod-tyl), potem bez ruchu
+  r1_prawa     STOJ_G         STOJ na osi 1,0 m PRZODEM do anten, rece wzdluz ciala, nieruchomo
+  r2_lewa      GA_LEWA        Na sygnal: MACHNIJ raz LEWA reka (prosta, przod-tyl), potem bez ruchu
+  r2_lewa      STOJ_G         STOJ na osi 1,0 m PRZODEM do anten, rece wzdluz ciala, nieruchomo
+  r2_prawa     GA_PRAWA       Na sygnal: MACHNIJ raz PRAWA reka (prosta, przod-tyl), potem bez ruchu
+  r2_prawa     STOJ_G         STOJ na osi 1,0 m PRZODEM do anten, rece wzdluz ciala, nieruchomo
+  tlo_koniec   PUSTKA         STOJ 1 m ZA statywem, nieruchomo (wszyscy)
+  tlo_start    PUSTKA         STOJ 1 m ZA statywem, nieruchomo (wszyscy)

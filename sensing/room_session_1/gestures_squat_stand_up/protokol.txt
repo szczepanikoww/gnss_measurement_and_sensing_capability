@@ -1,0 +1,16 @@
+kroki (etap, powt, stan, s, rytm):
+  tlo_start 1 PUSTKA 120 None
+  r1_przysiad 0 STOJ_G 30 None
+  r1_przysiad 1 GA_PRZYSIAD 600 (12, ['KUCNIJ', 'WSTAN'])
+  r1_przysiad 1 STOJ_G 30 None
+  r2_przysiad 1 GA_PRZYSIAD 600 (12, ['KUCNIJ', 'WSTAN'])
+  r2_przysiad 1 STOJ_G 30 None
+  tlo_koniec 1 PUSTKA 120 None
+
+opisy stanow:
+  r1_przysiad  GA_PRZYSIAD    KUCNIJ = zejdz do przysiadu i zostan; WSTAN = wstan i stoj
+  r1_przysiad  STOJ_G         STOJ na osi 1,0 m PRZODEM do anten, rece wzdluz ciala, nieruchomo
+  r2_przysiad  GA_PRZYSIAD    KUCNIJ = zejdz do przysiadu i zostan; WSTAN = wstan i stoj
+  r2_przysiad  STOJ_G         STOJ na osi 1,0 m PRZODEM do anten, rece wzdluz ciala, nieruchomo
+  tlo_koniec   PUSTKA         STOJ 1 m ZA statywem, nieruchomo (wszyscy)
+  tlo_start    PUSTKA         STOJ 1 m ZA statywem, nieruchomo (wszyscy)
