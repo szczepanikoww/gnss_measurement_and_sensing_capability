@@ -1,0 +1,26 @@
+Positioning computed by the receiver (metody_finalne 1.1) - Pixel 8 Pro
+========================================================================
+
+LC29H: live RTK with ASG-EUPOS VRS corrections over NTRIP (rtk_watch.py). Pixel 8 Pro: position from the phone chipset. Horizontal error vs the reference (Krakow: ground truth; open sky: median of the live RTK Fix of the session).
+
+KEY NUMBERS
+-----------
+Horizontal error, 95% CI in brackets (H50 = median, H95 = 95th percentile):
+  Urban area  Pixel 8 Pro, chipset fix                                       n  17252  H50 2.713 m (2.355-3.035)  H95 24.66 m (20.94-27.18)  <10 cm 0.2%
+  Open sky    Pixel 8 Pro, chipset fix                                       n   3900  H50 1.017 m (0.853-1.167)  H95 2.15 m (1.85-2.26)  <10 cm 0.0%
+Krakow, both days vs ground truth (H50 / H95 [m]):
+  2026-10-05 fw_0510.pos          all  n  20285  H50 2.37  H95 6.24  <10 cm 0.2%
+  2026-10-06 fw_0610.pos          all  n  17252  H50 2.71  H95 24.71  <10 cm 0.2%
+
+FILES
+-----
+  c1_scatter_pixel.png
+  c1_cdf.png
+  accuracy_with_ci.csv  (2 rows) - Krakow 06.10 (urban) and open sky 03.10; 95% CI = block bootstrap (60 s blocks)
+  accuracy_krakow_both_days.csv  (2 rows) - Krakow 05.10 and 06.10 vs ground truth, robust statistics (stat_robust.txt, 13.10)
+
+SOURCES
+-------
+  rysunki_finalne/goal1/*.png (wszystkie_rysunki_v3.py)
+  rysunki_finalne/tables/t1_accuracy.csv
+  wyniki/cel1_dokladnosc/wykresy_p3/stat_robust.txt

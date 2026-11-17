@@ -1,0 +1,29 @@
+People counting - mean of 3 signals (metody_finalne 3.2, method 1) - LC29H
+========================================================================
+
+Delta C/N0 against the neighbouring rest periods, 3 signals chosen leave-one-out, threshold from 86 pseudo-events of the background (5% false alarms). Indoors 1/2/3 persons recorded in blocks, outdoors 1/2 persons in random order. Numbers from the project log (osoby_b.py 23.10, szybka_b2 24.10).
+
+KEY NUMBERS
+-----------
+  indoor 17.10 (session b, blocks)     N = 1: median -4.0 dB, detected 4/5, AUC 0.93
+  indoor 17.10 (session b, blocks)     N = 2: median -3.0 dB, detected 3/5, AUC 0.78
+  indoor 17.10 (session b, blocks)     N = 3: median -1.5 dB, detected 2/5, AUC 0.72
+  outdoor 24.10 (session b2, random)   N = 1: median -0.83 dB, detected 1/5, AUC 0.63
+  outdoor 24.10 (session b2, random)   N = 2: median -2.00 dB, detected 2/5, AUC 0.71
+  indoor 17.10   number of persons 1/2/3, nearest centroid, leave-one-out (confounded with time - blocks): 67% (p 0.012)
+  indoor 17.10   Spearman: response vs number of persons: +0.23 (p 0.42)
+  outdoor 24.10  1 vs 2 persons, nearest centroid, leave-one-out (chance 50%): 70% (7/10) (p 0.236)
+Conclusion: presence is visible, the number of persons is not.
+Figure raport_f2_osoby.png: indoor session b only, Polish labels (report of 23.10).
+
+FILES
+-----
+  raport_f2_osoby.png
+  detection_by_number_of_persons.csv  (5 rows)
+  number_of_persons_tests.csv  (3 rows)
+
+SOURCES
+-------
+  skrypty/analiza_1710/osoby_b.py, fig/f2_b_osoby.png
+  wyniki/2_zliczanie_osob/ogrod_2410/wynik_szybka_b2.txt
+  project log: log_postepu_wpis_2026-10-23_analiza_1710.md, log_postepu_wpis_2026-10-24_ogrod.md

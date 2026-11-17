@@ -1,0 +1,31 @@
+Single point positioning in RTKLIB (metody_finalne 1.2) - Pixel 8 Pro
+========================================================================
+
+rnx2rtkp single point, broadcast ephemerides, C/N0 masks 35 / 40 dB-Hz (spp_snr35/40.conf).
+
+KEY NUMBERS
+-----------
+Horizontal error, 95% CI in brackets (H50 = median, H95 = 95th percentile):
+  Urban area  Pixel 8 Pro, SPP in RTKLIB, C/N0 mask 35 dB-Hz                 n  17234  H50 49.613 m (46.327-51.403)  H95 68.03 m (66.01-70.71)  <10 cm 0.0%
+  Urban area  Pixel 8 Pro, SPP in RTKLIB, C/N0 mask 40 dB-Hz                 n  15308  H50 15.758 m (14.248-17.737)  H95 68.41 m (63.57-75.51)  <10 cm 0.0%
+  Open sky    Pixel 8 Pro, SPP in RTKLIB, C/N0 mask 35 dB-Hz                 n   3900  H50 3.654 m (3.428-3.930)  H95 7.93 m (7.30-8.72)  <10 cm 0.1%
+  Open sky    Pixel 8 Pro, SPP in RTKLIB, C/N0 mask 40 dB-Hz                 n   3900  H50 4.053 m (3.668-4.583)  H95 11.16 m (9.63-12.18)  <10 cm 0.1%
+Krakow, both days vs ground truth (H50 / H95 [m]):
+  2026-10-05 spp35_0510.pos       all  n  19386  H50 14.02  H95 67.93  <10 cm 0.0%
+  2026-10-05 spp40_0510.pos       all  n   9629  H50 15.54  H95 124.20  <10 cm 0.0%
+  2026-10-06 spp35_0610.pos       all  n  17234  H50 49.70  H95 68.14  <10 cm 0.0%
+  2026-10-06 spp40_0610.pos       all  n  15308  H50 15.77  H95 68.55  <10 cm 0.0%
+
+FILES
+-----
+  c1_scatter_pixel_rtklib_spp35.png
+  c1_scatter_pixel_rtklib_spp40.png
+  c1_cdf.png
+  accuracy_with_ci.csv  (4 rows) - Krakow 06.10 (urban) and open sky 03.10; 95% CI = block bootstrap (60 s blocks)
+  accuracy_krakow_both_days.csv  (4 rows) - Krakow 05.10 and 06.10 vs ground truth, robust statistics (stat_robust.txt, 13.10)
+
+SOURCES
+-------
+  rysunki_finalne/goal1/*.png (wszystkie_rysunki_v3.py)
+  rysunki_finalne/tables/t1_accuracy.csv
+  wyniki/cel1_dokladnosc/wykresy_p3/stat_robust.txt

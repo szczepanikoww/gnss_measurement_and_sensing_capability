@@ -1,0 +1,38 @@
+Signal attenuation indoors (metody_finalne 2.1) - LC29H
+========================================================================
+
+Series 03.10, building 1: outdoor reference and three places inside (room 1.2 m from the window, inner room 5 m from the window, basement). Attenuation = drop of C/N0 against the outdoor curve C/N0(elevation) of the same signal type; both receivers recorded at the same time.
+
+KEY NUMBERS
+-----------
+Median attenuation of all signals [dB] (25th-75th percentile), satellites per epoch:
+  room_1.2m_window_closed      15 dB (7 to 22)  satellites/epoch 32.5
+  room_1.2m_window_open        13 dB (7 to 22)  satellites/epoch 31.1
+  room_1.2m_control            16 dB (8 to 23)  satellites/epoch 29.0
+  inner_room_5m                 8 dB (0 to 25)  satellites/epoch 24.2
+  basement                     21 dB (12 to 26)  satellites/epoch 21.7
+Tracked satellites per epoch (mean):
+  outdoor_reference          observation in RINEX   40.02
+  room_1.2m_window_closed    observation in RINEX   32.51
+  inner_room_5m              observation in RINEX   24.21
+  basement                   observation in RINEX   21.68
+
+FILES
+-----
+  c2_attenuation_elevation_lc29h.png
+  c2_attenuation_signal_lc29h.png
+  c2_cn0_elevation_lc29h.png
+  c2_cn0_time_lc29h.png
+  c2_elevation_share_lc29h.png
+  c2_skyplot_lc29h.png
+  c2_attenuation.png
+  c2_tracked_satellites.png
+  c2_tracked_by_system.png
+  attenuation.csv  (48 rows) - per segment and signal; signal ALL = all signals together
+  tracked_satellites.csv  (4 rows) - satellites per 1 s epoch (GPS, Galileo, BeiDou, GLONASS)
+
+SOURCES
+-------
+  rysunki_finalne/goal2/*.png
+  dane/malina_0211/sesje/cel2_spp/tlumienie.csv (tlumienie_cel2.py)
+  rysunki_finalne/raport_rysunki.txt (step goal2_sats)

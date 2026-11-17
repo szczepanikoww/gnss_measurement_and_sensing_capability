@@ -1,0 +1,5 @@
+device,count,place,mean,median,min,max,GPS,Galileo,BeiDou,GLONASS
+LC29H,observation in RINEX,outdoor_reference,40.02,40,36,42,11.6,10.1,9.7,8.7
+LC29H,observation in RINEX,room_1.2m_window_closed,32.51,33,28,36,9.7,6.6,10.6,5.7
+LC29H,observation in RINEX,inner_room_5m,24.21,24,21,27,7.1,4.1,8.6,4.5
+LC29H,observation in RINEX,basement,21.68,22,17,25,6.2,3.5,8.6,3.5

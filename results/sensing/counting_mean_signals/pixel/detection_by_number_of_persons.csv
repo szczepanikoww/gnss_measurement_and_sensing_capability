@@ -1,0 +1,6 @@
+place,persons,device,median_delta_db,detected,events,auc_vs_background
+"indoor 17.10 (session b, blocks)",1,Pixel,-2.2,1,5,0.86
+"indoor 17.10 (session b, blocks)",2,Pixel,-3.1,3,5,0.93
+"indoor 17.10 (session b, blocks)",3,Pixel,-4.2,3,5,0.96
+"outdoor 24.10 (session b2, random)",1,Pixel,-0.97,1,5,0.69
+"outdoor 24.10 (session b2, random)",2,Pixel,-0.18,1,5,0.60

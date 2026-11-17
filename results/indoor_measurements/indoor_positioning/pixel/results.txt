@@ -1,0 +1,35 @@
+Positioning indoors (metody_finalne 2.2) - Pixel 8 Pro
+========================================================================
+
+Precision (scatter around the own mean of each segment, not absolute accuracy) of SPP in RTKLIB (elevation masks 10/20/30 deg, C/N0 mask off / on: LC29H 40, Pixel 35 dB-Hz) and of the position from the receiver firmware (LC29H GGA, Pixel Fix records). Positions: indoor_measurements/<place>/<device>/positions.
+
+KEY NUMBERS
+-----------
+SPP in RTKLIB, elevation mask 10 deg, C/N0 mask off - CEP50 / P95 [m] (epochs with solution):
+  outdoor_reference          3.83 / 8.92  (100.0%)
+  room_1.2m_window_closed    12.25 / 33.43  (100.0%)
+  room_1.2m_window_open      12.82 / 39.29  (100.0%)
+  room_1.2m_control          8.18 / 28.69  (100.0%)
+  inner_room_5m              578.17 / 824.93  (21.6%)
+  basement                   39.70 / 100.14  (79.2%)
+C/N0 mask on, indoor segments: epochs with solution = 0 (the mask rejects all indoor epochs).
+Receiver firmware - CEP50 / P95 [m]:
+  outdoor_reference          0.61 / 1.64  (qGPS:100%)
+  room_1.2m_window_closed    3.04 / 5.31  (qGPS:100%)
+  room_1.2m_window_open      1.38 / 1.85  (qGPS:100%)
+  room_1.2m_control          0.70 / 3.35  (qGPS:100%)
+  inner_room_5m              11.04 / 56.87  (qGPS:100%)
+  basement                   8.20 / 20.30  (qGPS:100%)
+Warm-up indoors (01.11, from the project log, no data file): 17 signals 11 min after start of GnssLogger, 49 after about 2.5 h.
+No figure was made for this method.
+
+FILES
+-----
+  (no figure for this method and device)
+  spp_precision.csv  (36 rows) - 72 RTKLIB runs of spp_cel2.sh, this device
+  firmware_precision.csv  (6 rows) - fw_cel2.py
+
+SOURCES
+-------
+  dane/malina_0211/sesje/cel2_spp/precyzja.csv, tabela.txt (spp_cel2.sh, spp_cel2_tab.py)
+  dane/malina_0211/sesje/cel2_spp/firmware.csv, firmware.txt (fw_cel2.py)

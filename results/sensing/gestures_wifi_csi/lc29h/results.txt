@@ -1,0 +1,59 @@
+Gestures - every signal as a WiFi CSI subcarrier (metody_finalne 4.1) - LC29H
+========================================================================
+
+Each signal (satellite x band) is one subcarrier; the classifier gets the changes of all signals at once. 8 classes: wave L, wave R, arm up, knee up, squat, stand up, turn, walk. Within the day: 17.10 indoor (classes in blocks), 24.10 outdoor (random order). Another day: trained on all other sessions.
+
+KEY NUMBERS
+-----------
+AUC within the day, class vs other classes:
+  Indoor 17.10           Wave L: class vs other classes         AUC 0.55 (95% CI 0.47-0.63, n 100, chance 0.5)
+  Outdoor 24.10          Wave L: class vs other classes         AUC 0.76 (95% CI 0.67-0.85, n 50, chance 0.5)
+  Indoor 17.10           Wave R: class vs other classes         AUC 0.87 (95% CI 0.82-0.92, n 100, chance 0.5)
+  Outdoor 24.10          Wave R: class vs other classes         AUC 0.65 (95% CI 0.54-0.76, n 50, chance 0.5)
+  Indoor 17.10           Arm up: class vs other classes         AUC 0.70 (95% CI 0.63-0.78, n 100, chance 0.5)
+  Outdoor 24.10          Arm up: class vs other classes         AUC 0.67 (95% CI 0.56-0.77, n 50, chance 0.5)
+  Indoor 17.10           Knee up: class vs other classes        AUC 0.76 (95% CI 0.69-0.82, n 100, chance 0.5)
+  Outdoor 24.10          Knee up: class vs other classes        AUC 0.78 (95% CI 0.69-0.87, n 50, chance 0.5)
+  Indoor 17.10           Squat: class vs other classes          AUC 1.00 (95% CI 1.00-1.00, n 89, chance 0.5)
+  Outdoor 24.10          Squat: class vs other classes          AUC 0.99 (95% CI 0.98-1.00, n 50, chance 0.5)
+  Indoor 17.10           Stand up: class vs other classes       AUC 1.00 (95% CI 1.00-1.00, n 88, chance 0.5)
+  Outdoor 24.10          Stand up: class vs other classes       AUC 0.99 (95% CI 0.97-1.00, n 50, chance 0.5)
+  Indoor 17.10           Turn: class vs other classes           AUC 0.62 (95% CI 0.54-0.69, n 100, chance 0.5)
+  Outdoor 24.10          Turn: class vs other classes           AUC 0.34 (95% CI 0.24-0.45, n 50, chance 0.5)
+  Indoor 17.10           Walk: class vs other classes           AUC 0.77 (95% CI 0.70-0.83, n 100, chance 0.5)
+  Outdoor 24.10          Walk: class vs other classes           AUC 0.92 (95% CI 0.86-0.97, n 50, chance 0.5)
+Accuracy, 8 classes:
+  Outdoor 24.10          signal = subcarrier                    accuracy 0.34 (95% CI 0.30-0.39, n 400, chance 0.125)
+  Indoor 17.10           signal = subcarrier                    accuracy 0.60 (95% CI 0.57-0.64, n 777, chance 0.125)
+  Indoor 13.11           signal = subcarrier                    accuracy 0.29 (95% CI 0.20-0.39, n 80, chance 0.125)
+  Indoor 14.11           signal = subcarrier                    accuracy 0.46 (95% CI 0.37-0.55, n 120, chance 0.125)
+  Outdoor 14.11          signal = subcarrier                    accuracy 0.22 (95% CI 0.15-0.30, n 120, chance 0.125)
+  Indoor 15.11           signal = subcarrier                    accuracy 0.32 (95% CI 0.24-0.40, n 120, chance 0.125)
+  Outdoor 15.11          signal = subcarrier                    accuracy 0.35 (95% CI 0.27-0.44, n 120, chance 0.125)
+Diagnosis figures b3 / b5: hand waves are below the noise; the pattern of a class repeats within a day (similarity 0.5-0.9) but not between days (0-0.3).
+
+FILES
+-----
+  g1_wifi_sensing.png
+  g6_transfer_accuracy.png
+  sc_gestures_g1.png
+  sc_gestures_g2.png
+  sc_gestures_g3.png
+  sc_gestures_g4.png
+  macierz_pierwsze_podnosna_pokoj_LC29H.png
+  macierz_pierwsze_podnosna_ogrod_LC29H.png
+  macierz_1511_podnosna_pokoj_LC29H.png
+  macierz_1511_podnosna_ogrod_LC29H.png
+  b3_effect_size.png
+  b5_class_similarity.png
+  auc_within_day.csv  (32 rows) - each class vs the other classes, and the level control (should be ~0.5)
+  accuracy_8_classes.csv  (7 rows) - chance 12.5%
+  confusion_matrices.csv  (264 rows) - percent of repetitions of the true class
+
+SOURCES
+-------
+  skrypty/gesty_podnosne/gesty_csi_obrot.py, wyniki_obrot/wyniki_klasy.csv
+  skrypty/gesty_nowy_dzien/ (wyniki_3metody, wyniki_1411, wyniki_1511)
+  rysunki_finalne/gestures/confusion_matrices/macierze_procent.csv (macierze_procent.py)
+  rysunki_finalne/gestures/diagnosis/ (figures_diagnosis.py)
+  rysunki_finalne/tables/t3_sensing_ci.csv

@@ -1,0 +1,9 @@
+figure,date,place,sky_part,signal,azimuth_deg,elevation_deg,azimuth_from_person_axis_deg,candidates,score_selection_half,score_held_out_half,classes_visible_held_out
+R1,2026-11-15,outdoor,left of axis,GPS 20 L1,269,75,29,14,-0.32,-0.42,
+R1,2026-11-15,outdoor,right of axis,BDS 42 L1,223,65,-17,31,0.02,-0.46,
+R2,2026-11-15,outdoor,high (el >= 40),BDS 14 L5,184,45,-56,21,0.87,1.04,arm up; knee up
+R2,2026-11-15,outdoor,low (el 10-40),GAL 23 L5,196,25,-44,23,1.16,0.38,arm up; knee up
+R3,2026-11-15,outdoor,person side,BDS 14 L1,183,41,-57,26,11.83,14.46,squat; stand up
+R3,2026-11-15,outdoor,opposite side,GAL 19 L5,146,78,-94,20,2.35,3.06,squat; stand up
+R4,2026-11-15,outdoor,left of axis,GPS 23 L5,323,18,83,17,-0.24,-0.24,
+R4,2026-11-15,outdoor,right of axis,BDS 14 L5,183,37,-57,28,9.57,5.91,turn; walk

@@ -1,0 +1,24 @@
+Presence detection (metody_finalne 3.1) - Pixel 8 Pro
+========================================================================
+
+Indoors 17.10, session a. Mean change of C/N0 of the 3 most reactive signals (signals stable in the empty room only), threshold from the background at 5% false alarms. AUC of event versus background.
+
+KEY NUMBERS
+-----------
+  Indoor 17.10           person aside (control)                 AUC 0.56 (95% CI 0.28-0.84, n 6, chance 0.5)
+  Indoor 17.10           person 1.0 m                           AUC 0.92 (95% CI 0.76-1.00, n 6, chance 0.5)
+  Indoor 17.10           person 1.5 m                           AUC 0.31 (95% CI 0.07-0.55, n 6, chance 0.5)
+  Indoor 17.10           occlusion 10 s                         AUC 0.81 (95% CI 0.59-1.00, n 6, chance 0.5)
+  Indoor 17.10           occlusion 5 s                          AUC 0.96 (95% CI 0.85-1.00, n 6, chance 0.5)
+  Indoor 17.10           occlusion 3 s                          AUC 0.96 (95% CI 0.85-1.00, n 6, chance 0.5)
+  Indoor 17.10           occlusion 1 s                          AUC 0.66 (95% CI 0.42-0.90, n 6, chance 0.5)
+
+FILES
+-----
+  p3_best_method.png
+  presence_auc.csv  (7 rows) - AUC with 95% CI (Hanley-McNeil), 6 events per stage
+
+SOURCES
+-------
+  wyniki/1_obecnosc/pokoj_1710/tabela_a_v3.txt (tabela_a.py v3.1)
+  rysunki_finalne/tables/t3_sensing_ci.csv

@@ -1,0 +1,5 @@
+day,device,method,file,epochs_set,n,H50_m,H68_m,H95_m,U50_m,U95_m,below_10cm_pct,below_1m_pct,below_5m_pct
+2026-10-05,LC29H,rtklib_ppk,ppk_f9p_251.pos,all,21601,2.02,3.99,10.05,1.08,6.70,7.1,25.3,81.1
+2026-10-05,LC29H,rtklib_ppk,ppk_f9p_251.pos,Fix,6264,1.37,3.54,9.10,0.69,3.90,24.4,47.0,78.3
+2026-10-06,LC29H,rtklib_ppk,ppk_f9p_251.pos,all,17445,6.24,13.72,62.01,3.04,60.27,0.0,19.3,46.5
+2026-10-06,LC29H,rtklib_ppk,ppk_f9p_251.pos,Fix,1973,0.70,0.90,2.88,0.84,2.16,0.0,72.0,100.0

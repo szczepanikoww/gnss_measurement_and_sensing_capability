@@ -1,0 +1,7 @@
+segment,epochs,epochs_pct,CEP50_m,P95_m,RMS2D_m,RMSU_m,reported_accuracy_median_m,solution_quality
+outdoor_reference,3193,100.0,0.011,0.029,0.016,0.024,,q4:100%
+room_1.2m_window_closed,584,100.0,0.931,1.989,1.112,0.206,,q1:100%
+room_1.2m_window_open,583,100.0,0.678,1.994,1.048,0.143,,q1:100%
+room_1.2m_control,271,99.6,0.464,0.816,0.525,0.05,,q1:100%
+inner_room_5m,599,99.7,0.333,0.657,0.375,0.097,,q1:100%
+basement,600,99.8,1.891,5.462,2.585,0.18,,q1:100%

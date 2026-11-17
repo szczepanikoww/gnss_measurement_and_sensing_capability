@@ -1,0 +1,8 @@
+section,place,device,item,measure,value,lo,hi,n,n_neg,chance,source
+"gestures, 8 classes, within the day",Outdoor 24.10,Pixel,signal = subcarrier,accuracy,0.4225,0.3750554233825143,0.47141898226234036,400,,0.125,confusion_matrices/macierze_procent.csv
+"gestures, 8 classes, within the day",Indoor 17.10,Pixel,signal = subcarrier,accuracy,0.3771,0.34370510446280605,0.411704143051248,777,,0.125,confusion_matrices/macierze_procent.csv
+"gestures, 8 classes, another day",Indoor 13.11,Pixel,signal = subcarrier,accuracy,0.35,0.2545455046785529,0.45919993438901435,80,,0.125,gesty_nowy_dzien/wyniki_3metody/wyniki.csv (training: all other sessions)
+"gestures, 8 classes, another day",Indoor 14.11,Pixel,signal = subcarrier,accuracy,0.4083333333333333,0.32456134485557814,0.49779216907478213,120,,0.125,gesty_nowy_dzien/wyniki_1411/wyniki.csv (training: all other sessions)
+"gestures, 8 classes, another day",Outdoor 14.11,Pixel,signal = subcarrier,accuracy,0.3416666666666667,0.26290438311898456,0.4302516863970923,120,,0.125,gesty_nowy_dzien/wyniki_1411/wyniki.csv (training: all other sessions)
+"gestures, 8 classes, another day",Indoor 15.11,Pixel,signal = subcarrier,accuracy,0.35,0.2705189953289611,0.4387867547389012,120,,0.125,gesty_nowy_dzien/wyniki_1511/wyniki.csv (training: all other sessions)
+"gestures, 8 classes, another day",Outdoor 15.11,Pixel,signal = subcarrier,accuracy,0.2916666666666667,0.21781563569134585,0.37844235051401853,120,,0.125,gesty_nowy_dzien/wyniki_1511/wyniki.csv (training: all other sessions)

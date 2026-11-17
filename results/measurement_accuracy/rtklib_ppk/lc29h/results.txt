@@ -1,0 +1,31 @@
+Post-processed kinematic positioning in RTKLIB (metody_finalne 1.2) - LC29H
+========================================================================
+
+rnx2rtkp (RTKLIB EX 2.5.1), kinematic, combined, fix-and-hold, elevation mask 15 deg, base = ASG-EUPOS VRS RINEX from POZGEO D (config: measurement_accuracy/config/ppk_*.conf).
+
+KEY NUMBERS
+-----------
+Horizontal error, 95% CI in brackets (H50 = median, H95 = 95th percentile):
+  Urban area  LC29H, PPK in RTKLIB (VRS base), Fix epochs                    n   1973  H50 0.698 m (0.614-0.896)  H95 2.87 m (2.49-2.89)  <10 cm 0.0%
+  Urban area  LC29H, PPK in RTKLIB (VRS base), all epochs                    n  17445  H50 6.234 m (4.249-7.006)  H95 61.92 m (52.77-65.95)  <10 cm 0.0%
+  Open sky    LC29H, PPK in RTKLIB (VRS base), Fix epochs                    n   1052  H50 0.026 m (0.018-0.035)  H95 0.35 m (0.05-1.00)  <10 cm 85.9%
+  Open sky    LC29H, PPK in RTKLIB (VRS base), all epochs                    n   3599  H50 0.273 m (0.215-0.307)  H95 0.50 m (0.44-0.63)  <10 cm 27.7%
+Krakow, both days vs ground truth (H50 / H95 [m]):
+  2026-10-05 ppk_f9p_251.pos      all  n  21601  H50 2.02  H95 10.05  <10 cm 7.1%
+  2026-10-05 ppk_f9p_251.pos      Fix  n   6264  H50 1.37  H95 9.10  <10 cm 24.4%
+  2026-10-06 ppk_f9p_251.pos      all  n  17445  H50 6.24  H95 62.01  <10 cm 0.0%
+  2026-10-06 ppk_f9p_251.pos      Fix  n   1973  H50 0.70  H95 2.88  <10 cm 0.0%
+
+FILES
+-----
+  c1_scatter_lc29h_rtklib_ppk_fix.png
+  c1_scatter_lc29h_rtklib_ppk_all.png
+  c1_cdf.png
+  accuracy_with_ci.csv  (4 rows) - Krakow 06.10 (urban) and open sky 03.10; 95% CI = block bootstrap (60 s blocks)
+  accuracy_krakow_both_days.csv  (4 rows) - Krakow 05.10 and 06.10 vs ground truth, robust statistics (stat_robust.txt, 13.10)
+
+SOURCES
+-------
+  rysunki_finalne/goal1/*.png (wszystkie_rysunki_v3.py)
+  rysunki_finalne/tables/t1_accuracy.csv
+  wyniki/cel1_dokladnosc/wykresy_p3/stat_robust.txt

@@ -1,0 +1,6 @@
+place,persons,device,median_delta_db,detected,events,auc_vs_background
+"indoor 17.10 (session b, blocks)",1,LC29H,-4.0,4,5,0.93
+"indoor 17.10 (session b, blocks)",2,LC29H,-3.0,3,5,0.78
+"indoor 17.10 (session b, blocks)",3,LC29H,-1.5,2,5,0.72
+"outdoor 24.10 (session b2, random)",1,LC29H,-0.83,1,5,0.63
+"outdoor 24.10 (session b2, random)",2,LC29H,-2.00,2,5,0.71

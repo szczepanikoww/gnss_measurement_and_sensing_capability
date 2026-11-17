@@ -1,0 +1,8 @@
+section,place,device,item,measure,value,lo,hi,n,n_neg,chance,source
+presence,Indoor 17.10,Pixel,person aside (control),AUC,0.56,0.2806898235580777,0.8393101764419224,6,16.0,0.5,tabela_a_v3.txt (M = 3)
+presence,Indoor 17.10,Pixel,person 1.0 m,AUC,0.92,0.7612425052475212,1.0,6,16.0,0.5,tabela_a_v3.txt (M = 3)
+presence,Indoor 17.10,Pixel,person 1.5 m,AUC,0.31,0.07248294900204022,0.5475170509979598,6,16.0,0.5,tabela_a_v3.txt (M = 3)
+presence,Indoor 17.10,Pixel,occlusion 10 s,AUC,0.81,0.5935098788917625,1.0,6,48.0,0.5,tabela_a_v3.txt (M = 3)
+presence,Indoor 17.10,Pixel,occlusion 5 s,AUC,0.96,0.8494481615909965,1.0,6,96.0,0.5,tabela_a_v3.txt (M = 3)
+presence,Indoor 17.10,Pixel,occlusion 3 s,AUC,0.96,0.8497741208255009,1.0,6,160.0,0.5,tabela_a_v3.txt (M = 3)
+presence,Indoor 17.10,Pixel,occlusion 1 s,AUC,0.66,0.4198290890257414,0.9001709109742586,6,480.0,0.5,tabela_a_v3.txt (M = 3)

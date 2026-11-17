@@ -1,0 +1,7 @@
+day,device,method,file,epochs_set,n,H50_m,H68_m,H95_m,U50_m,U95_m,below_10cm_pct,below_1m_pct,below_5m_pct
+2026-10-05,Pixel 8 Pro,rtklib_ppk,ppk_px35_0510.pos,all,19381,12.92,19.70,60.73,14.20,83.83,0.0,2.2,20.9
+2026-10-05,Pixel 8 Pro,rtklib_ppk,ppk_px35_0510.pos,Fix,645,12.51,12.65,53.60,16.38,76.73,0.0,0.9,6.8
+2026-10-05,Pixel 8 Pro,rtklib_ppk,ppk_px40_0510.pos,all,12485,4.87,15.60,127.11,6.44,171.85,0.0,2.1,50.3
+2026-10-05,Pixel 8 Pro,rtklib_ppk,ppk_px40_0510.pos,Fix,6,1.36,1.37,1.37,0.33,0.35,0.0,0.0,100.0
+2026-10-06,Pixel 8 Pro,rtklib_ppk,ppk_px35_0610.pos,all,17125,46.37,53.46,67.08,47.13,71.35,0.0,0.2,3.4
+2026-10-06,Pixel 8 Pro,rtklib_ppk,ppk_px40_0610.pos,all,14222,12.09,29.99,66.72,10.83,80.12,0.0,3.8,33.0

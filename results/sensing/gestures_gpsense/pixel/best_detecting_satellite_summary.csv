@@ -1,0 +1,5 @@
+figure,gesture_pair,device,selected_visible,sessions,random_candidate_visible_pct
+R1,wave L / wave R,Pixel,1,13,3
+R2,arm up / knee up,Pixel,8,13,15
+R3,squat / stand up,Pixel,11,13,26
+R4,turn / walk,Pixel,9,14,16

@@ -1,0 +1,33 @@
+Post-processed kinematic positioning in RTKLIB (metody_finalne 1.2) - Pixel 8 Pro
+========================================================================
+
+rnx2rtkp (RTKLIB EX 2.5.1), kinematic, combined, fix-and-hold, elevation mask 15 deg, base = ASG-EUPOS VRS RINEX from POZGEO D (config: measurement_accuracy/config/ppk_*.conf).
+
+KEY NUMBERS
+-----------
+Horizontal error, 95% CI in brackets (H50 = median, H95 = 95th percentile):
+  Urban area  Pixel 8 Pro, PPK in RTKLIB, C/N0 mask 35 dB-Hz                 n  17125  H50 46.286 m (44.141-48.553)  H95 66.99 m (65.04-69.42)  <10 cm 0.0%
+  Urban area  Pixel 8 Pro, PPK in RTKLIB, C/N0 mask 40 dB-Hz                 n  14222  H50 12.072 m (9.573-16.928)  H95 66.64 m (62.46-71.29)  <10 cm 0.0%
+  Open sky    Pixel 8 Pro, PPK in RTKLIB, C/N0 mask 35 dB-Hz                 n   3899  H50 0.743 m (0.658-1.235)  H95 3.68 m (2.82-3.97)  <10 cm 0.1%
+  Open sky    Pixel 8 Pro, PPK in RTKLIB, C/N0 mask 40 dB-Hz                 n   3784  H50 1.421 m (0.751-2.776)  H95 11.50 m (5.41-13.45)  <10 cm 0.0%
+Krakow, both days vs ground truth (H50 / H95 [m]):
+  2026-10-05 ppk_px35_0510.pos    all  n  19381  H50 12.92  H95 60.73  <10 cm 0.0%
+  2026-10-05 ppk_px35_0510.pos    Fix  n    645  H50 12.51  H95 53.60  <10 cm 0.0%
+  2026-10-05 ppk_px40_0510.pos    all  n  12485  H50 4.87  H95 127.11  <10 cm 0.0%
+  2026-10-05 ppk_px40_0510.pos    Fix  n      6  H50 1.36  H95 1.37  <10 cm 0.0%
+  2026-10-06 ppk_px35_0610.pos    all  n  17125  H50 46.37  H95 67.08  <10 cm 0.0%
+  2026-10-06 ppk_px40_0610.pos    all  n  14222  H50 12.09  H95 66.72  <10 cm 0.0%
+
+FILES
+-----
+  c1_scatter_pixel_rtklib_ppk35.png
+  c1_scatter_pixel_rtklib_ppk40.png
+  c1_cdf.png
+  accuracy_with_ci.csv  (4 rows) - Krakow 06.10 (urban) and open sky 03.10; 95% CI = block bootstrap (60 s blocks)
+  accuracy_krakow_both_days.csv  (6 rows) - Krakow 05.10 and 06.10 vs ground truth, robust statistics (stat_robust.txt, 13.10)
+
+SOURCES
+-------
+  rysunki_finalne/goal1/*.png (wszystkie_rysunki_v3.py)
+  rysunki_finalne/tables/t1_accuracy.csv
+  wyniki/cel1_dokladnosc/wykresy_p3/stat_robust.txt

@@ -1,0 +1,22 @@
+People counting - every signal as a WiFi CSI subcarrier (metody_finalne 3.2, method 2) - Pixel 8 Pro
+========================================================================
+
+Vector of linear amplitudes of all signals (satellite x band), nearest centroid, leave-one-event-out, 1 Hz samples with voting. Time control = the same classifier on rest periods labelled with the block.
+
+KEY NUMBERS
+-----------
+  Indoor 17.10, 1/2/3    number of persons                      accuracy 0.60 (95% CI 0.36-0.80, n 15, chance 0.3333333333333333)
+  Indoor 17.10, 1/2/3    time control                           accuracy 0.00 (95% CI 0.00-0.22, n 14, chance 0.3333333333333333)
+  Outdoor 24.10, 1/2     number of persons                      accuracy 0.90 (95% CI 0.60-0.98, n 10, chance 0.5)
+  Outdoor 24.10, 1/2     time control                           accuracy 0.78 (95% CI 0.45-0.94, n 9, chance 0.5)
+Only 10-15 events; LC29H and Pixel do not share a pattern - probably fingerprinting of the setup.
+
+FILES
+-----
+  n1_wifi_sensing.png
+  counting_accuracy.csv  (4 rows) - accuracy with 95% CI (Wilson)
+
+SOURCES
+-------
+  skrypty/zliczanie_podnosne/podnosne.py, wyniki/raport.txt
+  rysunki_finalne/tables/t3_sensing_ci.csv

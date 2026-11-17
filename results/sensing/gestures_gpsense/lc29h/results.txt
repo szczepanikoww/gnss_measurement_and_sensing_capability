@@ -1,0 +1,47 @@
+Gestures - GPSense reproduced 1:1 (metody_finalne 4.2) - LC29H
+========================================================================
+
+C/N0 + carrier phase, spline interpolation to 25 Hz, sky divided into sectors, in each sector the signal with the largest variability, template matching (as in Dong et al., MobiCom 2024; code not public).
+
+KEY NUMBERS
+-----------
+Accuracy, 8 classes:
+  Outdoor 24.10          GPSense 1:1                            accuracy 0.10 (95% CI 0.07-0.13, n 400, chance 0.125)
+  Indoor 17.10           GPSense 1:1                            accuracy 0.19 (95% CI 0.16-0.22, n 777, chance 0.125)
+  Indoor 13.11           GPSense 1:1                            accuracy 0.12 (95% CI 0.07-0.21, n 80, chance 0.125)
+  Indoor 14.11           GPSense 1:1                            accuracy 0.13 (95% CI 0.08-0.21, n 120, chance 0.125)
+  Outdoor 14.11          GPSense 1:1                            accuracy 0.13 (95% CI 0.08-0.20, n 120, chance 0.125)
+  Indoor 15.11           GPSense 1:1                            accuracy 0.08 (95% CI 0.05-0.15, n 120, chance 0.125)
+  Outdoor 15.11          GPSense 1:1                            accuracy 0.16 (95% CI 0.11-0.24, n 120, chance 0.125)
+At 1 Hz and C/N0 in 1 dB steps the most variable signal of a sector is mostly the noisiest one, not the one that sees the gesture; pairs of gestures outdoors about 50%.
+b2_* figures: single satellite as in GPSense figs. 8-10 (LC29H only).
+Best-detecting satellite (single signal as in GPSense figs. 8-10; chosen after seeing the data, judged on the held-out half of the repetitions) - visible / sessions (random candidate):
+  R1 wave L / wave R    5/14 (random candidate 5%)
+  R2 arm up / knee up   7/12 (random candidate 14%)
+  R3 squat / stand up   12/14 (random candidate 34%)
+  R4 turn / walk        7/12 (random candidate 22%)
+Score > 0 = median of the class outside the 5-95% rest band in >= 2 consecutive seconds; the reacting satellites differ between days.
+
+FILES
+-----
+  g6_transfer_accuracy.png
+  macierz_pierwsze_gpsense_pokoj_LC29H.png
+  macierz_pierwsze_gpsense_ogrod_LC29H.png
+  macierz_1511_gpsense_pokoj_LC29H.png
+  macierz_1511_gpsense_ogrod_LC29H.png
+  b2_R1_2410_LC29H_glowny.png
+  b2_R1_1511og_LC29H_najlepsze.png
+  b2_R3_1411og_LC29H_najlepsze.png
+  b2_R3_1511og_LC29H_najlepsze.png
+  best_detecting_satellite/<gesture pair>/<indoor|outdoor>/*.png (26 figures)
+  accuracy_8_classes.csv  (7 rows) - chance 12.5%
+  confusion_matrices.csv  (272 rows) - percent of repetitions of the true class
+  best_detecting_satellite_summary.csv  (4 rows) - all 7 days; satellite chosen on odd repetitions, judged on even ones (from the project log 16.11)
+  best_detecting_satellite_2026-11-15_outdoor.csv  (8 rows) - details saved only for the last computed day (15.11 outdoor)
+
+SOURCES
+-------
+  skrypty/diagnoza_gesty/b2/b2_najlepsze.py -> b2/wyniki/styl_gpsense/najlepsze/, najlepsze.csv, project log log_postepu_wpis_2026-11-16_b2_najlepsze_satelity.md
+  skrypty/gpsense_gesty/ (wyniki: wyniki/3_gesty/gpsense_A4_A5)
+  rysunki_finalne/gestures/confusion_matrices/macierze_procent.csv
+  rysunki_finalne/tables/t3_sensing_ci.csv

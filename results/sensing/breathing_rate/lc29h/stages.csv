@@ -1,0 +1,17 @@
+session,stage,paced_rate_per_min,window_s,estimated_rate_per_min,error_per_min,hit_within_1_per_min
+outdoor 15.11 n1,paced 7.5 /min #1,7.5,90.0,7.389,-0.111,True
+outdoor 15.11 n1,paced 6 /min #1,6.0,90.0,6.052,+0.052,True
+outdoor 15.11 n1,paced 7.5 /min #2,7.5,90.0,7.258,-0.242,True
+outdoor 15.11 n1,paced 6 /min #2,6.0,90.0,6.072,+0.072,True
+outdoor 15.11 n2,paced 7.5 /min #1,7.5,90.0,7.443,-0.057,True
+outdoor 15.11 n2,paced 6 /min #1,6.0,90.0,6.075,+0.075,True
+outdoor 15.11 n2,paced 7.5 /min #2,7.5,90.0,7.513,+0.013,True
+outdoor 15.11 n2,paced 6 /min #2,6.0,90.0,5.859,-0.141,True
+indoor 15.11 n1,paced 7.5 /min #1,7.5,90.0,7.524,+0.024,True
+indoor 15.11 n1,paced 6 /min #1,6.0,90.0,5.947,-0.053,True
+indoor 15.11 n1,paced 7.5 /min #2,7.5,90.0,7.396,-0.104,True
+indoor 15.11 n1,paced 6 /min #2,6.0,90.0,5.895,-0.105,True
+indoor 15.11 n2,paced 7.5 /min #1,7.5,90.0,7.389,-0.111,True
+indoor 15.11 n2,paced 6 /min #1,6.0,90.0,5.777,-0.223,True
+indoor 15.11 n2,paced 7.5 /min #2,7.5,90.0,7.362,-0.138,True
+indoor 15.11 n2,paced 6 /min #2,6.0,90.0,6.001,+0.001,True

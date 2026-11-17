@@ -1,0 +1,17 @@
+session,stage,paced_rate_per_min,window_s,gpsense_rate_from_peaks,gpsense_hit_within_1_per_min,gpsense_rate_from_waveform_spectrum,selected_signals,selected_signals_peaking_at_f0,note
+outdoor 15.11 n1,paced 7.5 /min #1,7.5,90.0,9.049,False,7.417,"BDS 8 L1, GPS 30 L5",1,
+outdoor 15.11 n1,paced 6 /min #1,6.0,90.0,11.977,False,5.414,"BDS 33 L1, BDS 24 L1",0,
+outdoor 15.11 n1,paced 7.5 /min #2,7.5,90.0,15.559,False,7.083,"BDS 33 L1, BDS 24 L1",1,
+outdoor 15.11 n1,paced 6 /min #2,6.0,90.0,5.97,True,6.0,"BDS 8 L1, BDS 35 L5",2,
+outdoor 15.11 n2,paced 7.5 /min #1,7.5,90.0,12.402,False,6.417,"BDS 8 L1, BDS 41 L1",1,
+outdoor 15.11 n2,paced 6 /min #1,6.0,90.0,,False,,,0,GPSense selected no sector / window too short
+outdoor 15.11 n2,paced 7.5 /min #2,7.5,90.0,8.78,False,7.58,"GPS 6 L5, BDS 26 L1",1,
+outdoor 15.11 n2,paced 6 /min #2,6.0,90.0,11.38,False,5.75,"BDS 8 L1, GPS 32 L1",1,
+indoor 15.11 n1,paced 7.5 /min #1,7.5,90.0,,False,,,0,GPSense selected no sector / window too short
+indoor 15.11 n1,paced 6 /min #1,6.0,90.0,,False,,,0,GPSense selected no sector / window too short
+indoor 15.11 n1,paced 7.5 /min #2,7.5,90.0,,False,,,0,GPSense selected no sector / window too short
+indoor 15.11 n1,paced 6 /min #2,6.0,90.0,,False,,,0,GPSense selected no sector / window too short
+indoor 15.11 n2,paced 7.5 /min #1,7.5,90.0,12.782,False,6.997,"GPS 19 L1, GPS 24 L1",0,
+indoor 15.11 n2,paced 6 /min #1,6.0,90.0,12.748,False,5.664,"GPS 11 L5, GPS 6 L1",1,
+indoor 15.11 n2,paced 7.5 /min #2,7.5,90.0,,False,,,0,GPSense selected no sector / window too short
+indoor 15.11 n2,paced 6 /min #2,6.0,90.0,,False,,,0,GPSense selected no sector / window too short

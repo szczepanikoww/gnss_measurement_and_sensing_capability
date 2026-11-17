@@ -1,0 +1,9 @@
+device,count,place,mean,median,min,max,GPS,Galileo,BeiDou,GLONASS
+Pixel 8 Pro,C/N0 > 0,outdoor_reference,26.28,26,24,30,8.4,8.3,7.6,2.1
+Pixel 8 Pro,code lock,outdoor_reference,22.89,23,19,27,8.0,6.2,6.6,2.1
+Pixel 8 Pro,C/N0 > 0,room_1.2m_window_closed,29.08,29,26,31,9.0,7.2,8.7,4.2
+Pixel 8 Pro,code lock,room_1.2m_window_closed,13.45,13,8,20,5.8,2.8,3.3,1.6
+Pixel 8 Pro,C/N0 > 0,inner_room_5m,14.75,16,6,28,5.4,1.4,3.0,5.0
+Pixel 8 Pro,code lock,inner_room_5m,7.19,7,5,11,2.4,0.6,2.1,2.1
+Pixel 8 Pro,C/N0 > 0,basement,31.00,31,30,31,7.5,7.0,9.7,6.7
+Pixel 8 Pro,code lock,basement,9.66,10,5,14,1.7,0.8,5.4,1.7

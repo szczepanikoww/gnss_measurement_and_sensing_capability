@@ -1,0 +1,30 @@
+Positioning computed by the receiver (metody_finalne 1.1) - LC29H
+========================================================================
+
+LC29H: live RTK with ASG-EUPOS VRS corrections over NTRIP (rtk_watch.py). Pixel 8 Pro: position from the phone chipset. Horizontal error vs the reference (Krakow: ground truth; open sky: median of the live RTK Fix of the session).
+
+KEY NUMBERS
+-----------
+Horizontal error, 95% CI in brackets (H50 = median, H95 = 95th percentile):
+  Urban area  LC29H, live RTK (firmware, ASG-EUPOS VRS), Fix epochs          n   7472  H50 0.084 m (0.073-0.107)  H95 1.54 m (1.26-1.58)  <10 cm 56.3%
+  Urban area  LC29H, live RTK, all epochs                                    n  18000  H50 0.589 m (0.366-1.135)  H95 27.91 m (21.79-40.44)  <10 cm 25.2%
+  Open sky    LC29H, live RTK (firmware, ASG-EUPOS VRS), Fix epochs          n   3486  H50 0.011 m (0.010-0.013)  H95 0.03 m (0.02-0.04)  <10 cm 100.0%
+  Open sky    LC29H, live RTK, all epochs                                    n   3600  H50 0.011 m (0.010-0.013)  H95 0.04 m (0.02-1.27)  <10 cm 96.8%
+Krakow, both days vs ground truth (H50 / H95 [m]):
+  2026-10-05 rtk_0510.pos         all  n  21600  H50 2.49  H95 6.39  <10 cm 15.9%
+  2026-10-05 rtk_0510.pos         Fix  n   5078  H50 0.06  H95 4.93  <10 cm 65.6%
+  2026-10-06 rtk_0610.pos         all  n  18000  H50 0.59  H95 27.97  <10 cm 25.2%
+  2026-10-06 rtk_0610.pos         Fix  n   7472  H50 0.08  H95 1.54  <10 cm 56.2%
+
+FILES
+-----
+  c1_scatter_lc29h.png
+  c1_cdf.png
+  accuracy_with_ci.csv  (4 rows) - Krakow 06.10 (urban) and open sky 03.10; 95% CI = block bootstrap (60 s blocks)
+  accuracy_krakow_both_days.csv  (4 rows) - Krakow 05.10 and 06.10 vs ground truth, robust statistics (stat_robust.txt, 13.10)
+
+SOURCES
+-------
+  rysunki_finalne/goal1/*.png (wszystkie_rysunki_v3.py)
+  rysunki_finalne/tables/t1_accuracy.csv
+  wyniki/cel1_dokladnosc/wykresy_p3/stat_robust.txt

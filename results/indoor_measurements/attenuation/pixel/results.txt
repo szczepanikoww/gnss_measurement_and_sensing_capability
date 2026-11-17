@@ -1,0 +1,43 @@
+Signal attenuation indoors (metody_finalne 2.1) - Pixel 8 Pro
+========================================================================
+
+Series 03.10, building 1: outdoor reference and three places inside (room 1.2 m from the window, inner room 5 m from the window, basement). Attenuation = drop of C/N0 against the outdoor curve C/N0(elevation) of the same signal type; both receivers recorded at the same time.
+
+KEY NUMBERS
+-----------
+Median attenuation of all signals [dB] (25th-75th percentile), satellites per epoch:
+  room_1.2m_window_closed      17 dB (9 to 23)  satellites/epoch 29.1
+  room_1.2m_window_open        14 dB (8 to 21)  satellites/epoch 29.0
+  room_1.2m_control            15 dB (8 to 21)  satellites/epoch 29.1
+  inner_room_5m                15 dB (8 to 23)  satellites/epoch 14.9
+  basement                     19 dB (12 to 25)  satellites/epoch 31.0
+Tracked satellites per epoch (mean):
+  outdoor_reference          C/N0 > 0               26.28
+  outdoor_reference          code lock              22.89
+  room_1.2m_window_closed    C/N0 > 0               29.08
+  room_1.2m_window_closed    code lock              13.45
+  inner_room_5m              C/N0 > 0               14.75
+  inner_room_5m              code lock              7.19
+  basement                   C/N0 > 0               31.00
+  basement                   code lock              9.66
+Pixel indoors also reports weak satellites without code lock; compare with LC29H by the code-lock count.
+
+FILES
+-----
+  c2_attenuation_elevation_pixel.png
+  c2_attenuation_signal_pixel.png
+  c2_cn0_elevation_pixel.png
+  c2_cn0_time_pixel.png
+  c2_elevation_share_pixel.png
+  c2_skyplot_pixel.png
+  c2_attenuation.png
+  c2_tracked_satellites.png
+  c2_tracked_by_system.png
+  attenuation.csv  (48 rows) - per segment and signal; signal ALL = all signals together
+  tracked_satellites.csv  (8 rows) - satellites per 1 s epoch (GPS, Galileo, BeiDou, GLONASS)
+
+SOURCES
+-------
+  rysunki_finalne/goal2/*.png
+  dane/malina_0211/sesje/cel2_spp/tlumienie.csv (tlumienie_cel2.py)
+  rysunki_finalne/raport_rysunki.txt (step goal2_sats)

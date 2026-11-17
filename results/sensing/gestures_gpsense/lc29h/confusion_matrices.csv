@@ -1,0 +1,273 @@
+set,place,date,device,method,true_class,predicted_class,percent,count,matrix_accuracy
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,walk,walk,6.0,6.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,walk,knee up,17.0,17.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,walk,wave L,17.0,17.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,walk,wave R,15.0,15.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,walk,turn,14.0,14.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,walk,squat,8.0,8.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,walk,arm up,11.0,11.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,walk,stand up,12.0,12.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,knee up,walk,8.0,8.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,knee up,knee up,7.0,7.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,knee up,wave L,8.0,8.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,knee up,wave R,17.0,17.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,knee up,turn,40.0,40.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,knee up,squat,8.0,8.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,knee up,arm up,10.0,10.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,knee up,stand up,2.0,2.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,wave L,walk,4.0,4.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,wave L,knee up,26.0,26.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,wave L,wave L,6.0,6.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,wave L,wave R,1.0,1.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,wave L,turn,22.0,22.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,wave L,squat,15.0,15.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,wave L,arm up,6.0,6.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,wave L,stand up,20.0,20.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,wave R,walk,9.0,9.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,wave R,knee up,21.0,21.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,wave R,wave L,5.0,5.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,wave R,wave R,5.0,5.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,wave R,turn,17.0,17.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,wave R,squat,17.0,17.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,wave R,arm up,7.0,7.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,wave R,stand up,19.0,19.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,turn,walk,7.0,7.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,turn,knee up,18.0,18.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,turn,wave L,24.0,24.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,turn,wave R,17.0,17.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,turn,turn,23.0,23.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,turn,squat,2.0,2.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,turn,arm up,8.0,8.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,turn,stand up,1.0,1.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,squat,walk,11.24,10.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,squat,knee up,3.37,3.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,squat,wave L,3.37,3.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,squat,wave R,4.49,4.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,squat,turn,12.36,11.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,squat,squat,48.31,43.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,squat,arm up,8.99,8.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,squat,stand up,7.87,7.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,arm up,walk,4.0,4.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,arm up,knee up,6.0,6.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,arm up,wave L,10.0,10.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,arm up,wave R,10.0,10.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,arm up,turn,22.0,22.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,arm up,squat,24.0,24.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,arm up,arm up,14.0,14.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,arm up,stand up,10.0,10.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,stand up,walk,6.82,6.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,stand up,knee up,7.95,7.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,stand up,wave L,3.41,3.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,stand up,wave R,4.55,4.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,stand up,turn,9.09,8.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,stand up,squat,17.05,15.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,stand up,arm up,4.55,4.0,0.1866
+"first sessions, within the day",indoor (room),17.10,LC29H,GPSense 1:1,stand up,stand up,46.59,41.0,0.1866
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,walk,walk,18.0,9.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,walk,knee up,2.0,1.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,walk,wave L,12.0,6.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,walk,wave R,14.0,7.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,walk,turn,4.0,2.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,walk,squat,30.0,15.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,walk,arm up,4.0,2.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,walk,stand up,16.0,8.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,knee up,walk,22.0,11.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,knee up,knee up,4.0,2.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,knee up,wave L,6.0,3.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,knee up,wave R,18.0,9.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,knee up,turn,10.0,5.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,knee up,squat,4.0,2.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,knee up,arm up,16.0,8.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,knee up,stand up,20.0,10.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,wave L,walk,2.0,1.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,wave L,knee up,4.0,2.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,wave L,wave L,10.0,5.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,wave L,wave R,10.0,5.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,wave L,turn,6.0,3.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,wave L,squat,22.0,11.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,wave L,arm up,16.0,8.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,wave L,stand up,30.0,15.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,wave R,walk,2.0,1.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,wave R,knee up,0.0,0.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,wave R,wave L,12.0,6.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,wave R,wave R,8.0,4.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,wave R,turn,6.0,3.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,wave R,squat,20.0,10.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,wave R,arm up,12.0,6.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,wave R,stand up,40.0,20.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,turn,walk,14.0,7.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,turn,knee up,8.0,4.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,turn,wave L,12.0,6.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,turn,wave R,20.0,10.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,turn,turn,2.0,1.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,turn,squat,22.0,11.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,turn,arm up,4.0,2.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,turn,stand up,18.0,9.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,squat,walk,16.0,8.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,squat,knee up,6.0,3.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,squat,wave L,8.0,4.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,squat,wave R,2.0,1.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,squat,turn,6.0,3.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,squat,squat,18.0,9.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,squat,arm up,38.0,19.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,squat,stand up,6.0,3.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,arm up,walk,12.0,6.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,arm up,knee up,4.0,2.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,arm up,wave L,8.0,4.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,arm up,wave R,28.0,14.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,arm up,turn,2.0,1.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,arm up,squat,16.0,8.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,arm up,arm up,12.0,6.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,arm up,stand up,18.0,9.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,stand up,walk,12.0,6.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,stand up,knee up,10.0,5.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,stand up,wave L,4.0,2.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,stand up,wave R,0.0,0.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,stand up,turn,10.0,5.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,stand up,squat,14.0,7.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,stand up,arm up,42.0,21.0,0.1
+"first sessions, within the day",outdoor (garden),24.10,LC29H,GPSense 1:1,stand up,stand up,8.0,4.0,0.1
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,walk,walk,2.0,0.3,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,walk,knee up,24.67,3.7,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,walk,wave L,8.67,1.3,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,walk,wave R,8.0,1.2,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,walk,turn,12.67,1.9,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,walk,squat,5.33,0.8,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,walk,arm up,29.33,4.4,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,walk,stand up,2.67,0.4,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,walk,brak decyzji,6.67,1.0,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,knee up,walk,20.67,3.1,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,knee up,knee up,14.0,2.1,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,knee up,wave L,14.67,2.2,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,knee up,wave R,2.0,0.3,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,knee up,turn,8.0,1.2,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,knee up,squat,5.33,0.8,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,knee up,arm up,27.33,4.1,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,knee up,stand up,1.33,0.2,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,knee up,brak decyzji,6.67,1.0,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,wave L,walk,0.67,0.1,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,wave L,knee up,23.33,3.5,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,wave L,wave L,10.67,1.6,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,wave L,wave R,1.33,0.2,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,wave L,turn,16.0,2.4,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,wave L,squat,4.0,0.6,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,wave L,arm up,32.67,4.9,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,wave L,stand up,4.67,0.7,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,wave L,brak decyzji,6.67,1.0,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,wave R,walk,4.67,0.7,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,wave R,knee up,24.0,3.6,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,wave R,wave L,12.0,1.8,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,wave R,wave R,2.0,0.3,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,wave R,turn,14.67,2.2,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,wave R,squat,2.67,0.4,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,wave R,arm up,34.0,5.1,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,wave R,stand up,6.0,0.9,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,wave R,brak decyzji,0.0,0.0,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,turn,walk,0.67,0.1,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,turn,knee up,14.67,2.2,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,turn,wave L,10.0,1.5,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,turn,wave R,12.0,1.8,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,turn,turn,8.0,1.2,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,turn,squat,0.67,0.1,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,turn,arm up,24.67,3.7,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,turn,stand up,2.67,0.4,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,turn,brak decyzji,26.67,4.0,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,squat,walk,6.67,1.0,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,squat,knee up,9.33,1.4,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,squat,wave L,14.0,2.1,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,squat,wave R,25.33,3.8,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,squat,turn,13.33,2.0,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,squat,squat,1.33,0.2,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,squat,arm up,9.33,1.4,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,squat,stand up,7.33,1.1,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,squat,brak decyzji,13.33,2.0,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,arm up,walk,12.0,1.8,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,arm up,knee up,15.33,2.3,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,arm up,wave L,6.67,1.0,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,arm up,wave R,4.67,0.7,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,arm up,turn,8.67,1.3,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,arm up,squat,6.0,0.9,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,arm up,arm up,18.67,2.8,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,arm up,stand up,8.0,1.2,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,arm up,brak decyzji,20.0,3.0,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,stand up,walk,13.33,2.0,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,stand up,knee up,10.0,1.5,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,stand up,wave L,12.67,1.9,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,stand up,wave R,10.67,1.6,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,stand up,turn,13.33,2.0,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,stand up,squat,9.33,1.4,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,stand up,arm up,14.67,2.2,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,stand up,stand up,9.33,1.4,0.0825
+test day 15.11 (trained on all other sessions),indoor (room),15.11,LC29H,GPSense 1:1,stand up,brak decyzji,6.67,1.0,0.0825
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,walk,walk,40.67,6.1,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,walk,knee up,8.67,1.3,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,walk,wave L,6.0,0.9,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,walk,wave R,7.33,1.1,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,walk,turn,15.33,2.3,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,walk,squat,3.33,0.5,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,walk,arm up,16.67,2.5,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,walk,stand up,2.0,0.3,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,walk,brak decyzji,0.0,0.0,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,knee up,walk,15.33,2.3,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,knee up,knee up,10.67,1.6,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,knee up,wave L,18.0,2.7,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,knee up,wave R,12.67,1.9,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,knee up,turn,18.0,2.7,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,knee up,squat,7.33,1.1,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,knee up,arm up,14.0,2.1,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,knee up,stand up,4.0,0.6,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,knee up,brak decyzji,0.0,0.0,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,wave L,walk,5.33,0.8,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,wave L,knee up,12.67,1.9,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,wave L,wave L,14.67,2.2,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,wave L,wave R,16.0,2.4,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,wave L,turn,17.33,2.6,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,wave L,squat,9.33,1.4,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,wave L,arm up,17.33,2.6,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,wave L,stand up,6.67,1.0,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,wave L,brak decyzji,0.67,0.1,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,wave R,walk,8.0,1.2,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,wave R,knee up,14.67,2.2,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,wave R,wave L,16.0,2.4,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,wave R,wave R,15.33,2.3,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,wave R,turn,8.0,1.2,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,wave R,squat,15.33,2.3,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,wave R,arm up,16.0,2.4,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,wave R,stand up,6.67,1.0,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,wave R,brak decyzji,0.0,0.0,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,turn,walk,30.67,4.6,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,turn,knee up,6.67,1.0,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,turn,wave L,14.67,2.2,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,turn,wave R,16.67,2.5,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,turn,turn,6.67,1.0,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,turn,squat,4.67,0.7,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,turn,arm up,10.67,1.6,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,turn,stand up,9.33,1.4,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,turn,brak decyzji,0.0,0.0,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,squat,walk,11.33,1.7,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,squat,knee up,15.33,2.3,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,squat,wave L,14.0,2.1,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,squat,wave R,6.0,0.9,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,squat,turn,18.0,2.7,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,squat,squat,12.0,1.8,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,squat,arm up,14.67,2.2,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,squat,stand up,8.67,1.3,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,squat,brak decyzji,0.0,0.0,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,arm up,walk,16.0,2.4,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,arm up,knee up,6.67,1.0,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,arm up,wave L,22.0,3.3,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,arm up,wave R,17.33,2.6,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,arm up,turn,16.67,2.5,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,arm up,squat,1.33,0.2,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,arm up,arm up,18.67,2.8,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,arm up,stand up,1.33,0.2,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,arm up,brak decyzji,0.0,0.0,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,stand up,walk,8.67,1.3,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,stand up,knee up,18.0,2.7,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,stand up,wave L,11.33,1.7,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,stand up,wave R,4.67,0.7,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,stand up,turn,18.0,2.7,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,stand up,squat,15.33,2.3,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,stand up,arm up,12.0,1.8,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,stand up,stand up,12.0,1.8,0.1633
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,LC29H,GPSense 1:1,stand up,brak decyzji,0.0,0.0,0.1633
