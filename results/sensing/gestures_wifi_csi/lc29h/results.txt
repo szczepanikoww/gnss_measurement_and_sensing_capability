@@ -31,6 +31,13 @@ Accuracy, 8 classes:
   Indoor 15.11           signal = subcarrier                    accuracy 0.32 (95% CI 0.24-0.40, n 120, chance 0.125)
   Outdoor 15.11          signal = subcarrier                    accuracy 0.35 (95% CI 0.27-0.44, n 120, chance 0.125)
 Diagnosis figures b3 / b5: hand waves are below the noise; the pattern of a class repeats within a day (similarity 0.5-0.9) but not between days (0-0.3).
+best_detecting_satellite/: the single signal (= one subcarrier) that reacts most to the gesture in each session - the same figures as in gestures_gpsense.
+Best-detecting satellite (single signal as in GPSense figs. 8-10; chosen after seeing the data, judged on the held-out half of the repetitions) - visible / sessions (random candidate):
+  R1 wave L / wave R    5/14 (random candidate 5%)
+  R2 arm up / knee up   7/12 (random candidate 14%)
+  R3 squat / stand up   12/14 (random candidate 34%)
+  R4 turn / walk        7/12 (random candidate 22%)
+Score > 0 = median of the class outside the 5-95% rest band in >= 2 consecutive seconds; the reacting satellites differ between days.
 
 FILES
 -----
@@ -46,12 +53,16 @@ FILES
   macierz_1511_podnosna_ogrod_LC29H.png
   b3_effect_size.png
   b5_class_similarity.png
+  best_detecting_satellite/<gesture pair>/<indoor|outdoor>/*.png (26 figures)
   auc_within_day.csv  (32 rows) - each class vs the other classes, and the level control (should be ~0.5)
   accuracy_8_classes.csv  (7 rows) - chance 12.5%
   confusion_matrices.csv  (264 rows) - percent of repetitions of the true class
+  best_detecting_satellite_summary.csv  (4 rows) - all 7 days; satellite chosen on odd repetitions, judged on even ones (from the project log 16.11)
+  best_detecting_satellite_2026-11-15_outdoor.csv  (8 rows) - details saved only for the last computed day (15.11 outdoor)
 
 SOURCES
 -------
+  skrypty/diagnoza_gesty/b2/b2_najlepsze.py -> b2/wyniki/styl_gpsense/najlepsze/, najlepsze.csv, project log log_postepu_wpis_2026-11-16_b2_najlepsze_satelity.md
   skrypty/gesty_podnosne/gesty_csi_obrot.py, wyniki_obrot/wyniki_klasy.csv
   skrypty/gesty_nowy_dzien/ (wyniki_3metody, wyniki_1411, wyniki_1511)
   rysunki_finalne/gestures/confusion_matrices/macierze_procent.csv (macierze_procent.py)

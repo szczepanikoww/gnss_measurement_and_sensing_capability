@@ -1,0 +1,5 @@
+figure,gesture_pair,device,selected_visible,sessions,random_candidate_visible_pct
+R1,wave L / wave R,LC29H,5,14,5
+R2,arm up / knee up,LC29H,7,12,14
+R3,squat / stand up,LC29H,12,14,34
+R4,turn / walk,LC29H,7,12,22
