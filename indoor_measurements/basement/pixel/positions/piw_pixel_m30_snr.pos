@@ -1,0 +1,12 @@
+% program   : RTKLIB ver.EX 2.5.1
+% inp file  : /home/gnss/sesje/20261003_214803_b1_piwnica/pixel/gnss_log_2026_10_03_23_45_09.26o
+% inp file  : /home/gnss/order_8/TABG276S.26c
+% inp file  : /home/gnss/order_8/TABG276S.26g
+% inp file  : /home/gnss/order_8/TABG276S.26j
+% inp file  : /home/gnss/order_8/TABG276S.26l
+% inp file  : /home/gnss/order_8/TABG276S.26n
+% obs start : 2026/10/03 21:53:23.0 GPST (week2438 597203.0s)
+% obs end   : 2026/10/03 22:03:23.0 GPST (week2438 597803.0s)
+%
+% (lat/lon/height=WGS84/ellipsoidal,Q=1:fix,2:float,3:sbas,4:dgps,5:single,6:ppp,ns=# of satellites)
+%  GPST                  latitude(deg) longitude(deg)  height(m)   Q  ns   sdn(m)   sde(m)   sdu(m)  sdne(m)  sdeu(m)  sdun(m) age(s)  ratio
