@@ -67,16 +67,18 @@ measurement_accuracy/
 │   │   └── raw/                krakow_<date>_raw.zip.001-003: raw logs (split zip)
 │   └── 2026-10-06/             ~5 h session, same layout
 ├── open_sky_swietokrzyskie/
-│   └── 2026-10-03/             open sky, about 1 h
-│       ├── lc29h/
-│       │   ├── raw/            raw.bin (receiver output), raw_f3_251.obs / .nav (RINEX)
-│       │   ├── rtk_live/
-│       │   └── rtklib_ppk/
-│       └── pixel/
-│           ├── raw/            GnssLogger .txt, .26o (RINEX), .nmea and pixel_0310.obs
-│           ├── chipset_fix/
-│           ├── rtklib_ppk/
-│           └── rtklib_spp/
+│   ├── 2026-10-03/             open sky, about 1 h
+│   │   ├── lc29h/
+│   │   │   ├── raw/            raw.bin (receiver output), raw_f3_251.obs / .nav (RINEX)
+│   │   │   ├── rtk_live/
+│   │   │   └── rtklib_ppk/
+│   │   └── pixel/
+│   │       ├── raw/            GnssLogger .txt, .26o (RINEX), .nmea and pixel_0310.obs
+│   │       ├── chipset_fix/
+│   │       ├── rtklib_ppk/
+│   │       └── rtklib_spp/
+│   └── 2026-10-04/             open sky, 5 h, layout as 03.10 (no SPP, no .nmea; rtk_live/session.log); live RTK kept a
+│                               wrong Fix for ~2 h - not in the accuracy tables
 ├── base_station_asg_eupos/     zipped VRS / base RINEX from ASG-EUPOS, one zip per session
 ├── config/                     RTKLIB configuration files (rnx2rtkp, RTKLIB EX 2.5.1)
 └── reference/reference.md      reference coordinates and how they were obtained

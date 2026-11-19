@@ -14,7 +14,22 @@ Krakow, both days vs ground truth (H50 / H95 [m]):
 
 FILES
 -----
+  c1_false_fix_0410.png   LC29H live RTK on 04.10: wrong Fix after a break in corrections
   c1_scatter_pixel.png
   c1_cdf.png
   accuracy_with_ci.csv  (2 rows) - Krakow 06.10 (urban) and open sky 03.10; 95% CI = block bootstrap (60 s blocks)
   accuracy_krakow_both_days.csv  (2 rows) - Krakow 05.10 and 06.10 vs ground truth, robust statistics
+
+
+OPEN SKY 04.10 - WRONG FIX FOR 2 HOURS
+--------------------------------------
+Data: measurement_accuracy/open_sky_swietokrzyskie/2026-10-04/ (5 h, 08:50-13:50 UTC, same site as 03.10).
+Live RTK (ASG-EUPOS VRS): Fix 80.4%, Float 17.1%, SPP 2.5% of 18001 epochs; NTRIP connection without any
+disconnection; the same VRS station ID (1468) in every corrected epoch (gga.csv, column stacja), so the
+virtual station did not change. Between 11:18 and 11:49 UTC the receiver fell back to SPP 6 times (444 s in
+total, age of corrections up to 120 s). After that it returned to Fix, but the Fix position is shifted by
+1.4-1.9 m horizontally and about +1.9 m vertically from the Fix position before 11:18 and stays there until
+the end of the session (about 2 h). A Fix that is off by metres = wrong integer ambiguities kept by the
+receiver after the break in corrections. The first part of the session (09:00-11:18 UTC) agrees with 03.10
+(median offset 3-11 cm). Figure: c1_false_fix_0410.png.
+04.10 is not used in the accuracy tables; it is shown only as an example of a wrong Fix.

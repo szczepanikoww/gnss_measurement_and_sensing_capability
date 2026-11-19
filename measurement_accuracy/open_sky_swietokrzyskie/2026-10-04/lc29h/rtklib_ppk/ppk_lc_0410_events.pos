@@ -1,0 +1,35 @@
+% program   : RTKLIB ver.EX 2.5.1
+% inp file  : raw_f3_251.obs
+% inp file  : /home/gnss/baza_vrs_0410.26o
+% inp file  : /home/gnss/order_10/V119277M.26c
+% inp file  : /home/gnss/order_10/V119277M.26g
+% inp file  : /home/gnss/order_10/V119277M.26j
+% inp file  : /home/gnss/order_10/V119277M.26l
+% inp file  : /home/gnss/order_10/V119277M.26n
+% inp file  : /home/gnss/order_9/V117277I.26c
+% inp file  : /home/gnss/order_9/V117277I.26g
+% inp file  : /home/gnss/order_9/V117277I.26j
+% inp file  : /home/gnss/order_9/V117277I.26l
+% inp file  : /home/gnss/order_9/V117277I.26n
+% obs start : 2026/10/04 08:50:57.0 GPST (week2439  31857.0s)
+% obs end   : 2026/10/04 13:50:56.0 GPST (week2439  49856.0s)
+% pos mode  : Kinematic
+% freqs     : L1+L2/E5b+L5
+% solution  : Combined-Phase Reset
+% elev mask : 15.0 deg
+% dynamics  : on
+% tidecorr  :
+% ionos opt : Broadcast
+% tropo opt : Saastamoinen
+% ephemeris : Broadcast
+% navi sys  : GPS GLONASS Galileo BDS
+% amb res   : Fix and Hold
+% amb glo   : OFF
+% amb bds   : on
+% val thres : 3.0
+% antenna1  :                       ( 0.0000  0.0000  0.0000)
+% antenna2  :                       ( 0.0000  0.0000  0.0000)
+% ref pos   :  50.801383700   21.418443400   261.0460
+%
+% (lat/lon/height=WGS84/ellipsoidal,Q=1:fix,2:float,3:sbas,4:dgps,5:single,6:ppp,ns=# of satellites)
+%  GPST                  latitude(deg) longitude(deg)  height(m)   Q  ns   sdn(m)   sde(m)   sdu(m)  sdne(m)  sdeu(m)  sdun(m) age(s)  ratio
