@@ -6,10 +6,12 @@ LC29H: live RTK with ASG-EUPOS VRS corrections over NTRIP. Pixel 8 Pro: position
 KEY NUMBERS
 -----------
 Horizontal error, 95% CI in brackets (H50 = median, H95 = 95th percentile):
-  Urban area  LC29H, live RTK (firmware, ASG-EUPOS VRS), Fix epochs          n   7472  H50 0.084 m (0.073-0.107)  H95 1.54 m (1.26-1.58)  <10 cm 56.3%
-  Urban area  LC29H, live RTK, all epochs                                    n  18000  H50 0.589 m (0.366-1.135)  H95 27.91 m (21.79-40.44)  <10 cm 25.2%
-  Open sky    LC29H, live RTK (firmware, ASG-EUPOS VRS), Fix epochs          n   3486  H50 0.011 m (0.010-0.013)  H95 0.03 m (0.02-0.04)  <10 cm 100.0%
-  Open sky    LC29H, live RTK, all epochs                                    n   3600  H50 0.011 m (0.010-0.013)  H95 0.04 m (0.02-1.27)  <10 cm 96.8%
+  Urban area 05.10  LC29H, live RTK (firmware, ASG-EUPOS VRS), Fix epochs          n   5078  H50 0.058 m (0.049-0.071)  H95 4.93 m (4.04-5.02)  <10 cm 65.6%
+  Urban area 05.10  LC29H, live RTK, all epochs                                    n  21600  H50 2.490 m (2.127-2.938)  H95 6.39 m (5.93-7.23)  <10 cm 15.9%
+  Urban area 06.10  LC29H, live RTK (firmware, ASG-EUPOS VRS), Fix epochs          n   7472  H50 0.084 m (0.073-0.107)  H95 1.54 m (1.26-1.58)  <10 cm 56.3%
+  Urban area 06.10  LC29H, live RTK, all epochs                                    n  18000  H50 0.589 m (0.366-1.135)  H95 27.91 m (21.79-40.44)  <10 cm 25.2%
+  Open sky 03.10    LC29H, live RTK (firmware, ASG-EUPOS VRS), Fix epochs          n   3486  H50 0.011 m (0.010-0.013)  H95 0.03 m (0.02-0.04)  <10 cm 100.0%
+  Open sky 03.10    LC29H, live RTK, all epochs                                    n   3600  H50 0.011 m (0.010-0.013)  H95 0.04 m (0.02-1.27)  <10 cm 96.8%
 Krakow, both days vs ground truth (H50 / H95 [m]):
   2026-10-05 rtk_0510.pos         all  n  21600  H50 2.49  H95 6.39  <10 cm 15.9%
   2026-10-05 rtk_0510.pos         Fix  n   5078  H50 0.06  H95 4.93  <10 cm 65.6%
@@ -21,7 +23,7 @@ FILES
   c1_false_fix_0410.png   LC29H live RTK on 04.10: wrong Fix after a break in corrections
   c1_scatter_lc29h.png
   c1_cdf.png
-  accuracy_with_ci.csv  (4 rows) - Krakow 06.10 (urban) and open sky 03.10; 95% CI = block bootstrap (60 s blocks)
+  accuracy_with_ci.csv  (6 rows) - Krakow 05.10 and 06.10 (urban) and open sky 03.10; 95% CI = block bootstrap (60 s blocks)
   accuracy_krakow_both_days.csv  (4 rows) - Krakow 05.10 and 06.10 vs ground truth, robust statistics
 
 
