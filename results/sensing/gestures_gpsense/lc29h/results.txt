@@ -65,10 +65,10 @@ FILES
   pairs_within_recording.csv   all pairs, methods and level controls for this device
   accuracy_8_classes_another_day.png   8 classes on a day not used for training (both devices)
   confusion_matrices_another_day.png   8 x 8 confusion matrices, trained on all other sessions (S3)
-  b2_R1_2410_LC29H_glowny.png
-  b2_R1_1511og_LC29H_najlepsze.png
-  b2_R3_1411og_LC29H_najlepsze.png
-  b2_R3_1511og_LC29H_najlepsze.png
+  b2_R1_outdoor_session_1_LC29H_geometric_rule.png
+  b2_R1_outdoor_session_3_LC29H_best_detecting.png
+  b2_R3_outdoor_session_2_LC29H_best_detecting.png
+  b2_R3_outdoor_session_3_LC29H_best_detecting.png
   best_detecting_satellite/<gesture pair>/<indoor|outdoor>/*.png (26 figures)
   accuracy_8_classes.csv  8 classes on a day not used for training, S1 and S3 (chance 12.5%)
   confusion_matrices.csv  S1 and S3, every test day - percent of repetitions of the true class

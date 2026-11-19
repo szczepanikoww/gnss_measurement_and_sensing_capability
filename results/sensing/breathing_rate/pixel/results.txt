@@ -7,29 +7,29 @@ KEY NUMBERS
 -----------
 15.11: stages with the rate within 1 /min: 16 of 16; |error| 0.02-0.25 /min
 14.11 (from the project log, both devices together): 15 of 16 stages.
-Figures widmo_*: one per stage, rows LC29H / Pixel 8 Pro (labels in Polish); sb_spectrum_*: spectra of single signals outdoors 24.10 / indoors 01.11.
+Figures spectrum_*: one per stage, rows LC29H / Pixel 8 Pro (labels in Polish); sb_spectrum_*: spectra of single signals outdoors 24.10 / indoors 01.11.
 
 FILES
 -----
-  widmo_ogrod_1511a_oddech10_1.png
-  widmo_ogrod_1511a_oddech10_2.png
-  widmo_ogrod_1511a_oddech8_1.png
-  widmo_ogrod_1511a_oddech8_2.png
-  widmo_ogrod_1511b_oddech10_1.png
-  widmo_ogrod_1511b_oddech10_2.png
-  widmo_ogrod_1511b_oddech8_1.png
-  widmo_ogrod_1511b_oddech8_2.png
-  widmo_pokoj_1511a_oddech10_1.png
-  widmo_pokoj_1511a_oddech10_2.png
-  widmo_pokoj_1511a_oddech8_1.png
-  widmo_pokoj_1511a_oddech8_2.png
-  widmo_pokoj_1511b_oddech10_1.png
-  widmo_pokoj_1511b_oddech10_2.png
-  widmo_pokoj_1511b_oddech8_1.png
-  widmo_pokoj_1511b_oddech8_2.png
-  podsumowanie.png
-  sb_spectrum_ogrod.png
-  sb_spectrum_pokoj.png
+  spectrum_outdoor_session_3_morning_6_per_min_rep1.png
+  spectrum_outdoor_session_3_morning_6_per_min_rep2.png
+  spectrum_outdoor_session_3_morning_7_5_per_min_rep1.png
+  spectrum_outdoor_session_3_morning_7_5_per_min_rep2.png
+  spectrum_outdoor_session_3_afternoon_6_per_min_rep1.png
+  spectrum_outdoor_session_3_afternoon_6_per_min_rep2.png
+  spectrum_outdoor_session_3_afternoon_7_5_per_min_rep1.png
+  spectrum_outdoor_session_3_afternoon_7_5_per_min_rep2.png
+  spectrum_room_session_4_morning_6_per_min_rep1.png
+  spectrum_room_session_4_morning_6_per_min_rep2.png
+  spectrum_room_session_4_morning_7_5_per_min_rep1.png
+  spectrum_room_session_4_morning_7_5_per_min_rep2.png
+  spectrum_room_session_4_afternoon_6_per_min_rep1.png
+  spectrum_room_session_4_afternoon_6_per_min_rep2.png
+  spectrum_room_session_4_afternoon_7_5_per_min_rep1.png
+  spectrum_room_session_4_afternoon_7_5_per_min_rep2.png
+  summary.png
+  sb_spectrum_outdoor.png
+  sb_spectrum_room.png
   stages.csv  (16 rows)
   signals.csv  (765 rows) - every signal (satellite x band) in every paced stage
   controls.csv  (48 rows) - background stages tested at the paced rates

@@ -12,4 +12,4 @@
 - LC29H and Pixel 8 Pro antennas were 0.28 m apart on the tripod (direction not recorded); the offset is not corrected
   and is part of the Pixel uncertainty.
 - Live RTK corrections: ASG-EUPOS VRS, mountpoint RTN4G_VRS_RTCM32 (port 8080). PPK base: VRS RINEX from POZGEO D
-  (not included in this repository).
+  (in `base_station_asg_eupos/`).

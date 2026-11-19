@@ -14,10 +14,10 @@ KEY NUMBERS
   indoor 17.10   Spearman: response vs number of persons: +0.23 (p 0.42)
   outdoor 24.10  1 vs 2 persons, nearest centroid, leave-one-out (chance 50%): 70% (7/10) (p 0.236)
 Conclusion: presence is visible, the number of persons is not.
-Figure raport_f2_osoby.png: indoor session b only, Polish labels (report of 23.10).
+Figure detection_by_number_of_persons.png: indoor session b only, Polish labels (report of 23.10).
 
 FILES
 -----
-  raport_f2_osoby.png
+  detection_by_number_of_persons.png
   detection_by_number_of_persons.csv  (5 rows)
   number_of_persons_tests.csv  (3 rows)
