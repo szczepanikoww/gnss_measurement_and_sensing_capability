@@ -1,0 +1,37 @@
+protokol: b  (z pomocnikami: pusty pokoj 5 min, 1/2/3 osoby po 5 x 30 s, pusty pokoj 5 min (N1/N2/N3 przeplatane losowo))
+parametry: osob=2 powt=100 cykle=10 pelne=False losowo=True ziarno=35437 ogrod=4.0 od=None szybko=1.0 zapowiedz=5
+start (UTC): 2026-10-24 16:36:59.244
+czas protokolu: 20.5 min
+
+kroki (etap, powt, stan, s, rytm):
+  tlo_start 1 PUSTY_POKOJ 300 None
+  osoby1 0 SPOCZYNEK 30 None
+  osoby1 1 N1 30 None
+  osoby1 1 SPOCZYNEK 30 None
+  osoby1 2 N1 30 None
+  osoby1 2 SPOCZYNEK 30 None
+  osoby1 3 N1 30 None
+  osoby1 3 SPOCZYNEK 30 None
+  osoby2 1 N2 30 None
+  osoby2 1 SPOCZYNEK 30 None
+  osoby2 2 N2 30 None
+  osoby2 2 SPOCZYNEK 30 None
+  osoby1 4 N1 30 None
+  osoby1 4 SPOCZYNEK 30 None
+  osoby2 3 N2 30 None
+  osoby2 3 SPOCZYNEK 30 None
+  osoby2 4 N2 30 None
+  osoby2 4 SPOCZYNEK 30 None
+  osoby1 5 N1 30 None
+  osoby1 5 SPOCZYNEK 30 None
+  osoby2 5 N2 30 None
+  osoby2 5 SPOCZYNEK 30 None
+  tlo_koniec 1 PUSTY_POKOJ 300 None
+
+opisy stanow:
+  osoby1       N1             1 OSOBA: A na osi 1,0 m; B 4,0 m za statywem
+  osoby1       SPOCZYNEK      WROC(CIE) 4,0 m od statywu, po stronie PRZECIWNEJ do osi, nieruchomo
+  osoby2       N2             2 OSOBY: A na osi 1,0 m + B 1,0 m od statywu, 80 cm w LEWO
+  osoby2       SPOCZYNEK      WROC(CIE) 4,0 m od statywu, po stronie PRZECIWNEJ do osi, nieruchomo
+  tlo_koniec   PUSTY_POKOJ    WSZYSCY 4,0 m od statywu, po stronie PRZECIWNEJ do osi
+  tlo_start    PUSTY_POKOJ    WSZYSCY 4,0 m od statywu, po stronie PRZECIWNEJ do osi

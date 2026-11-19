@@ -1,0 +1,131 @@
+protokol: a  (sam: tlo, PRZED x8, kontrola negatywna BOK, odleglosc 1,0/1,5 m, czas 10/5/3/1 s)
+parametry: osob=3 od=None szybko=1.0 zapowiedz=5
+start (UTC): 2026-10-17 15:00:19.208
+czas protokolu: 45.2 min
+
+kroki (etap, powt, stan, s, rytm):
+  tlo_start 1 PUSTKA 300 None
+  kontrola 1 PRZED 30 None
+  kontrola 1 SPOCZYNEK 30 None
+  kontrola 2 PRZED 30 None
+  kontrola 2 SPOCZYNEK 30 None
+  kontrola 3 PRZED 30 None
+  kontrola 3 SPOCZYNEK 30 None
+  kontrola 4 PRZED 30 None
+  kontrola 4 SPOCZYNEK 30 None
+  kontrola 5 PRZED 30 None
+  kontrola 5 SPOCZYNEK 30 None
+  kontrola 6 PRZED 30 None
+  kontrola 6 SPOCZYNEK 30 None
+  kontrola 7 PRZED 30 None
+  kontrola 7 SPOCZYNEK 30 None
+  kontrola 8 PRZED 30 None
+  kontrola 8 SPOCZYNEK 30 None
+  negatyw 1 BOK10 30 None
+  negatyw 1 SPOCZYNEK 30 None
+  negatyw 2 BOK10 30 None
+  negatyw 2 SPOCZYNEK 30 None
+  negatyw 3 BOK10 30 None
+  negatyw 3 SPOCZYNEK 30 None
+  negatyw 4 BOK10 30 None
+  negatyw 4 SPOCZYNEK 30 None
+  negatyw 5 BOK10 30 None
+  negatyw 5 SPOCZYNEK 30 None
+  negatyw 6 BOK10 30 None
+  negatyw 6 SPOCZYNEK 30 None
+  odl10 0 BOK10 30 None
+  odl10 1 O10 30 None
+  odl10 1 BOK10 30 None
+  odl10 2 O10 30 None
+  odl10 2 BOK10 30 None
+  odl10 3 O10 30 None
+  odl10 3 BOK10 30 None
+  odl10 4 O10 30 None
+  odl10 4 BOK10 30 None
+  odl10 5 O10 30 None
+  odl10 5 BOK10 30 None
+  odl10 6 O10 30 None
+  odl10 6 BOK10 30 None
+  odl15 0 BOK15 30 None
+  odl15 1 O15 30 None
+  odl15 1 BOK15 30 None
+  odl15 2 O15 30 None
+  odl15 2 BOK15 30 None
+  odl15 3 O15 30 None
+  odl15 3 BOK15 30 None
+  odl15 4 O15 30 None
+  odl15 4 BOK15 30 None
+  odl15 5 O15 30 None
+  odl15 5 BOK15 30 None
+  odl15 6 O15 30 None
+  odl15 6 BOK15 30 None
+  czas10 0 BOK10 20 None
+  czas10 1 O10 10 None
+  czas10 1 BOK10 20 None
+  czas10 2 O10 10 None
+  czas10 2 BOK10 20 None
+  czas10 3 O10 10 None
+  czas10 3 BOK10 20 None
+  czas10 4 O10 10 None
+  czas10 4 BOK10 20 None
+  czas10 5 O10 10 None
+  czas10 5 BOK10 20 None
+  czas10 6 O10 10 None
+  czas10 6 BOK10 20 None
+  czas5 1 O10 5 None
+  czas5 1 BOK10 20 None
+  czas5 2 O10 5 None
+  czas5 2 BOK10 20 None
+  czas5 3 O10 5 None
+  czas5 3 BOK10 20 None
+  czas5 4 O10 5 None
+  czas5 4 BOK10 20 None
+  czas5 5 O10 5 None
+  czas5 5 BOK10 20 None
+  czas5 6 O10 5 None
+  czas5 6 BOK10 20 None
+  czas3 1 O10 3 None
+  czas3 1 BOK10 20 None
+  czas3 2 O10 3 None
+  czas3 2 BOK10 20 None
+  czas3 3 O10 3 None
+  czas3 3 BOK10 20 None
+  czas3 4 O10 3 None
+  czas3 4 BOK10 20 None
+  czas3 5 O10 3 None
+  czas3 5 BOK10 20 None
+  czas3 6 O10 3 None
+  czas3 6 BOK10 20 None
+  czas1 1 O10 1 None
+  czas1 1 BOK10 20 None
+  czas1 2 O10 1 None
+  czas1 2 BOK10 20 None
+  czas1 3 O10 1 None
+  czas1 3 BOK10 20 None
+  czas1 4 O10 1 None
+  czas1 4 BOK10 20 None
+  czas1 5 O10 1 None
+  czas1 5 BOK10 20 None
+  czas1 6 O10 1 None
+  czas1 6 BOK10 20 None
+  tlo_koniec 1 PUSTKA 180 None
+
+opisy stanow:
+  czas1        BOK10          STAN z boku: 1,0 m od statywu, 80 cm w LEWO od osi
+  czas1        O10            KROK na os 1,0 m i OD RAZU z powrotem
+  czas10       BOK10          STAN z boku: 1,0 m od statywu, 80 cm w LEWO od osi
+  czas10       O10            WEJDZ na os, znacznik 1,0 m, przodem do okna
+  czas3        BOK10          STAN z boku: 1,0 m od statywu, 80 cm w LEWO od osi
+  czas3        O10            WEJDZ na os, znacznik 1,0 m, przodem do okna
+  czas5        BOK10          STAN z boku: 1,0 m od statywu, 80 cm w LEWO od osi
+  czas5        O10            WEJDZ na os, znacznik 1,0 m, przodem do okna
+  kontrola     PRZED          STAN 20-30 cm PRZED antenami, na osi (od strony okna)
+  kontrola     SPOCZYNEK      WROC 1 m za statyw
+  negatyw      BOK10          STAN z boku (BOK10) - kontrola negatywna, nieruchomo
+  negatyw      SPOCZYNEK      WROC 1 m za statyw
+  odl10        BOK10          STAN z boku: 1,0 m od statywu, 80 cm w LEWO od osi
+  odl10        O10            WEJDZ na os, znacznik 1,0 m, przodem do okna
+  odl15        BOK15          STAN z boku: 1,5 m od statywu, 80 cm w LEWO od osi
+  odl15        O15            WEJDZ na os, znacznik 1,5 m, przodem do okna
+  tlo_koniec   PUSTKA         STOJ 1 m ZA statywem, nieruchomo (wszyscy)
+  tlo_start    PUSTKA         STOJ 1 m ZA statywem, nieruchomo (wszyscy)
