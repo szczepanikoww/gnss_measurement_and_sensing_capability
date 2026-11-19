@@ -1,8 +1,25 @@
-section,place,device,item,measure,value,lo,hi,n,n_neg,chance
-"gestures, 8 classes, within the day",Outdoor 24.10,LC29H,signal = subcarrier,accuracy,0.3425,0.29769101816545734,0.39030535459666654,400,,0.125
-"gestures, 8 classes, within the day",Indoor 17.10,LC29H,signal = subcarrier,accuracy,0.6036,0.568777536557262,0.6374031140330065,777,,0.125
-"gestures, 8 classes, another day",Indoor 13.11,LC29H,signal = subcarrier,accuracy,0.2875,0.19986924232910197,0.3946034630166183,80,,0.125
-"gestures, 8 classes, another day",Indoor 14.11,LC29H,signal = subcarrier,accuracy,0.4583333333333333,0.37186128717406863,0.5473903100670041,120,,0.125
-"gestures, 8 classes, another day",Outdoor 14.11,LC29H,signal = subcarrier,accuracy,0.21666666666666667,0.15236723520915835,0.2985436260301373,120,,0.125
-"gestures, 8 classes, another day",Indoor 15.11,LC29H,signal = subcarrier,accuracy,0.31666666666666665,0.24022834549821193,0.4044786823625087,120,,0.125
-"gestures, 8 classes, another day",Outdoor 15.11,LC29H,signal = subcarrier,accuracy,0.35,0.2705189953289611,0.4387867547389012,120,,0.125
+test_day,device,training,scenario,method,main,correct,n,accuracy,ci_lo,ci_hi,chance,p_perm,significant_bonferroni_72_per_day,no_decision,session_recognition_accuracy,within_session_accuracy
+Indoor 13.11,LC29H,"S1: same place, other days (Indoor 14.11 + Indoor 15.11)",S1,signal = subcarrier,True,27,80,0.3375,0.2435,0.4464,0.125,0.1214,False,0,0.5625,0.6
+Indoor 13.11,LC29H,"S1: same place, other days (Indoor 14.11 + Indoor 15.11)",S1,level control (signal = subcarrier),False,16,80,0.2,0.127,0.3005,0.125,0.109,False,0,0.3125,0.64
+Indoor 13.11,LC29H,S3: all other sessions (Indoor 14.11 + Indoor 15.11 + Outdoor 24.10 + Outdoor 14.11 + Outdoor 15.11),S3,signal = subcarrier,True,29,80,0.3625,0.2657,0.4719,0.125,0.0149,False,0,0.5375,0.6744
+Indoor 13.11,LC29H,S3: all other sessions (Indoor 14.11 + Indoor 15.11 + Outdoor 24.10 + Outdoor 14.11 + Outdoor 15.11),S3,level control (signal = subcarrier),False,15,80,0.1875,0.1171,0.2866,0.125,0.2872,False,0,0.325,0.5769
+Indoor 14.11,LC29H,"S1: same place, other days (Indoor 13.11 + Indoor 15.11)",S1,signal = subcarrier,True,55,120,0.4583,0.3719,0.5474,0.125,0.0002,True,1,0.6417,0.7143
+Indoor 14.11,LC29H,"S1: same place, other days (Indoor 13.11 + Indoor 15.11)",S1,level control (signal = subcarrier),False,27,120,0.225,0.1595,0.3076,0.125,0.0005999,False,1,0.325,0.6923
+Indoor 14.11,LC29H,S3: all other sessions (Indoor 13.11 + Indoor 15.11 + Outdoor 24.10 + Outdoor 14.11 + Outdoor 15.11),S3,signal = subcarrier,True,58,120,0.4833,0.3958,0.5719,0.125,9.999e-05,True,1,0.6667,0.725
+Indoor 14.11,LC29H,S3: all other sessions (Indoor 13.11 + Indoor 15.11 + Outdoor 24.10 + Outdoor 14.11 + Outdoor 15.11),S3,level control (signal = subcarrier),False,16,120,0.1333,0.08377,0.2056,0.125,0.7012,False,1,0.2833,0.4706
+Indoor 15.11,LC29H,"S1: same place, other days (Indoor 13.11 + Indoor 14.11)",S1,signal = subcarrier,True,46,120,0.3833,0.3012,0.4727,0.125,0.0121,False,4,0.6,0.6389
+Indoor 15.11,LC29H,"S1: same place, other days (Indoor 13.11 + Indoor 14.11)",S1,level control (signal = subcarrier),False,7,120,0.05833,0.02854,0.1155,0.125,0.3917,False,4,0.1,0.5833
+Indoor 15.11,LC29H,S3: all other sessions (Indoor 13.11 + Indoor 14.11 + Outdoor 24.10 + Outdoor 14.11 + Outdoor 15.11),S3,signal = subcarrier,True,47,120,0.3917,0.309,0.4811,0.125,0.0122,False,4,0.6167,0.6351
+Indoor 15.11,LC29H,S3: all other sessions (Indoor 13.11 + Indoor 14.11 + Outdoor 24.10 + Outdoor 14.11 + Outdoor 15.11),S3,level control (signal = subcarrier),False,17,120,0.1417,0.09037,0.2152,0.125,0.3513,False,4,0.2583,0.5484
+Outdoor 24.10,LC29H,"S1: same place, other days (Outdoor 14.11 + Outdoor 15.11)",S1,signal = subcarrier,True,57,400,0.1425,0.1116,0.1802,0.125,0.9757,False,0,0.34,0.4191
+Outdoor 24.10,LC29H,"S1: same place, other days (Outdoor 14.11 + Outdoor 15.11)",S1,level control (signal = subcarrier),False,43,400,0.1075,0.08079,0.1417,0.125,0.8948,False,0,0.2325,0.4624
+Outdoor 24.10,LC29H,S3: all other sessions (Indoor 13.11 + Indoor 14.11 + Indoor 15.11 + Outdoor 14.11 + Outdoor 15.11),S3,signal = subcarrier,True,59,400,0.1475,0.1161,0.1856,0.125,0.994,False,0,0.3675,0.4014
+Outdoor 24.10,LC29H,S3: all other sessions (Indoor 13.11 + Indoor 14.11 + Indoor 15.11 + Outdoor 14.11 + Outdoor 15.11),S3,level control (signal = subcarrier),False,50,400,0.125,0.09611,0.161,0.125,0.5948,False,0,0.2525,0.495
+Outdoor 14.11,LC29H,"S1: same place, other days (Outdoor 24.10 + Outdoor 15.11)",S1,signal = subcarrier,True,35,120,0.2917,0.2178,0.3784,0.125,0.1145,False,0,0.5,0.5833
+Outdoor 14.11,LC29H,"S1: same place, other days (Outdoor 24.10 + Outdoor 15.11)",S1,level control (signal = subcarrier),False,19,120,0.1583,0.1038,0.2341,0.125,0.012,False,0,0.225,0.7037
+Outdoor 14.11,LC29H,S3: all other sessions (Indoor 13.11 + Indoor 14.11 + Indoor 15.11 + Outdoor 24.10 + Outdoor 15.11),S3,signal = subcarrier,True,43,120,0.3583,0.2782,0.4473,0.125,0.0011,False,0,0.5167,0.6935
+Outdoor 14.11,LC29H,S3: all other sessions (Indoor 13.11 + Indoor 14.11 + Indoor 15.11 + Outdoor 24.10 + Outdoor 15.11),S3,level control (signal = subcarrier),False,11,120,0.09167,0.05196,0.1567,0.125,0.5977,False,0,0.1833,0.5
+Outdoor 15.11,LC29H,"S1: same place, other days (Outdoor 24.10 + Outdoor 14.11)",S1,signal = subcarrier,True,32,120,0.2667,0.1957,0.3521,0.125,0.3671,False,0,0.5083,0.5246
+Outdoor 15.11,LC29H,"S1: same place, other days (Outdoor 24.10 + Outdoor 14.11)",S1,level control (signal = subcarrier),False,14,120,0.1167,0.07078,0.1863,0.125,1,False,0,0.2417,0.4828
+Outdoor 15.11,LC29H,S3: all other sessions (Indoor 13.11 + Indoor 14.11 + Indoor 15.11 + Outdoor 24.10 + Outdoor 14.11),S3,signal = subcarrier,True,61,120,0.5083,0.42,0.5961,0.125,9.999e-05,True,0,0.6083,0.8356
+Outdoor 15.11,LC29H,S3: all other sessions (Indoor 13.11 + Indoor 14.11 + Indoor 15.11 + Outdoor 24.10 + Outdoor 14.11),S3,level control (signal = subcarrier),False,16,120,0.1333,0.08377,0.2056,0.125,0.4995,False,0,0.2583,0.5161

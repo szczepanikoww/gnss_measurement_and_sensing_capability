@@ -1,8 +1,25 @@
-section,place,device,item,measure,value,lo,hi,n,n_neg,chance
-"gestures, 8 classes, within the day",Outdoor 24.10,Pixel,signal = subcarrier,accuracy,0.4225,0.3750554233825143,0.47141898226234036,400,,0.125
-"gestures, 8 classes, within the day",Indoor 17.10,Pixel,signal = subcarrier,accuracy,0.3771,0.34370510446280605,0.411704143051248,777,,0.125
-"gestures, 8 classes, another day",Indoor 13.11,Pixel,signal = subcarrier,accuracy,0.35,0.2545455046785529,0.45919993438901435,80,,0.125
-"gestures, 8 classes, another day",Indoor 14.11,Pixel,signal = subcarrier,accuracy,0.4083333333333333,0.32456134485557814,0.49779216907478213,120,,0.125
-"gestures, 8 classes, another day",Outdoor 14.11,Pixel,signal = subcarrier,accuracy,0.3416666666666667,0.26290438311898456,0.4302516863970923,120,,0.125
-"gestures, 8 classes, another day",Indoor 15.11,Pixel,signal = subcarrier,accuracy,0.35,0.2705189953289611,0.4387867547389012,120,,0.125
-"gestures, 8 classes, another day",Outdoor 15.11,Pixel,signal = subcarrier,accuracy,0.2916666666666667,0.21781563569134585,0.37844235051401853,120,,0.125
+test_day,device,training,scenario,method,main,correct,n,accuracy,ci_lo,ci_hi,chance,p_perm,significant_bonferroni_72_per_day,no_decision,session_recognition_accuracy,within_session_accuracy
+Indoor 13.11,Pixel,"S1: same place, other days (Indoor 14.11 + Indoor 15.11)",S1,signal = subcarrier,True,30,80,0.375,0.2769,0.4845,0.125,0.0002,True,0,0.45,0.8333
+Indoor 13.11,Pixel,"S1: same place, other days (Indoor 14.11 + Indoor 15.11)",S1,level control (signal = subcarrier),False,15,80,0.1875,0.1171,0.2866,0.125,0.08839,False,0,0.3,0.625
+Indoor 13.11,Pixel,S3: all other sessions (Indoor 14.11 + Indoor 15.11 + Outdoor 24.10 + Outdoor 14.11 + Outdoor 15.11),S3,signal = subcarrier,True,26,80,0.325,0.2324,0.4336,0.125,0.0241,False,0,0.4875,0.6667
+Indoor 13.11,Pixel,S3: all other sessions (Indoor 14.11 + Indoor 15.11 + Outdoor 24.10 + Outdoor 14.11 + Outdoor 15.11),S3,level control (signal = subcarrier),False,12,80,0.15,0.08794,0.2441,0.125,0.2152,False,0,0.275,0.5455
+Indoor 14.11,Pixel,"S1: same place, other days (Indoor 13.11 + Indoor 15.11)",S1,signal = subcarrier,True,52,120,0.4333,0.3481,0.5227,0.125,9.999e-05,True,0,0.5583,0.7761
+Indoor 14.11,Pixel,"S1: same place, other days (Indoor 13.11 + Indoor 15.11)",S1,level control (signal = subcarrier),False,24,120,0.2,0.1382,0.2804,0.125,0.2873,False,0,0.3667,0.5455
+Indoor 14.11,Pixel,S3: all other sessions (Indoor 13.11 + Indoor 15.11 + Outdoor 24.10 + Outdoor 14.11 + Outdoor 15.11),S3,signal = subcarrier,True,50,120,0.4167,0.3324,0.5061,0.125,9.999e-05,True,0,0.5417,0.7692
+Indoor 14.11,Pixel,S3: all other sessions (Indoor 13.11 + Indoor 15.11 + Outdoor 24.10 + Outdoor 14.11 + Outdoor 15.11),S3,level control (signal = subcarrier),False,23,120,0.1917,0.1312,0.2712,0.125,0.3184,False,0,0.35,0.5476
+Indoor 15.11,Pixel,"S1: same place, other days (Indoor 13.11 + Indoor 14.11)",S1,signal = subcarrier,True,21,120,0.175,0.1174,0.2528,0.125,0.9594,False,0,0.4333,0.4038
+Indoor 15.11,Pixel,"S1: same place, other days (Indoor 13.11 + Indoor 14.11)",S1,level control (signal = subcarrier),False,19,120,0.1583,0.1038,0.2341,0.125,0.09769,False,0,0.2583,0.6129
+Indoor 15.11,Pixel,S3: all other sessions (Indoor 13.11 + Indoor 14.11 + Outdoor 24.10 + Outdoor 14.11 + Outdoor 15.11),S3,signal = subcarrier,True,32,120,0.2667,0.1957,0.3521,0.125,0.0369,False,0,0.425,0.6275
+Indoor 15.11,Pixel,S3: all other sessions (Indoor 13.11 + Indoor 14.11 + Outdoor 24.10 + Outdoor 14.11 + Outdoor 15.11),S3,level control (signal = subcarrier),False,15,120,0.125,0.07723,0.196,0.125,0.5052,False,0,0.2417,0.5172
+Outdoor 24.10,Pixel,"S1: same place, other days (Outdoor 14.11 + Outdoor 15.11)",S1,signal = subcarrier,True,75,400,0.1875,0.1523,0.2287,0.125,0.8686,False,0,0.4075,0.4601
+Outdoor 24.10,Pixel,"S1: same place, other days (Outdoor 14.11 + Outdoor 15.11)",S1,level control (signal = subcarrier),False,47,400,0.1175,0.08952,0.1528,0.125,0.6529,False,0,0.24,0.4896
+Outdoor 24.10,Pixel,S3: all other sessions (Indoor 13.11 + Indoor 14.11 + Indoor 15.11 + Outdoor 14.11 + Outdoor 15.11),S3,signal = subcarrier,True,89,400,0.2225,0.1845,0.2658,0.125,0.8721,False,0,0.4825,0.4611
+Outdoor 24.10,Pixel,S3: all other sessions (Indoor 13.11 + Indoor 14.11 + Indoor 15.11 + Outdoor 14.11 + Outdoor 15.11),S3,level control (signal = subcarrier),False,57,400,0.1425,0.1116,0.1802,0.125,0.3768,False,0,0.275,0.5182
+Outdoor 14.11,Pixel,"S1: same place, other days (Outdoor 24.10 + Outdoor 15.11)",S1,signal = subcarrier,True,36,120,0.3,0.2253,0.3872,0.125,0.503,False,0,0.5917,0.507
+Outdoor 14.11,Pixel,"S1: same place, other days (Outdoor 24.10 + Outdoor 15.11)",S1,level control (signal = subcarrier),False,12,120,0.1,0.05813,0.1667,0.125,0.6545,False,0,0.2083,0.48
+Outdoor 14.11,Pixel,S3: all other sessions (Indoor 13.11 + Indoor 14.11 + Indoor 15.11 + Outdoor 24.10 + Outdoor 15.11),S3,signal = subcarrier,True,54,120,0.45,0.3639,0.5392,0.125,0.0004,True,0,0.6667,0.675
+Outdoor 14.11,Pixel,S3: all other sessions (Indoor 13.11 + Indoor 14.11 + Indoor 15.11 + Outdoor 24.10 + Outdoor 15.11),S3,level control (signal = subcarrier),False,27,120,0.225,0.1595,0.3076,0.125,0.4375,False,0,0.4333,0.5192
+Outdoor 15.11,Pixel,"S1: same place, other days (Outdoor 24.10 + Outdoor 14.11)",S1,signal = subcarrier,True,41,120,0.3417,0.2629,0.4303,0.125,0.0301,False,0,0.55,0.6212
+Outdoor 15.11,Pixel,"S1: same place, other days (Outdoor 24.10 + Outdoor 14.11)",S1,level control (signal = subcarrier),False,14,120,0.1167,0.07078,0.1863,0.125,0.07889,False,0,0.175,0.6667
+Outdoor 15.11,Pixel,S3: all other sessions (Indoor 13.11 + Indoor 14.11 + Indoor 15.11 + Outdoor 24.10 + Outdoor 14.11),S3,signal = subcarrier,True,42,120,0.35,0.2705,0.4388,0.125,0.005299,False,0,0.5167,0.6774
+Outdoor 15.11,Pixel,S3: all other sessions (Indoor 13.11 + Indoor 14.11 + Indoor 15.11 + Outdoor 24.10 + Outdoor 14.11),S3,level control (signal = subcarrier),False,14,120,0.1167,0.07078,0.1863,0.125,0.4981,False,0,0.225,0.5185

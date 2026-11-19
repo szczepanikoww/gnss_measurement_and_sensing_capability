@@ -1,33 +1,17 @@
 section,place,device,item,measure,value,lo,hi,n,n_neg,chance
-"gestures, within the day",Indoor 17.10,LC29H,Wave L: class vs other classes,AUC,0.549,0.4692551865830427,0.6287448134169574,100,100.0,0.5
-"gestures, within the day",Indoor 17.10,LC29H,Wave L: level control,AUC,0.686,0.6126961674786143,0.7593038325213858,100,100.0,0.5
 "gestures, within the day",Outdoor 24.10,LC29H,Wave L: class vs other classes,AUC,0.76,0.665826422014567,0.854173577985433,50,50.0,0.5
-"gestures, within the day",Outdoor 24.10,LC29H,Wave L: level control,AUC,0.519,0.40537687360114427,0.6326231263988558,50,50.0,0.5
-"gestures, within the day",Indoor 17.10,LC29H,Wave R: class vs other classes,AUC,0.87,0.8196076069835918,0.9203923930164082,100,100.0,0.5
-"gestures, within the day",Indoor 17.10,LC29H,Wave R: level control,AUC,0.686,0.6126961674786143,0.7593038325213858,100,100.0,0.5
+"gestures, within the day",Outdoor 24.10,LC29H,Wave L: level control,AUC,0.519,0.4053768736011442,0.6326231263988558,50,50.0,0.5
 "gestures, within the day",Outdoor 24.10,LC29H,Wave R: class vs other classes,AUC,0.649,0.5414987446443598,0.7565012553556403,50,50.0,0.5
-"gestures, within the day",Outdoor 24.10,LC29H,Wave R: level control,AUC,0.519,0.40537687360114427,0.6326231263988558,50,50.0,0.5
-"gestures, within the day",Indoor 17.10,LC29H,Arm up: class vs other classes,AUC,0.705,0.633221927283022,0.776778072716978,100,100.0,0.5
-"gestures, within the day",Indoor 17.10,LC29H,Arm up: level control,AUC,0.789,0.7260765618009144,0.8519234381990857,100,100.0,0.5
+"gestures, within the day",Outdoor 24.10,LC29H,Wave R: level control,AUC,0.519,0.4053768736011442,0.6326231263988558,50,50.0,0.5
 "gestures, within the day",Outdoor 24.10,LC29H,Arm up: class vs other classes,AUC,0.669,0.5633137208290198,0.7746862791709803,50,50.0,0.5
-"gestures, within the day",Outdoor 24.10,LC29H,Arm up: level control,AUC,0.514,0.40033123817758337,0.6276687618224166,50,50.0,0.5
-"gestures, within the day",Indoor 17.10,LC29H,Knee up: class vs other classes,AUC,0.758,0.6913841704730376,0.8246158295269624,100,100.0,0.5
-"gestures, within the day",Indoor 17.10,LC29H,Knee up: level control,AUC,0.789,0.7260765618009144,0.8519234381990857,100,100.0,0.5
+"gestures, within the day",Outdoor 24.10,LC29H,Arm up: level control,AUC,0.514,0.4003312381775833,0.6276687618224166,50,50.0,0.5
 "gestures, within the day",Outdoor 24.10,LC29H,Knee up: class vs other classes,AUC,0.782,0.6914905479232809,0.8725094520767191,50,50.0,0.5
-"gestures, within the day",Outdoor 24.10,LC29H,Knee up: level control,AUC,0.514,0.40033123817758337,0.6276687618224166,50,50.0,0.5
-"gestures, within the day",Indoor 17.10,LC29H,Squat: class vs other classes,AUC,1.0,1.0,1.0,89,88.0,0.5
-"gestures, within the day",Indoor 17.10,LC29H,Squat: level control,AUC,0.964,0.9357875120371343,0.9922124879628657,89,88.0,0.5
-"gestures, within the day",Outdoor 24.10,LC29H,Squat: class vs other classes,AUC,0.993,0.9764144896479391,1.0,50,50.0,0.5
+"gestures, within the day",Outdoor 24.10,LC29H,Knee up: level control,AUC,0.514,0.4003312381775833,0.6276687618224166,50,50.0,0.5
+"gestures, within the day",Outdoor 24.10,LC29H,Squat: class vs other classes,AUC,0.993,0.9764144896479392,1.0,50,50.0,0.5
 "gestures, within the day",Outdoor 24.10,LC29H,Squat: level control,AUC,0.671,0.5655086900477677,0.7764913099522324,50,50.0,0.5
-"gestures, within the day",Indoor 17.10,LC29H,Stand up: class vs other classes,AUC,1.0,1.0,1.0,88,89.0,0.5
-"gestures, within the day",Indoor 17.10,LC29H,Stand up: level control,AUC,0.964,0.9356502585890909,0.992349741410909,88,89.0,0.5
 "gestures, within the day",Outdoor 24.10,LC29H,Stand up: class vs other classes,AUC,0.992,0.9742659160023618,1.0,50,50.0,0.5
 "gestures, within the day",Outdoor 24.10,LC29H,Stand up: level control,AUC,0.671,0.5655086900477677,0.7764913099522324,50,50.0,0.5
-"gestures, within the day",Indoor 17.10,LC29H,Turn: class vs other classes,AUC,0.616,0.5384374308446155,0.6935625691553845,100,100.0,0.5
-"gestures, within the day",Indoor 17.10,LC29H,Turn: level control,AUC,0.949,0.9173117528080261,0.9806882471919738,100,100.0,0.5
-"gestures, within the day",Outdoor 24.10,LC29H,Turn: class vs other classes,AUC,0.344,0.23710631167964286,0.4508936883203571,50,50.0,0.5
-"gestures, within the day",Outdoor 24.10,LC29H,Turn: level control,AUC,0.45,0.33696927648650365,0.5630307235134964,50,50.0,0.5
-"gestures, within the day",Indoor 17.10,LC29H,Walk: class vs other classes,AUC,0.766,0.7002866859192718,0.8317133140807282,100,100.0,0.5
-"gestures, within the day",Indoor 17.10,LC29H,Walk: level control,AUC,0.949,0.9173117528080261,0.9806882471919738,100,100.0,0.5
+"gestures, within the day",Outdoor 24.10,LC29H,Turn: class vs other classes,AUC,0.344,0.2371063116796428,0.4508936883203571,50,50.0,0.5
+"gestures, within the day",Outdoor 24.10,LC29H,Turn: level control,AUC,0.45,0.3369692764865036,0.5630307235134964,50,50.0,0.5
 "gestures, within the day",Outdoor 24.10,LC29H,Walk: class vs other classes,AUC,0.917,0.8595772099750353,0.9744227900249648,50,50.0,0.5
-"gestures, within the day",Outdoor 24.10,LC29H,Walk: level control,AUC,0.45,0.33696927648650365,0.5630307235134964,50,50.0,0.5
+"gestures, within the day",Outdoor 24.10,LC29H,Walk: level control,AUC,0.45,0.3369692764865036,0.5630307235134964,50,50.0,0.5

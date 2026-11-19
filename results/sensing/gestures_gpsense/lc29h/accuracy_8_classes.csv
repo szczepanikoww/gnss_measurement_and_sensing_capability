@@ -1,8 +1,13 @@
-section,place,device,item,measure,value,lo,hi,n,n_neg,chance
-"gestures, 8 classes, within the day",Outdoor 24.10,LC29H,GPSense (reimplementation),accuracy,0.1,0.07429925896513231,0.1333105766212138,400,,0.125
-"gestures, 8 classes, within the day",Indoor 17.10,LC29H,GPSense (reimplementation),accuracy,0.1866,0.1607724469149013,0.21551118344233663,777,,0.125
-"gestures, 8 classes, another day",Indoor 13.11,LC29H,GPSense (reimplementation),accuracy,0.1225,0.06751684390441974,0.2120758444156245,80,,0.125
-"gestures, 8 classes, another day",Indoor 14.11,LC29H,GPSense (reimplementation),accuracy,0.13416666666666666,0.08442322551448633,0.2066057982621336,120,,0.125
-"gestures, 8 classes, another day",Outdoor 14.11,LC29H,GPSense (reimplementation),accuracy,0.1275,0.07918646661306535,0.1989228127221263,120,,0.125
-"gestures, 8 classes, another day",Indoor 15.11,LC29H,GPSense (reimplementation),accuracy,0.0825,0.04529402133377963,0.14560698302177075,120,,0.125
-"gestures, 8 classes, another day",Outdoor 15.11,LC29H,GPSense (reimplementation),accuracy,0.16333333333333333,0.10783708502304114,0.23971582068482777,120,,0.125
+test_day,device,training,scenario,method,main,correct,n,accuracy,ci_lo,ci_hi,chance,p_perm,significant_bonferroni_72_per_day,no_decision,session_recognition_accuracy,within_session_accuracy
+Indoor 13.11,LC29H,"S1: same place, other days (Indoor 14.11 + Indoor 15.11)",S1,GPSense (reimplementation),True,8.6,80,0.1075,0.05679,0.1942,0.125,0.722,False,13.2,0.2238,0.4804
+Indoor 13.11,LC29H,S3: all other sessions (Indoor 14.11 + Indoor 15.11 + Outdoor 24.10 + Outdoor 14.11 + Outdoor 15.11),S3,GPSense (reimplementation),True,10.7,80,0.1338,0.07576,0.2253,0.125,0.0326,False,5.2,0.2375,0.5632
+Indoor 14.11,LC29H,"S1: same place, other days (Indoor 13.11 + Indoor 15.11)",S1,GPSense (reimplementation),True,15.5,120,0.1292,0.08049,0.2008,0.125,0.9985,False,9.6,0.3017,0.4282
+Indoor 14.11,LC29H,S3: all other sessions (Indoor 13.11 + Indoor 15.11 + Outdoor 24.10 + Outdoor 14.11 + Outdoor 15.11),S3,GPSense (reimplementation),True,17.9,120,0.1492,0.09637,0.2237,0.125,0.6964,False,8.9,0.3058,0.4877
+Indoor 15.11,LC29H,"S1: same place, other days (Indoor 13.11 + Indoor 14.11)",S1,GPSense (reimplementation),True,14,120,0.1167,0.07078,0.1863,0.125,0.4486,False,14,0.2308,0.5054
+Indoor 15.11,LC29H,S3: all other sessions (Indoor 13.11 + Indoor 14.11 + Outdoor 24.10 + Outdoor 14.11 + Outdoor 15.11),S3,GPSense (reimplementation),True,9.8,120,0.08167,0.0447,0.1446,0.125,0.4941,False,13,0.1625,0.5026
+Outdoor 24.10,LC29H,"S1: same place, other days (Outdoor 14.11 + Outdoor 15.11)",S1,GPSense (reimplementation),True,50.8,400,0.127,0.09788,0.1632,0.125,0.6314,False,0,0.2565,0.4951
+Outdoor 24.10,LC29H,S3: all other sessions (Indoor 13.11 + Indoor 14.11 + Indoor 15.11 + Outdoor 14.11 + Outdoor 15.11),S3,GPSense (reimplementation),True,38.6,400,0.0965,0.07128,0.1294,0.125,0.9879,False,0,0.2087,0.4623
+Outdoor 14.11,LC29H,"S1: same place, other days (Outdoor 24.10 + Outdoor 15.11)",S1,GPSense (reimplementation),True,15.6,120,0.13,0.08114,0.2018,0.125,0.3286,False,0,0.2533,0.5132
+Outdoor 14.11,LC29H,S3: all other sessions (Indoor 13.11 + Indoor 14.11 + Indoor 15.11 + Outdoor 24.10 + Outdoor 15.11),S3,GPSense (reimplementation),True,14.3,120,0.1192,0.07271,0.1893,0.125,0.9347,False,0,0.2592,0.4598
+Outdoor 15.11,LC29H,"S1: same place, other days (Outdoor 24.10 + Outdoor 14.11)",S1,GPSense (reimplementation),True,12,120,0.1,0.05813,0.1667,0.125,0.889,False,0,0.2158,0.4633
+Outdoor 15.11,LC29H,S3: all other sessions (Indoor 13.11 + Indoor 14.11 + Indoor 15.11 + Outdoor 24.10 + Outdoor 14.11),S3,GPSense (reimplementation),True,12.4,120,0.1033,0.06063,0.1706,0.125,0.8286,False,0,0.2175,0.4751

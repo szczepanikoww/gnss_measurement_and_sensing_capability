@@ -1,0 +1,121 @@
+day,device,recording,pair,method,main,correct,n,accuracy,ci_lo,ci_hi,chance,p_value,significant_bonferroni_144
+Outdoor 24.10,LC29H,g1,wave L / wave R (g1),signal = subcarrier,True,54,100,0.540,0.443,0.634,0.500,0.270,False
+Outdoor 24.10,LC29H,g1,wave L / wave R (g1),level control (signal = subcarrier),False,51,100,0.510,0.413,0.606,0.500,0.507,False
+Outdoor 24.10,LC29H,g1,wave L / wave R (g1),GPSense (reimplementation),True,53,100,0.530,0.433,0.625,0.500,0.331,False
+Outdoor 24.10,LC29H,g1,wave L / wave R (g1),best sectors (own variant),True,71,100,0.710,0.615,0.790,0.500,0.000,True
+Outdoor 24.10,LC29H,g1,wave L / wave R (g1),level control (best sectors),False,51,100,0.510,0.413,0.606,0.500,0.510,False
+Outdoor 24.10,LC29H,g2,arm up / knee up (g2),signal = subcarrier,True,84,100,0.840,0.756,0.899,0.500,0.000,True
+Outdoor 24.10,LC29H,g2,arm up / knee up (g2),level control (signal = subcarrier),False,56,100,0.560,0.462,0.653,0.500,0.159,False
+Outdoor 24.10,LC29H,g2,arm up / knee up (g2),GPSense (reimplementation),True,50,100,0.500,0.404,0.596,0.500,0.574,False
+Outdoor 24.10,LC29H,g2,arm up / knee up (g2),best sectors (own variant),True,74,100,0.740,0.646,0.816,0.500,0.000,True
+Outdoor 24.10,LC29H,g2,arm up / knee up (g2),level control (best sectors),False,61,100,0.610,0.512,0.700,0.500,0.020,False
+Outdoor 24.10,LC29H,g3,squat / stand up (g3),signal = subcarrier,True,53,100,0.530,0.433,0.625,0.500,0.341,False
+Outdoor 24.10,LC29H,g3,squat / stand up (g3),level control (signal = subcarrier),False,51,100,0.510,0.413,0.606,0.500,0.499,False
+Outdoor 24.10,LC29H,g3,squat / stand up (g3),GPSense (reimplementation),True,50,100,0.500,0.404,0.596,0.500,0.583,False
+Outdoor 24.10,LC29H,g3,squat / stand up (g3),best sectors (own variant),True,89,100,0.890,0.814,0.937,0.500,0.000,True
+Outdoor 24.10,LC29H,g3,squat / stand up (g3),level control (best sectors),False,65,100,0.650,0.553,0.736,0.500,0.003,False
+Outdoor 24.10,LC29H,g4,turn / walk (g4),signal = subcarrier,True,70,100,0.700,0.604,0.781,0.500,0.000,True
+Outdoor 24.10,LC29H,g4,turn / walk (g4),level control (signal = subcarrier),False,51,100,0.510,0.413,0.606,0.500,0.506,False
+Outdoor 24.10,LC29H,g4,turn / walk (g4),GPSense (reimplementation),True,52,100,0.520,0.423,0.615,0.500,0.414,False
+Outdoor 24.10,LC29H,g4,turn / walk (g4),best sectors (own variant),True,89,100,0.890,0.814,0.937,0.500,0.000,True
+Outdoor 24.10,LC29H,g4,turn / walk (g4),level control (best sectors),False,60,100,0.600,0.502,0.691,0.500,0.039,False
+Indoor 13.11,LC29H,g1,wave L / wave R (g1),signal = subcarrier,True,8,20,0.400,0.219,0.613,0.500,0.904,False
+Indoor 13.11,LC29H,g1,wave L / wave R (g1),level control (signal = subcarrier),False,10,20,0.500,0.299,0.701,0.500,0.673,False
+Indoor 13.11,LC29H,g1,wave L / wave R (g1),GPSense (reimplementation),True,13,20,0.650,0.433,0.819,0.500,0.195,False
+Indoor 13.11,LC29H,g1,wave L / wave R (g1),best sectors (own variant),True,13,20,0.650,0.433,0.819,0.500,0.111,False
+Indoor 13.11,LC29H,g1,wave L / wave R (g1),level control (best sectors),False,12,20,0.600,0.387,0.781,0.500,0.315,False
+Indoor 13.11,LC29H,g2,arm up / knee up (g2),signal = subcarrier,True,9,20,0.450,0.258,0.658,0.500,0.819,False
+Indoor 13.11,LC29H,g2,arm up / knee up (g2),level control (signal = subcarrier),False,7,20,0.350,0.181,0.567,0.500,0.967,False
+Indoor 13.11,LC29H,g2,arm up / knee up (g2),GPSense (reimplementation),True,7,20,0.350,0.181,0.567,0.500,0.974,False
+Indoor 13.11,LC29H,g2,arm up / knee up (g2),best sectors (own variant),True,12,20,0.600,0.387,0.781,0.500,0.325,False
+Indoor 13.11,LC29H,g2,arm up / knee up (g2),level control (best sectors),False,12,20,0.600,0.387,0.781,0.500,0.333,False
+Indoor 13.11,LC29H,g3,squat / stand up (g3),signal = subcarrier,True,16,20,0.800,0.584,0.919,0.500,0.014,False
+Indoor 13.11,LC29H,g3,squat / stand up (g3),level control (signal = subcarrier),False,15,20,0.750,0.531,0.888,0.500,0.030,False
+Indoor 13.11,LC29H,g3,squat / stand up (g3),GPSense (reimplementation),True,14,20,0.700,0.481,0.855,0.500,0.072,False
+Indoor 13.11,LC29H,g3,squat / stand up (g3),best sectors (own variant),True,20,20,1.000,0.839,1.000,0.500,0.000,True
+Indoor 13.11,LC29H,g3,squat / stand up (g3),level control (best sectors),False,20,20,1.000,0.839,1.000,0.500,0.000,False
+Indoor 13.11,LC29H,g4,turn / walk (g4),signal = subcarrier,True,17,20,0.850,0.640,0.948,0.500,0.003,False
+Indoor 13.11,LC29H,g4,turn / walk (g4),level control (signal = subcarrier),False,8,20,0.400,0.219,0.613,0.500,0.924,False
+Indoor 13.11,LC29H,g4,turn / walk (g4),GPSense (reimplementation),True,10,20,0.500,0.299,0.701,0.500,0.707,False
+Indoor 13.11,LC29H,g4,turn / walk (g4),best sectors (own variant),True,19,20,0.950,0.764,0.991,0.500,0.000,True
+Indoor 13.11,LC29H,g4,turn / walk (g4),level control (best sectors),False,9,20,0.450,0.258,0.658,0.500,0.810,False
+Indoor 14.11,LC29H,g1,wave L / wave R (g1),signal = subcarrier,True,14,30,0.467,0.302,0.639,0.500,0.674,False
+Indoor 14.11,LC29H,g1,wave L / wave R (g1),level control (signal = subcarrier),False,22,30,0.733,0.556,0.858,0.500,0.005,False
+Indoor 14.11,LC29H,g1,wave L / wave R (g1),GPSense (reimplementation),True,16,30,0.533,0.361,0.698,0.500,0.494,False
+Indoor 14.11,LC29H,g1,wave L / wave R (g1),best sectors (own variant),True,18,30,0.600,0.423,0.754,0.500,0.237,False
+Indoor 14.11,LC29H,g1,wave L / wave R (g1),level control (best sectors),False,23,30,0.767,0.591,0.882,0.500,0.005,False
+Indoor 14.11,LC29H,g2,arm up / knee up (g2),signal = subcarrier,True,13,30,0.433,0.274,0.608,0.500,0.878,False
+Indoor 14.11,LC29H,g2,arm up / knee up (g2),level control (signal = subcarrier),False,16,30,0.533,0.361,0.698,0.500,0.500,False
+Indoor 14.11,LC29H,g2,arm up / knee up (g2),GPSense (reimplementation),True,15,30,0.500,0.332,0.668,0.500,0.662,False
+Indoor 14.11,LC29H,g2,arm up / knee up (g2),best sectors (own variant),True,24,30,0.800,0.627,0.905,0.500,0.001,False
+Indoor 14.11,LC29H,g2,arm up / knee up (g2),level control (best sectors),False,17,30,0.567,0.392,0.726,0.500,0.357,False
+Indoor 14.11,LC29H,g3,squat / stand up (g3),signal = subcarrier,True,29,30,0.967,0.833,0.994,0.500,0.000,True
+Indoor 14.11,LC29H,g3,squat / stand up (g3),level control (signal = subcarrier),False,28,30,0.933,0.787,0.982,0.500,0.000,False
+Indoor 14.11,LC29H,g3,squat / stand up (g3),GPSense (reimplementation),True,18,30,0.600,0.423,0.754,0.500,0.221,False
+Indoor 14.11,LC29H,g3,squat / stand up (g3),best sectors (own variant),True,29,30,0.967,0.833,0.994,0.500,0.000,True
+Indoor 14.11,LC29H,g3,squat / stand up (g3),level control (best sectors),False,28,30,0.933,0.787,0.982,0.500,0.000,False
+Indoor 14.11,LC29H,g4,turn / walk (g4),signal = subcarrier,True,26,30,0.867,0.703,0.947,0.500,0.000,True
+Indoor 14.11,LC29H,g4,turn / walk (g4),level control (signal = subcarrier),False,18,30,0.600,0.423,0.754,0.500,0.233,False
+Indoor 14.11,LC29H,g4,turn / walk (g4),GPSense (reimplementation),True,17,30,0.567,0.392,0.726,0.500,0.353,False
+Indoor 14.11,LC29H,g4,turn / walk (g4),best sectors (own variant),True,26,30,0.867,0.703,0.947,0.500,0.000,True
+Indoor 14.11,LC29H,g4,turn / walk (g4),level control (best sectors),False,17,30,0.567,0.392,0.726,0.500,0.348,False
+Outdoor 14.11,LC29H,g1,wave L / wave R (g1),signal = subcarrier,True,18,30,0.600,0.423,0.754,0.500,0.228,False
+Outdoor 14.11,LC29H,g1,wave L / wave R (g1),level control (signal = subcarrier),False,15,30,0.500,0.332,0.668,0.500,0.648,False
+Outdoor 14.11,LC29H,g1,wave L / wave R (g1),GPSense (reimplementation),True,23,30,0.767,0.591,0.882,0.500,0.003,False
+Outdoor 14.11,LC29H,g1,wave L / wave R (g1),best sectors (own variant),True,23,30,0.767,0.591,0.882,0.500,0.005,False
+Outdoor 14.11,LC29H,g1,wave L / wave R (g1),level control (best sectors),False,18,30,0.600,0.423,0.754,0.500,0.228,False
+Outdoor 14.11,LC29H,g2,arm up / knee up (g2),signal = subcarrier,True,20,30,0.667,0.488,0.808,0.500,0.074,False
+Outdoor 14.11,LC29H,g2,arm up / knee up (g2),level control (signal = subcarrier),False,13,30,0.433,0.274,0.608,0.500,0.879,False
+Outdoor 14.11,LC29H,g2,arm up / knee up (g2),GPSense (reimplementation),True,18,30,0.600,0.423,0.754,0.500,0.226,False
+Outdoor 14.11,LC29H,g2,arm up / knee up (g2),best sectors (own variant),True,24,30,0.800,0.627,0.905,0.500,0.002,False
+Outdoor 14.11,LC29H,g2,arm up / knee up (g2),level control (best sectors),False,14,30,0.467,0.302,0.639,0.500,0.769,False
+Outdoor 14.11,LC29H,g3,squat / stand up (g3),signal = subcarrier,True,15,30,0.500,0.332,0.668,0.500,0.645,False
+Outdoor 14.11,LC29H,g3,squat / stand up (g3),level control (signal = subcarrier),False,15,30,0.500,0.332,0.668,0.500,0.649,False
+Outdoor 14.11,LC29H,g3,squat / stand up (g3),GPSense (reimplementation),True,19,30,0.633,0.455,0.781,0.500,0.138,False
+Outdoor 14.11,LC29H,g3,squat / stand up (g3),best sectors (own variant),True,30,30,1.000,0.886,1.000,0.500,0.000,True
+Outdoor 14.11,LC29H,g3,squat / stand up (g3),level control (best sectors),False,30,30,1.000,0.886,1.000,0.500,0.000,False
+Outdoor 14.11,LC29H,g4,turn / walk (g4),signal = subcarrier,True,17,30,0.567,0.392,0.726,0.500,0.352,False
+Outdoor 14.11,LC29H,g4,turn / walk (g4),level control (signal = subcarrier),False,18,30,0.600,0.423,0.754,0.500,0.230,False
+Outdoor 14.11,LC29H,g4,turn / walk (g4),GPSense (reimplementation),True,11,30,0.367,0.219,0.545,0.500,0.975,False
+Outdoor 14.11,LC29H,g4,turn / walk (g4),best sectors (own variant),True,22,30,0.733,0.556,0.858,0.500,0.013,False
+Outdoor 14.11,LC29H,g4,turn / walk (g4),level control (best sectors),False,16,30,0.533,0.361,0.698,0.500,0.501,False
+Indoor 15.11,LC29H,g1,wave L / wave R (g1),signal = subcarrier,True,14,30,0.467,0.302,0.639,0.500,0.770,False
+Indoor 15.11,LC29H,g1,wave L / wave R (g1),level control (signal = subcarrier),False,14,30,0.467,0.302,0.639,0.500,0.779,False
+Indoor 15.11,LC29H,g1,wave L / wave R (g1),GPSense (reimplementation),True,15,30,0.500,0.332,0.668,0.500,1.000,False
+Indoor 15.11,LC29H,g1,wave L / wave R (g1),best sectors (own variant),True,19,30,0.633,0.455,0.781,0.500,0.137,False
+Indoor 15.11,LC29H,g1,wave L / wave R (g1),level control (best sectors),False,21,30,0.700,0.521,0.833,0.500,0.033,False
+Indoor 15.11,LC29H,g2,arm up / knee up (g2),signal = subcarrier,True,20,30,0.667,0.488,0.808,0.500,0.077,False
+Indoor 15.11,LC29H,g2,arm up / knee up (g2),level control (signal = subcarrier),False,16,30,0.533,0.361,0.698,0.500,0.501,False
+Indoor 15.11,LC29H,g2,arm up / knee up (g2),GPSense (reimplementation),True,15,30,0.500,0.332,0.668,0.500,0.648,False
+Indoor 15.11,LC29H,g2,arm up / knee up (g2),best sectors (own variant),True,23,30,0.767,0.591,0.882,0.500,0.004,False
+Indoor 15.11,LC29H,g2,arm up / knee up (g2),level control (best sectors),False,18,30,0.600,0.423,0.754,0.500,0.225,False
+Indoor 15.11,LC29H,g3,squat / stand up (g3),signal = subcarrier,True,27,30,0.900,0.744,0.965,0.500,0.000,True
+Indoor 15.11,LC29H,g3,squat / stand up (g3),level control (signal = subcarrier),False,21,30,0.700,0.521,0.833,0.500,0.006,False
+Indoor 15.11,LC29H,g3,squat / stand up (g3),GPSense (reimplementation),True,26,30,0.867,0.703,0.947,0.500,0.000,True
+Indoor 15.11,LC29H,g3,squat / stand up (g3),best sectors (own variant),True,27,30,0.900,0.744,0.965,0.500,0.000,True
+Indoor 15.11,LC29H,g3,squat / stand up (g3),level control (best sectors),False,28,30,0.933,0.787,0.982,0.500,0.000,False
+Indoor 15.11,LC29H,g4,turn / walk (g4),signal = subcarrier,True,26,30,0.867,0.703,0.947,0.500,0.000,True
+Indoor 15.11,LC29H,g4,turn / walk (g4),level control (signal = subcarrier),False,17,30,0.567,0.392,0.726,0.500,0.098,False
+Indoor 15.11,LC29H,g4,turn / walk (g4),GPSense (reimplementation),True,18,30,0.600,0.423,0.754,0.500,0.228,False
+Indoor 15.11,LC29H,g4,turn / walk (g4),best sectors (own variant),True,24,30,0.800,0.627,0.905,0.500,0.001,False
+Indoor 15.11,LC29H,g4,turn / walk (g4),level control (best sectors),False,18,30,0.600,0.423,0.754,0.500,0.233,False
+Outdoor 15.11,LC29H,g1,wave L / wave R (g1),signal = subcarrier,True,22,30,0.733,0.556,0.858,0.500,0.008,False
+Outdoor 15.11,LC29H,g1,wave L / wave R (g1),level control (signal = subcarrier),False,17,30,0.567,0.392,0.726,0.500,0.330,False
+Outdoor 15.11,LC29H,g1,wave L / wave R (g1),GPSense (reimplementation),True,11,30,0.367,0.219,0.545,0.500,0.983,False
+Outdoor 15.11,LC29H,g1,wave L / wave R (g1),best sectors (own variant),True,21,30,0.700,0.521,0.833,0.500,0.019,False
+Outdoor 15.11,LC29H,g1,wave L / wave R (g1),level control (best sectors),False,16,30,0.533,0.361,0.698,0.500,0.505,False
+Outdoor 15.11,LC29H,g2,arm up / knee up (g2),signal = subcarrier,True,20,30,0.667,0.488,0.808,0.500,0.064,False
+Outdoor 15.11,LC29H,g2,arm up / knee up (g2),level control (signal = subcarrier),False,16,30,0.533,0.361,0.698,0.500,0.496,False
+Outdoor 15.11,LC29H,g2,arm up / knee up (g2),GPSense (reimplementation),True,16,30,0.533,0.361,0.698,0.500,0.500,False
+Outdoor 15.11,LC29H,g2,arm up / knee up (g2),best sectors (own variant),True,26,30,0.867,0.703,0.947,0.500,0.000,True
+Outdoor 15.11,LC29H,g2,arm up / knee up (g2),level control (best sectors),False,18,30,0.600,0.423,0.754,0.500,0.237,False
+Outdoor 15.11,LC29H,g3,squat / stand up (g3),signal = subcarrier,True,29,30,0.967,0.833,0.994,0.500,0.000,True
+Outdoor 15.11,LC29H,g3,squat / stand up (g3),level control (signal = subcarrier),False,23,30,0.767,0.591,0.882,0.500,0.005,False
+Outdoor 15.11,LC29H,g3,squat / stand up (g3),GPSense (reimplementation),True,14,30,0.467,0.302,0.639,0.500,0.768,False
+Outdoor 15.11,LC29H,g3,squat / stand up (g3),best sectors (own variant),True,30,30,1.000,0.886,1.000,0.500,0.000,True
+Outdoor 15.11,LC29H,g3,squat / stand up (g3),level control (best sectors),False,30,30,1.000,0.886,1.000,0.500,0.000,False
+Outdoor 15.11,LC29H,g4,turn / walk (g4),signal = subcarrier,True,25,30,0.833,0.664,0.927,0.500,0.001,False
+Outdoor 15.11,LC29H,g4,turn / walk (g4),level control (signal = subcarrier),False,16,30,0.533,0.361,0.698,0.500,0.505,False
+Outdoor 15.11,LC29H,g4,turn / walk (g4),GPSense (reimplementation),True,17,30,0.567,0.392,0.726,0.500,0.343,False
+Outdoor 15.11,LC29H,g4,turn / walk (g4),best sectors (own variant),True,30,30,1.000,0.886,1.000,0.500,0.000,True
+Outdoor 15.11,LC29H,g4,turn / walk (g4),level control (best sectors),False,21,30,0.700,0.521,0.833,0.500,0.038,False
