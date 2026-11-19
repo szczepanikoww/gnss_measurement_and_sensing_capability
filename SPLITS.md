@@ -1,9 +1,32 @@
 # Train / test splits
 
 For every result table: what the model (or the selection of signals / satellites) was fitted on, and what was
-scored. Rules were fixed before the results were seen. Sessions: `room_session_1` = 17.10.2026,
+scored (goals 1 and 2 have no trained model; there the tables say which data the reference was taken from). Rules
+were fixed before the results were seen. Sessions: `room_session_1` = 17.10.2026,
 `room_session_2` = 13.11, `room_session_3` = 14.11, `room_session_4` = 15.11, `outdoor_session_1` = 24.10,
 `outdoor_session_2` = 14.11, `outdoor_session_3` = 15.11.
+
+## Goal 1 - positioning accuracy (`results/measurement_accuracy/`)
+
+No model is trained. The only thing estimated from data is the reference point, and in two cases it comes from
+the same epochs that are scored.
+
+| Table / result | Reference (what is estimated, on which data) | What is scored | Notes |
+|---|---|---|---|
+| Krakow 05.10 and 06.10, all solutions (`accuracy_with_ci.csv`, `accuracy_krakow_both_days.csv`) | Ground truth = mean of the two daily medians of the LC29H live RTK Fix epochs (05.10 and 06.10) | Every epoch of both days (all epochs and Fix epochs only), both receivers, live RTK / chipset fix / RTKLIB PPK / RTKLIB SPP | The reference is taken from the same LC29H Fix epochs that are scored in the "LC29H live RTK, Fix epochs" rows, so it is not independent. Check (`receiver_positioning/lc29h/reference_cross_day.csv`): with the reference taken only from the **other** day, H50 changes 5.8 -> 8.0 cm (05.10) and 8.4 -> 8.5 cm (06.10), H95 by less than 3 cm. The two daily medians differ by 4.6 cm horizontally. For the Pixel and RTKLIB rows (errors of decimetres to metres) the choice of reference does not matter |
+| Open sky 03.10 | Median of the LC29H live RTK Fix epochs of the same session | All epochs of the same session | Reference and scored epochs are the same data, so the LC29H numbers describe precision, not accuracy. Pixel numbers = error against that point; the 0.28 m antenna offset is not corrected |
+| Wrong Fix 04.10 (`c1_false_fix_0410.png`) | Median of the Fix epochs before 11:18 UTC; compared with the 03.10 reference | Fix epochs after the break in corrections (after 11:49 UTC) | Example only; 04.10 is not in the accuracy tables |
+
+## Goal 2 - signal inside the building (`results/indoor_measurements/`, series 03.10)
+
+No model is trained. All places were recorded on the same evening with the same receivers: outside first, then
+inside.
+
+| Table / result | Reference (what is estimated, on which data) | What is scored | Notes |
+|---|---|---|---|
+| Attenuation (`attenuation.csv`) | Outdoor curve C/N0(elevation) per signal type, from the `outdoor_reference` segment | Every indoor epoch: drop of C/N0 against the outdoor curve at the same elevation | Reference and indoor data are different time segments. Only signals still tracked indoors enter, so the attenuation is a lower bound (see `lost_satellites.csv`) |
+| Lost satellites (`lost_satellites.csv`) | Satellites / signals per epoch in `outdoor_reference` | Each indoor place | Pixel counted with code lock only |
+| Indoor positioning (`spp_precision.csv`, `firmware_precision.csv`) | Mean position of the same segment | Every epoch of that segment | Precision (scatter around the segment mean), not accuracy: there is no surveyed point indoors |
 
 ## Gestures (`gestures_wave_left_right`, `gestures_arm_knee`, `gestures_squat_stand_up`, `gestures_turn_walk`)
 
@@ -52,8 +75,8 @@ metronome rate); only the 4-class classifier is trained.
 
 | Table / result | Training | Test | Notes |
 |---|---|---|---|
-| Rate estimated blind, combined spectrum — main result | None | Every metronome stage (7.5 and 6 breaths/min): whole stage (main), 60 s windows every 30 s. Hit = abs error <= 1 breath/min | Control: background and presence windows of the same session compared against pretended 7.5 and 6/min (chance level) |
-| Periodicity-based satellite choice + spectrum (M1) | None. The 2 GPS/BDS signals with the strongest spectral peak are chosen **inside the scored window**, without using the metronome | Same windows as above | Control as above (19–31% hits in 60 s windows → the whole-stage result is the main one) |
+| Rate estimated blind, combined spectrum — main result | None | Every metronome stage (7.5 and 6 breaths/min): whole stage (main), 60 s windows every 30 s. Hit = abs error <= 1 breath/min | Control: background and presence windows of the same session compared against pretended 7.5 and 6/min (chance level); for the whole stage, empty background cut into pieces as long as the stage |
+| Periodicity-based satellite choice + spectrum (M1) | None. The 2 GPS/BDS signals with the strongest spectral peak are chosen **inside the scored window**, without using the metronome | Same windows as above | Control as above. Whole stage: empty background cut into pieces as long as the paced stage (90 s sessions only). M1 hits 19–31% of the 60 s and 22–50% of the whole-stage control windows (peaks at the low band edge), so its hit rate overstates detection; the combined spectrum (row above) is the main result |
 | GPSense (reimplementation from the paper description), peak counting (M0) | None (2 sectors chosen blindly inside the window) | Same windows | |
 | Known-rhythm test | None | One verdict per stage | Every session has a negative control (background) |
 | "Satellite = subcarrier" | None (each signal tested separately) | Share of signals with p <= 0.05 | Controls = background stages |

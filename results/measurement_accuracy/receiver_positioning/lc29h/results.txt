@@ -25,6 +25,7 @@ FILES
   c1_cdf.png
   accuracy_with_ci.csv  (6 rows) - Krakow 05.10 and 06.10 (urban) and open sky 03.10; 95% CI = block bootstrap (60 s blocks)
   accuracy_krakow_both_days.csv  (4 rows) - Krakow 05.10 and 06.10 vs ground truth, robust statistics
+  reference_cross_day.csv  (6 rows) - LC29H live RTK Fix epochs of each Krakow day vs ground truth / other-day / same-day median
 
 
 OPEN SKY 04.10 - WRONG FIX FOR 2 HOURS
@@ -39,3 +40,15 @@ the end of the session (about 2 h). A Fix that is off by metres = wrong integer 
 receiver after the break in corrections. The first part of the session (09:00-11:18 UTC) agrees with 03.10
 (median offset 3-11 cm). Figure: c1_false_fix_0410.png.
 04.10 is not used in the accuracy tables; it is shown only as an example of a wrong Fix.
+
+
+KRAKOW REFERENCE - CROSS-DAY CHECK
+----------------------------------
+The ground truth is the mean of the daily medians of the LC29H Fix epochs of 05.10 and 06.10, i.e. it is
+estimated from the same epochs that are scored. Check with the reference taken only from the other day
+(LC29H live RTK, Fix epochs, horizontal):
+  05.10  ground truth  H50 5.8 cm  H95 4.92 m  |  median of 06.10 only  H50 8.0 cm  H95 4.89 m
+  06.10  ground truth  H50 8.4 cm  H95 1.54 m  |  median of 05.10 only  H50 8.5 cm  H95 1.53 m
+The daily medians differ by 2.8 cm N, 3.7 cm E (4.6 cm horizontally) and 4.0 cm U. Conclusion: the centimetre
+level of the Krakow Fix result does not depend on using the same days for the reference. File:
+reference_cross_day.csv.

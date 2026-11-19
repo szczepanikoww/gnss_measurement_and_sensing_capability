@@ -1,0 +1,7 @@
+day,reference,n_fix,H50_m,H95_m,mean_H_m,below_10cm_pct,U50_m,U95_m
+05.10,ground truth (mean of both days),5078,0.0584,4.9163,0.8166,65.6,0.0370,3.8350
+05.10,median of 06.10 only (other day),5078,0.0795,4.8938,0.8264,66.9,0.0520,3.8550
+05.10,median of 05.10 only (same day),5078,0.0454,4.9304,0.8115,65.1,0.0380,3.8150
+06.10,ground truth (mean of both days),7472,0.0842,1.5377,0.2855,56.3,0.1310,3.5770
+06.10,median of 05.10 only (other day),7472,0.0845,1.5331,0.2938,54.6,0.1210,3.5970
+06.10,median of 06.10 only (same day),7472,0.0914,1.5509,0.2811,55.2,0.1350,3.5570

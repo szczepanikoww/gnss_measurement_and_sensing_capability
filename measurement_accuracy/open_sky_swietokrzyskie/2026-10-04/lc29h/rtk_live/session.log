@@ -1,0 +1,42 @@
+==============================================================
+RTK WATCH v2: dluga-vrs-pixel
+start UTC : 2026-10-04 08:50:38
+czas      : 18000 s
+port      : /dev/serial0 @ 115200 baud
+korekty   : system.asgeupos.pl:8080/RTN4G_VRS_RTCM32  (uzytkownik LOGIN)
+katalog   : /home/gnss/sesje/20261004_085038_dluga-vrs-pixel
+uwaga     : sesja 5 h, statyw na zewnatrz, nowe miejsce, Malina na powerbanku 10000 mAh, Pixel rownolegle na ladowarce, odstep antena-Pixel statyw
+==============================================================
+
+Nagrywanie... Ctrl+C przerywa i domyka pliki.
+
+NTRIP: polaczono z system.asgeupos.pl:8080/RTN4G_VRS_RTCM32
+
+==============================================================
+KONIEC (auto-stop)
+koniec UTC     : 2026-10-04 13:50:38
+trwanie        : 18000.2 s
+z modulu       : 55941812 B (53.35 MB)
+korekty        : 25386780 B (24791.8 kB), 1410 B/s
+rozlaczenia    : 0
+GGA do castera : 1757
+zdan GGA       : 18001
+bledna suma CS : 0
+
+rozklad quality:
+   SPP (autonomiczny)        447  (2.5%)
+   RTK FIXED               14470  (80.4%)
+   RTK FLOAT                3084  (17.1%)
+
+age of differential:
+   mediana 1.0 s, min 1.0 s, max 120.0 s, probek 17554
+
+METRYKI BRAMKI B:
+   [OK]  korekty docieraja      po 3 s
+   [OK]  RTK Float (q=5)        po 3 s
+   [OK]  RTK Fixed (q=4)        po 1154 s
+
+   czas do pierwszego Float : 3 s
+   czas do pierwszego Fixed : 1154 s
+   udzial epok Fixed        : 80.4%
+==============================================================

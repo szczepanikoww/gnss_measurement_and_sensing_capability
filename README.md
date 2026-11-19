@@ -93,6 +93,12 @@ The `.pos` files are standard RTKLIB solution files: time, latitude, longitude, 
 including a few from test runs. In `spp_no_cn0_mask.pos` (05.10) the time is written as GPS week and seconds of
 the week instead of date and time.
 
+`open_sky_swietokrzyskie/2026-10-04/lc29h/rtk_live/session.log` is the summary printed by the NTRIP client at the
+end of the 04.10 recording (in Polish). It is the evidence for the wrong-Fix explanation: `rozlaczenia : 0` = no
+NTRIP disconnection during the session, `rozklad quality` = share of SPP / Fix / Float epochs, `age of
+differential` = age of the corrections (up to 120 s during the break). The VRS station ID is in `gga.csv`
+(column `stacja`: 1468 in every epoch with corrections, empty in the SPP epochs).
+
 There was no surveyed point. In Krakow the reference is the median of the LC29H RTK Fix positions from both days.
 For the open sky session it is the median of the same session, so for the LC29H those numbers show precision rather
 than accuracy. Details are in `reference/reference.md`.
