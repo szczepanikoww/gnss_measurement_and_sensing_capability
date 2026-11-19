@@ -16,9 +16,10 @@ The work had three parts, and the top-level folders follow them:
 |---|---|
 | `measurement_accuracy/` | goal 1: positioning accuracy outdoors (urban Krakow, open sky) |
 | `indoor_measurements/` | goal 2: signal reception and positioning inside a building |
-| `sensing/` | goal 3: using GNSS signals to sense people (gestures, breathing) |
+| `sensing/` | goal 3: using GNSS signals to sense people (presence, people counting, gestures, breathing) |
 | `results/` | figures and tables for every method, split by device |
 | `methods.md` | description of every method and its main result (section numbers used in `results/`) |
+| `SPLITS.md` | for every result table: which data the model was trained on and which data it was tested on |
 
 Analysis scripts are not in this repository.
 
@@ -40,9 +41,9 @@ On Linux or macOS use `cat krakow_<date>_raw.zip.0* > krakow_<date>_raw.zip`. 7-
 directly.
 
 **ASG-EUPOS data.** The files in `base_station_asg_eupos/` and `indoor_measurements/ephemeris/` were downloaded
-from ASG-EUPOS (POZGEO D, VRS) with my account. I have not checked whether the ASG-EUPOS terms allow
-redistributing them, so please don't share them outside this repository. No login data is stored anywhere in the
-repository.
+from ASG-EUPOS (POZGEO D, VRS) with my account. Source: ASG-EUPOS, Head Office of Geodesy and Cartography (GUGiK).
+The ASG-EUPOS office confirmed that data downloaded from the system may be published if the source is given. No
+login data is stored anywhere in the repository.
 
 **Polish file names.** In `sensing/` the files `fazy.csv`, `zdarzenia.csv` and `protokol.txt` kept their Polish
 names because my scripts read them under those names. They are described below.
@@ -60,7 +61,9 @@ measurement_accuracy/
 │   ├── 2026-10-05/             ~6 h session
 │   │   ├── lc29h/
 │   │   │   ├── rtk_live/       gga.csv and rtk_DDMM.pos: live RTK position from the receiver
-│   │   │   └── rtklib_ppk/     ppk_f9p_251.pos: PPK in RTKLIB against the VRS base
+│   │   │   ├── rtklib_ppk/     ppk_f9p_251.pos: PPK in RTKLIB against the VRS base
+│   │   │   └── rtklib_spp/     spp_cn0_mask_40.pos, spp_no_cn0_mask.pos: SPP in RTKLIB with / without the C/N0
+│   │   │                       mask of 40 dB-Hz (06.10: only with the mask)
 │   │   ├── pixel/
 │   │   │   ├── chipset_fix/    fw_DDMM.pos: position computed by the phone
 │   │   │   ├── rtklib_ppk/     ppk_px35_DDMM.pos, ppk_px40_DDMM.pos (C/N0 mask 35 / 40 dB-Hz)
@@ -78,7 +81,7 @@ measurement_accuracy/
 │   │       ├── chipset_fix/
 │   │       ├── rtklib_ppk/
 │   │       └── rtklib_spp/
-│   └── 2026-10-04/             open sky, 5 h, layout as 03.10 (no SPP, no .nmea; rtk_live/session.log); live RTK kept a
+│   └── 2026-10-04/             open sky, 5 h, layout as 03.10 (no SPP, no .nmea); live RTK kept a
 │                               wrong Fix for ~2 h - not in the accuracy tables
 ├── base_station_asg_eupos/     zipped VRS / base RINEX from ASG-EUPOS, one zip per session
 ├── config/                     RTKLIB configuration files (rnx2rtkp, RTKLIB EX 2.5.1)
@@ -87,7 +90,8 @@ measurement_accuracy/
 
 The `.pos` files are standard RTKLIB solution files: time, latitude, longitude, height, quality flag (1 = Fix,
 2 = Float, 5 = single), number of satellites and standard deviations. `config/` has every RTKLIB config I used,
-including a few from test runs.
+including a few from test runs. In `spp_no_cn0_mask.pos` (05.10) the time is written as GPS week and seconds of
+the week instead of date and time.
 
 There was no surveyed point. In Krakow the reference is the median of the LC29H RTK Fix positions from both days.
 For the open sky session it is the median of the same session, so for the LC29H those numbers show precision rather
@@ -107,7 +111,7 @@ indoor_measurements/
 ├── basement/
 │   (each of the three indoor places)
 │   ├── lc29h/raw/              raw.bin, raw_f3_251.obs / .nav
-│   ├── lc29h/positions/        SPP solutions from RTKLIB (+ gga.csv from the receiver in the room)
+│   ├── lc29h/positions/        SPP solutions from RTKLIB + gga.csv (position reported by the receiver)
 │   ├── pixel/raw/              GnssLogger .txt, .26o, .nmea
 │   └── pixel/positions/
 ├── config/                     spp_bez.conf (no C/N0 mask), spp_snr30/35/40.conf
@@ -119,11 +123,17 @@ abbreviations: `pok_zamk` / `pok_otw` / `pok_kontr` = room with the window close
 room, `piw` = basement, `ref` = outside. `bez` means no C/N0 mask and `snr` means the C/N0 mask was on (40 dB-Hz for
 the LC29H, 35 dB-Hz for the Pixel). Elevation masks are 10, 20 and 30 degrees.
 
+`gga.csv` has one row per GGA sentence: `t_rel_s` (seconds from the start), `utc`, `quality`, `numsv`, `hdop`,
+`age_s`, `stacja` (base station ID, empty here), `lat` / `ns`, `lon` / `ew` (NMEA format, degrees and minutes) and
+`alt_m`. In the room file `t_rel_s` counts from the start of the recording; the inner room and basement files were
+extracted later from the NMEA sentences in `raw.bin`, so there `t_rel_s` counts from the first GGA sentence. Checked
+on the room session: all other columns are identical, `t_rel_s` differs by at most 0.3 s.
+
 
 ## sensing/
 
 Recordings where a person stood or sat in front of the antennas (about 1 m for gestures, closer for breathing)
-and did something on cue. Every recording folder looks the same:
+and did something on cue. Most recording folders look like this:
 
 ```
 <recording>/
@@ -157,13 +167,27 @@ sessions contain these recordings:
 - `breathing`, `breathing_7_5_per_min`: paced breathing, longer stages
 - `breathing_90s_stages`: paced breathing at 7.5 and 6 breaths per minute in 90 s stages, with background stages
   before and after. On 15.11 it was recorded twice, in the morning and in the afternoon.
+- `presence_distance_and_duration` (`room_session_1`): a person stands in front of the antennas at 1.0 m and at
+  1.5 m (30 s each), then at 1.0 m for 10, 5, 3 and 1 s; negative control: the person stands to the side
+- `people_counting_1_2_3_persons` (`room_session_1`): 1, 2 or 3 people in front of the antennas, in blocks
+- `people_counting_1_2_persons` (`outdoor_session_1`): 1 or 2 people, in random order
+- `empty_garden_reference` (`outdoor_session_1`): nobody within 5 m of the stand, used as an open-sky reference
+
+The presence and people-counting recordings have no `fazy.csv` (each stage in `zdarzenia.csv` is one event), and
+their `lc29h/` folder has only `raw.bin`. `empty_garden_reference` has only the raw logs.
 
 On 17.10 the gesture classes were recorded in blocks; the exact order of cues in every recording is in `fazy.csv`.
 The stage names and instructions in `protokol.txt` are in Polish, since that is what the person heard during the
 recording, e.g. `MACHNIJ_LEWA` = wave with the left arm, `STOJ_G` = stand still, `PUSTKA` = nobody in front of the
 antennas.
 
-The presence and people-counting sessions are not included here.
+**Antenna-to-person axis.** Direction from the antennas towards the person. The stand was in the same place in all
+sessions of a given site.
+
+| Sessions | Site | Axis |
+|---|---|---|
+| `room_session_1` … `room_session_4`, `room_session_breathing_only` | room, window side | 225° (SW), measured with a compass |
+| `outdoor_session_1` … `outdoor_session_3` | garden | 240° (SW) |
 
 
 ## results/
