@@ -1,4 +1,0 @@
-# Fix,Provider,LatitudeDegrees,LongitudeDegrees,AltitudeMeters,SpeedMps,AccuracyMeters,BearingDegrees,UnixTimeMillis,SpeedAccuracyMps,BearingAccuracyDegrees,elapsedRealtimeNanos,VerticalAccuracyMeters,MockLocation,NumberOfUsedSignals,VerticalSpeedAccuracyMps,SolutionType,ExtraKeyValuePairs
-Fix,FLP,50.8013815000,21.4184699000,265.4559524836808,0.06761184,2.45,,1791118463970,1.5,,52745485682957,1.5602568,0,,,,
-Fix,GPS,50.8013806259,21.4184692492,264.3489332341604,,2.425888,,1791118465000,,,52746494046849,3.0,0,,,,maxCn0=45|meanCn0=35|satellites=23
-Fix,FLP,50.8013807000,21.4184695000,265.4989907590309,0.06240661,2.444,,1791118464979,1.5,,52746494046849,1.5604953,0,,,,
