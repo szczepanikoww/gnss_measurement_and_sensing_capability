@@ -1,16 +1,16 @@
 % program   : RTKLIB ver.EX 2.5.1
 % inp file  : pixel/pixel_0410.obs
-% inp file  : /home/gnss/baza_vrs_0410.26o
-% inp file  : /home/gnss/order_10/V119277M.26c
-% inp file  : /home/gnss/order_10/V119277M.26g
-% inp file  : /home/gnss/order_10/V119277M.26j
-% inp file  : /home/gnss/order_10/V119277M.26l
-% inp file  : /home/gnss/order_10/V119277M.26n
-% inp file  : /home/gnss/order_9/V117277I.26c
-% inp file  : /home/gnss/order_9/V117277I.26g
-% inp file  : /home/gnss/order_9/V117277I.26j
-% inp file  : /home/gnss/order_9/V117277I.26l
-% inp file  : /home/gnss/order_9/V117277I.26n
+% inp file  : baza_vrs_0410.26o
+% inp file  : /order_10/V119277M.26c
+% inp file  : /order_10/V119277M.26g
+% inp file  : /order_10/V119277M.26j
+% inp file  : /order_10/V119277M.26l
+% inp file  : /order_10/V119277M.26n
+% inp file  : /order_9/V117277I.26c
+% inp file  : /order_9/V117277I.26g
+% inp file  : /order_9/V117277I.26j
+% inp file  : /order_9/V117277I.26l
+% inp file  : /order_9/V117277I.26n
 % obs start : 2026/10/04 11:27:23.0 GPST (week2439  41243.0s)
 % obs end   : 2026/10/04 13:45:03.0 GPST (week2439  49503.0s)
 % pos mode  : Kinematic

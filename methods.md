@@ -241,13 +241,21 @@ control. The person was **seated, 50 cm** (chest) from the antennas, except the 
   | Place, window | Hits | Median error [/min] | Control (no paced breathing) |
   |---|---:|---:|---:|
   | outdoor, 60 s | 89% / 77% | 0.12 / 0.25 | 31% / 19% |
-  | outdoor, whole stage | 100% / 100% | 0.08 / 0.08 | - |
+  | outdoor, whole stage | 100% / 100% | 0.08 / 0.08 | 36% / 42% |
   | room, 60 s | 75% / 67% | 0.25 / 0.69 | 26% / 30% |
-  | room, whole stage | 88% / 94% | 0.08 / 0.09 | - |
+  | room, whole stage | 88% / 94% | 0.08 / 0.09 | 22% / 50% |
 
 - Mean error outdoors in 60 s windows: 0.59 /min on both receivers (GPSense paper: 0.57 /min outdoors).
-- The 60 s windows also find a "rhythm" in 19-31% of the control windows (chance about 9%), so the whole-stage
-  result is the main one.
+- Control = windows without paced breathing scored against 7.5 and 6 /min (chance about 9%). For the whole
+  stage it is the empty background cut into pieces as long as the stage (only the sessions with 90 s stages).
+- M1 also finds a "rhythm" in the control: 19-31% of the 60 s windows and 22-50% of the whole-stage windows
+  (44-94% if a hit at either rhythm counts). In the empty background the strongest periodicity lies mostly at the
+  low edge of the band (4-8 /min in 69-79% of the control windows - slow drift of C/N0), where both metronome
+  rates are. The M1 hit rate therefore overstates detection: against the whole-stage control it is significant
+  only for the LC29H outdoors (p 0.006); Pixel outdoors p 0.17, room p 0.09 (LC29H) and 0.79 (Pixel).
+- Conclusion: periodicity-based selection repairs the GPSense pipeline (1-17% -> 67-100% hits, error close to the
+  paper), but on its own it does not separate breathing from background reliably. The main breathing result is
+  5.2, which has no such bias.
 
 ### 5.2. Breathing rate from the summed spectrum of all signals
 
@@ -264,4 +272,6 @@ rate. Nothing is learned, so the result does not depend on which satellites see 
 
 - Error 0.01-0.28 breaths/min, on both receivers, in the room and outdoors; when the rhythm changes, the result
   follows it.
+- Control (empty background, windows as long as the stage, sessions with 90 s stages): 0-19% hits (LC29H 3% /
+  0%, Pixel 14% / 19% outdoors / room), against 93-100% for the stages (Fisher p < 0.001).
 - GPSense as described in the paper hits 2 of 32 stages of 15.11 (in 7 of them it selects no signal).

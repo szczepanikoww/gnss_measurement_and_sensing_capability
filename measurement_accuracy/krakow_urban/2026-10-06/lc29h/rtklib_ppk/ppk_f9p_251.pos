@@ -1,10 +1,10 @@
 % program   : RTKLIB ver.EX 2.5.1
 % inp file  : raw_f3_251.obs
-% inp file  : /home/gnss/baza_vrs_0610.26o
-% inp file  : /home/gnss/order_15/V127279I.26c
-% inp file  : /home/gnss/order_15/V127279I.26g
-% inp file  : /home/gnss/order_15/V127279I.26l
-% inp file  : /home/gnss/order_15/V127279I.26n
+% inp file  : baza_vrs_0610.26o
+% inp file  : /order_15/V127279I.26c
+% inp file  : /order_15/V127279I.26g
+% inp file  : /order_15/V127279I.26l
+% inp file  : /order_15/V127279I.26n
 % obs start : 2026/10/06 08:41:48.0 GPST (week2439 204108.0s)
 % obs end   : 2026/10/06 13:41:47.0 GPST (week2439 222107.0s)
 % pos mode  : Kinematic

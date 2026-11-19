@@ -1,11 +1,11 @@
 % program   : RTKLIB ver.EX 2.5.1
 % inp file  : pixel/pixel_0310.obs
-% inp file  : /home/gnss/order_7/V114276S.26o
-% inp file  : /home/gnss/order_7/V114276S.26c
-% inp file  : /home/gnss/order_7/V114276S.26g
-% inp file  : /home/gnss/order_7/V114276S.26j
-% inp file  : /home/gnss/order_7/V114276S.26l
-% inp file  : /home/gnss/order_7/V114276S.26n
+% inp file  : /order_7/V114276S.26o
+% inp file  : /order_7/V114276S.26c
+% inp file  : /order_7/V114276S.26g
+% inp file  : /order_7/V114276S.26j
+% inp file  : /order_7/V114276S.26l
+% inp file  : /order_7/V114276S.26n
 % obs start : 2026/10/03 18:49:25.0 GPST (week2438 586165.0s)
 % obs end   : 2026/10/03 19:54:24.0 GPST (week2438 590064.0s)
 % pos mode  : Kinematic

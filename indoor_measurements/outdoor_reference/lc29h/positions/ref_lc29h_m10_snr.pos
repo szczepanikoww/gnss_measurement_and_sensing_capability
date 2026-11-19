@@ -1,10 +1,10 @@
 % program   : RTKLIB ver.EX 2.5.1
-% inp file  : /home/gnss/sesje/20261003_185554_rown-vrs-pixel-statyw/raw_f3_251.obs
-% inp file  : /home/gnss/order_8/TABG276S.26c
-% inp file  : /home/gnss/order_8/TABG276S.26g
-% inp file  : /home/gnss/order_8/TABG276S.26j
-% inp file  : /home/gnss/order_8/TABG276S.26l
-% inp file  : /home/gnss/order_8/TABG276S.26n
+% inp file  : raw_f3_251.obs
+% inp file  : /order_8/TABG276S.26c
+% inp file  : /order_8/TABG276S.26g
+% inp file  : /order_8/TABG276S.26j
+% inp file  : /order_8/TABG276S.26l
+% inp file  : /order_8/TABG276S.26n
 % obs start : 2026/10/03 19:01:13.0 GPST (week2438 586873.0s)
 % obs end   : 2026/10/03 19:54:25.0 GPST (week2438 590065.0s)
 %

@@ -1,10 +1,10 @@
 % program   : RTKLIB ver.EX 2.5.1
-% inp file  : sesje\20261003_185554_rown-vrs-pixel-statyw\raw_f3_251.obs
+% inp file  : raw_f3_251.obs
 % inp file  : order_7\V114276S.26o
-% inp file  : D:\inzynierka\dane\malina_0211\order_7\V114276S.26c
-% inp file  : D:\inzynierka\dane\malina_0211\order_7\V114276S.26g
-% inp file  : D:\inzynierka\dane\malina_0211\order_7\V114276S.26l
-% inp file  : D:\inzynierka\dane\malina_0211\order_7\V114276S.26n
+% inp file  : \order_7\V114276S.26c
+% inp file  : \order_7\V114276S.26g
+% inp file  : \order_7\V114276S.26l
+% inp file  : \order_7\V114276S.26n
 % obs start : 2026/10/03 18:56:13.0 GPST (week2438 586573.0s)
 % obs end   : 2026/10/03 19:56:12.0 GPST (week2438 590172.0s)
 % pos mode  : Kinematic

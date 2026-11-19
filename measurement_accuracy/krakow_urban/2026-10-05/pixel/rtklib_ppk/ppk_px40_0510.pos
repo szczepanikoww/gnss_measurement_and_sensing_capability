@@ -1,11 +1,11 @@
 % program   : RTKLIB ver.EX 2.5.1
-% inp file  : /home/gnss/sesje/20261005_081233_krk-6h-vrs-pixel/pixel/pixel_0510.obs
-% inp file  : /home/gnss/baza_vrs_0510.26o
-% inp file  : /home/gnss/order_17/V132278I.26c
-% inp file  : /home/gnss/order_17/V132278I.26g
-% inp file  : /home/gnss/order_17/V132278I.26j
-% inp file  : /home/gnss/order_17/V132278I.26l
-% inp file  : /home/gnss/order_17/V132278I.26n
+% inp file  : pixel_0510.obs
+% inp file  : baza_vrs_0510.26o
+% inp file  : /order_17/V132278I.26c
+% inp file  : /order_17/V132278I.26g
+% inp file  : /order_17/V132278I.26j
+% inp file  : /order_17/V132278I.26l
+% inp file  : /order_17/V132278I.26n
 % obs start : 2026/10/05 08:17:32.0 GPST (week2439 116252.0s)
 % obs end   : 2026/10/05 14:13:04.0 GPST (week2439 137584.0s)
 % pos mode  : Kinematic

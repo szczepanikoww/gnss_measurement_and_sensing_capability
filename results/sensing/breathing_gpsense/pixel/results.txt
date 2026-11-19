@@ -26,28 +26,41 @@ outdoor, window 60 s:
   M2 periodicity selection + narrow filter + peak counting               n  48  mean  0.63  median  0.30 /min  hits  71%  control hits 17%
   reference: summed whitened spectrum of all signals (breathing_rate)    n  48  mean  2.43  median  0.17 /min  hits  79%  control hits 8%
 outdoor, window whole stage:
-  M0 GPSense (reimplementation from the paper description), peak counting n  14  mean  4.55  median  4.90 /min  hits   7%  control hits 2%
-  M1 periodicity selection + spectrum peak (main)                        n  14  mean  0.13  median  0.08 /min  hits 100%  control hits 19%
-  M2 periodicity selection + narrow filter + peak counting               n  14  mean  0.08  median  0.05 /min  hits 100%  control hits 17%
-  reference: summed whitened spectrum of all signals (breathing_rate)    n  14  mean  0.10  median  0.06 /min  hits 100%  control hits 8%
+  M0 GPSense (reimplementation from the paper description), peak counting n  14  mean  4.55  median  4.90 /min  hits   7%  control hits 0% (whole-stage)
+  M1 periodicity selection + spectrum peak (main)                        n  14  mean  0.13  median  0.08 /min  hits 100%  control hits 42% (whole-stage)
+  M2 periodicity selection + narrow filter + peak counting               n  14  mean  0.08  median  0.05 /min  hits 100%  control hits 44% (whole-stage)
+  reference: summed whitened spectrum of all signals (breathing_rate)    n  14  mean  0.10  median  0.06 /min  hits 100%  control hits 14% (whole-stage)
 indoor, window 60 s:
   M0 GPSense (reimplementation from the paper description), peak counting n  72  mean  6.57  median  6.41 /min  hits   1%  control hits 0%
   M1 periodicity selection + spectrum peak (main)                        n  72  mean  0.95  median  0.69 /min  hits  67%  control hits 30%
   M2 periodicity selection + narrow filter + peak counting               n  72  mean  0.94  median  0.62 /min  hits  60%  control hits 22%
   reference: summed whitened spectrum of all signals (breathing_rate)    n  72  mean  4.78  median  0.52 /min  hits  54%  control hits 12%
 indoor, window whole stage:
-  M0 GPSense (reimplementation from the paper description), peak counting n  16  mean  5.80  median  5.85 /min  hits   0%  control hits 0%
-  M1 periodicity selection + spectrum peak (main)                        n  16  mean  0.32  median  0.09 /min  hits  94%  control hits 30%
-  M2 periodicity selection + narrow filter + peak counting               n  16  mean  0.33  median  0.08 /min  hits  94%  control hits 22%
-  reference: summed whitened spectrum of all signals (breathing_rate)    n  16  mean  1.11  median  0.07 /min  hits  94%  control hits 12%
+  M0 GPSense (reimplementation from the paper description), peak counting n  16  mean  5.80  median  5.85 /min  hits   0%  control hits 0% (whole-stage)
+  M1 periodicity selection + spectrum peak (main)                        n  16  mean  0.32  median  0.09 /min  hits  94%  control hits 50% (whole-stage)
+  M2 periodicity selection + narrow filter + peak counting               n  16  mean  0.33  median  0.08 /min  hits  94%  control hits 47% (whole-stage)
+  reference: summed whitened spectrum of all signals (breathing_rate)    n  16  mean  1.11  median  0.07 /min  hits  94%  control hits 19% (whole-stage)
 
-Reading: M1 finds the rhythm well above the control level; the 60 s windows still score 19-31% in the
-control, so the whole-stage result is the main one. M0 (peak counting without filtering) stays near chance.
-The mean error is sensitive to missed windows - compare with GPSense only together with the hit rate.
+Control: 60 s rows = stages without paced breathing (background and presence) cut into 60 s pieces.
+Whole-stage rows (added 19.11) = empty background cut into pieces as long as the paced stage (90 s sessions
+only: 14.11, 15.11 x2), scored against 7.5 and 6 /min; details in whole_stage_control.csv (K1 = these pieces,
+K2 = every stage without paced breathing as one window; "either rhythm" = stricter hit at 7.5 OR 6 /min).
+
+Reading: M1 and M2 find a "rhythm" also in empty background: 19-31% of the 60 s control windows and 22-50% of
+the whole-stage control windows (44-94% if a hit at either rhythm counts; chance about 9% / 18%). In the empty
+background the strongest periodicity of the selected signals lies mostly at the low edge of the band
+(4-8 /min in 69-79% of the control windows - slow C/N0 drift), which is where both metronome rates are. So the
+M1 hit rate overstates detection. Against the whole-stage control (either rhythm, Fisher, one-sided) M1 is
+significant only on the LC29H outdoors (p 0.006); Pixel outdoors p 0.17 (0.03 against whole control stages),
+indoors p 0.09 (LC29H) and 0.79 (Pixel). The summed whitened spectrum (breathing_rate) does not have this bias
+(median of its control estimates 17-19 /min, whole-stage control 0-19%), so it is the main breathing result.
+M0 (peak counting without filtering) stays near chance. The mean error is sensitive to missed windows -
+compare with GPSense only together with the hit rate.
 
 FILES
 -----
   summary.csv   all methods, places, windows (incl. ablations and the control)
+  whole_stage_control.csv   control for the whole-stage window (added 19.11): hit rates of stages vs control, Fisher p
   windows.csv   every window: true rate, estimate, error, signals selected by M1
   errors_all_methods.png   error per method (both devices; labels in Polish)
   example_*.png  waveform and spectrum of one stage per session (labels in Polish)

@@ -1,10 +1,10 @@
 % program   : RTKLIB ver.EX 2.5.1
-% inp file  : /home/gnss/sesje/20261003_204656_b1_pokoj_zamk-otw/pixel/gnss_log_2026_10_03_22_46_41.26o
-% inp file  : /home/gnss/order_8/TABG276S.26c
-% inp file  : /home/gnss/order_8/TABG276S.26g
-% inp file  : /home/gnss/order_8/TABG276S.26j
-% inp file  : /home/gnss/order_8/TABG276S.26l
-% inp file  : /home/gnss/order_8/TABG276S.26n
+% inp file  : gnss_log_2026_10_03_22_46_41.26o
+% inp file  : /order_8/TABG276S.26c
+% inp file  : /order_8/TABG276S.26g
+% inp file  : /order_8/TABG276S.26j
+% inp file  : /order_8/TABG276S.26l
+% inp file  : /order_8/TABG276S.26n
 % obs start : 2026/10/03 21:02:31.0 GPST (week2438 594151.0s)
 % obs end   : 2026/10/03 21:12:13.0 GPST (week2438 594733.0s)
 %
