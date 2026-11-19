@@ -1,5 +1,5 @@
-section,place,device,item,measure,value,lo,hi,n,n_neg,chance,source
-counting,"Indoor 17.10, 1/2/3",LC29H,number of persons,accuracy,0.53,0.2984400656645038,0.749326936119707,15,,0.3333333333333333,zliczanie_podnosne/wyniki/raport.txt
-counting,"Indoor 17.10, 1/2/3",LC29H,time control,accuracy,0.07,0.012289052281285101,0.312878240365278,14,,0.3333333333333333,zliczanie_podnosne/wyniki/raport.txt
-counting,"Outdoor 24.10, 1/2",LC29H,number of persons,accuracy,0.8,0.4901624691221323,0.9433178490622331,10,,0.5,zliczanie_podnosne/wyniki/raport.txt
-counting,"Outdoor 24.10, 1/2",LC29H,time control,accuracy,0.56,0.2699640008154218,0.814138592977333,9,,0.5,zliczanie_podnosne/wyniki/raport.txt
+section,place,device,item,measure,value,lo,hi,n,n_neg,chance
+counting,"Indoor 17.10, 1/2/3",LC29H,number of persons,accuracy,0.53,0.2984400656645038,0.749326936119707,15,,0.3333333333333333
+counting,"Indoor 17.10, 1/2/3",LC29H,time control,accuracy,0.07,0.012289052281285101,0.312878240365278,14,,0.3333333333333333
+counting,"Outdoor 24.10, 1/2",LC29H,number of persons,accuracy,0.8,0.4901624691221323,0.9433178490622331,10,,0.5
+counting,"Outdoor 24.10, 1/2",LC29H,time control,accuracy,0.56,0.2699640008154218,0.814138592977333,9,,0.5

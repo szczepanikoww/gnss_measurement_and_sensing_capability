@@ -13,10 +13,4 @@ No figure: SPP of the LC29H was computed only for Krakow (statistics above).
 FILES
 -----
   (no figure for this method and device)
-  accuracy_krakow_both_days.csv  (2 rows) - Krakow 05.10 and 06.10 vs ground truth, robust statistics (stat_robust.txt, 13.10)
-
-SOURCES
--------
-  rysunki_finalne/goal1/*.png (wszystkie_rysunki_v3.py)
-  rysunki_finalne/tables/t1_accuracy.csv
-  wyniki/cel1_dokladnosc/wykresy_p3/stat_robust.txt
+  accuracy_krakow_both_days.csv  (2 rows) - Krakow 05.10 and 06.10 vs ground truth, robust statistics

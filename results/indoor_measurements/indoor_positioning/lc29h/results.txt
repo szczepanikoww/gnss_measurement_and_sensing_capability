@@ -25,10 +25,5 @@ No figure was made for this method.
 FILES
 -----
   (no figure for this method and device)
-  spp_precision.csv  (36 rows) - 72 RTKLIB runs of spp_cel2.sh, this device
-  firmware_precision.csv  (6 rows) - fw_cel2.py
-
-SOURCES
--------
-  dane/malina_0211/sesje/cel2_spp/precyzja.csv, tabela.txt (spp_cel2.sh, spp_cel2_tab.py)
-  dane/malina_0211/sesje/cel2_spp/firmware.csv, firmware.txt (fw_cel2.py)
+  spp_precision.csv  (36 rows) - 72 RTKLIB runs, this device
+  firmware_precision.csv  (6 rows)

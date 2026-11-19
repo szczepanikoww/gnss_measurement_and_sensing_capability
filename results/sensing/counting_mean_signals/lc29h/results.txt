@@ -1,7 +1,7 @@
 People counting - mean of 3 signals (metody_finalne 3.2, method 1) - LC29H
 ========================================================================
 
-Delta C/N0 against the neighbouring rest periods, 3 signals chosen leave-one-out, threshold from 86 pseudo-events of the background (5% false alarms). Indoors 1/2/3 persons recorded in blocks, outdoors 1/2 persons in random order. Numbers from the project log (osoby_b.py 23.10, szybka_b2 24.10).
+Delta C/N0 against the neighbouring rest periods, 3 signals chosen leave-one-out, threshold from 86 pseudo-events of the background (5% false alarms). Indoors 1/2/3 persons recorded in blocks, outdoors 1/2 persons in random order. Numbers from the project log.
 
 KEY NUMBERS
 -----------
@@ -21,9 +21,3 @@ FILES
   raport_f2_osoby.png
   detection_by_number_of_persons.csv  (5 rows)
   number_of_persons_tests.csv  (3 rows)
-
-SOURCES
--------
-  skrypty/analiza_1710/osoby_b.py, fig/f2_b_osoby.png
-  wyniki/2_zliczanie_osob/ogrod_2410/wynik_szybka_b2.txt
-  project log: log_postepu_wpis_2026-10-23_analiza_1710.md, log_postepu_wpis_2026-10-24_ogrod.md

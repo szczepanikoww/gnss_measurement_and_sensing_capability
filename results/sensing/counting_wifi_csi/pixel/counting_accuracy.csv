@@ -1,5 +1,5 @@
-section,place,device,item,measure,value,lo,hi,n,n_neg,chance,source
-counting,"Indoor 17.10, 1/2/3",Pixel,number of persons,accuracy,0.6,0.35746829954344506,0.8017550397372577,15,,0.3333333333333333,zliczanie_podnosne/wyniki/raport.txt
-counting,"Indoor 17.10, 1/2/3",Pixel,time control,accuracy,0.0,0.0,0.21531080540298042,14,,0.3333333333333333,zliczanie_podnosne/wyniki/raport.txt
-counting,"Outdoor 24.10, 1/2",Pixel,number of persons,accuracy,0.9,0.5958499704752279,0.982123787103926,10,,0.5,zliczanie_podnosne/wyniki/raport.txt
-counting,"Outdoor 24.10, 1/2",Pixel,time control,accuracy,0.78,0.4546837368243999,0.9377950342084556,9,,0.5,zliczanie_podnosne/wyniki/raport.txt
+section,place,device,item,measure,value,lo,hi,n,n_neg,chance
+counting,"Indoor 17.10, 1/2/3",Pixel,number of persons,accuracy,0.6,0.35746829954344506,0.8017550397372577,15,,0.3333333333333333
+counting,"Indoor 17.10, 1/2/3",Pixel,time control,accuracy,0.0,0.0,0.21531080540298042,14,,0.3333333333333333
+counting,"Outdoor 24.10, 1/2",Pixel,number of persons,accuracy,0.9,0.5958499704752279,0.982123787103926,10,,0.5
+counting,"Outdoor 24.10, 1/2",Pixel,time control,accuracy,0.78,0.4546837368243999,0.9377950342084556,9,,0.5

@@ -15,8 +15,3 @@ FILES
 -----
   n1_wifi_sensing.png
   counting_accuracy.csv  (4 rows) - accuracy with 95% CI (Wilson)
-
-SOURCES
--------
-  skrypty/zliczanie_podnosne/podnosne.py, wyniki/raport.txt
-  rysunki_finalne/tables/t3_sensing_ci.csv

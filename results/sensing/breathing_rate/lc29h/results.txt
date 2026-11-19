@@ -1,7 +1,7 @@
 Breathing rate without training - combined spectrum (metody_finalne 5.2) - LC29H
 ========================================================================
 
-Periodicity searched in all signals at once: the spectrum of every signal is whitened against its noise and the spectra are summed; the peak in the breathing band = breathing rate (czestosc.py). Nothing is learned. Test day 15.11 as for GPSense; controls = background stages without a paced rhythm.
+Periodicity searched in all signals at once: the spectrum of every signal is whitened against its noise and the spectra are summed; the peak in the breathing band = breathing rate. Nothing is learned. Test day 15.11 as for GPSense; controls = background stages without a paced rhythm.
 
 KEY NUMBERS
 -----------
@@ -33,9 +33,3 @@ FILES
   stages.csv  (16 rows)
   signals.csv  (782 rows) - every signal (satellite x band) in every paced stage
   controls.csv  (48 rows) - background stages tested at the paced rates
-
-SOURCES
--------
-  rysunki_finalne/breathing/rate_1511/ (czestosc_satelit_1511.py), sygnaly.csv, kontrole.csv, raport.txt
-  rysunki_finalne/breathing/gpsense_1511/etapy.csv (column czestosc_py)
-  rysunki_finalne/breathing/sb_spectrum_* (figures_signals.py)

@@ -1,8 +1,8 @@
-section,place,device,item,measure,value,lo,hi,n,n_neg,chance,source
-"gestures, 8 classes, within the day",Outdoor 24.10,LC29H,GPSense 1:1,accuracy,0.1,0.07429925896513231,0.1333105766212138,400,,0.125,confusion_matrices/macierze_procent.csv
-"gestures, 8 classes, within the day",Indoor 17.10,LC29H,GPSense 1:1,accuracy,0.1866,0.1607724469149013,0.21551118344233663,777,,0.125,confusion_matrices/macierze_procent.csv
-"gestures, 8 classes, another day",Indoor 13.11,LC29H,GPSense 1:1,accuracy,0.1225,0.06751684390441974,0.2120758444156245,80,,0.125,gesty_nowy_dzien/wyniki_3metody/wyniki.csv (training: all other sessions)
-"gestures, 8 classes, another day",Indoor 14.11,LC29H,GPSense 1:1,accuracy,0.13416666666666666,0.08442322551448633,0.2066057982621336,120,,0.125,gesty_nowy_dzien/wyniki_1411/wyniki.csv (training: all other sessions)
-"gestures, 8 classes, another day",Outdoor 14.11,LC29H,GPSense 1:1,accuracy,0.1275,0.07918646661306535,0.1989228127221263,120,,0.125,gesty_nowy_dzien/wyniki_1411/wyniki.csv (training: all other sessions)
-"gestures, 8 classes, another day",Indoor 15.11,LC29H,GPSense 1:1,accuracy,0.0825,0.04529402133377963,0.14560698302177075,120,,0.125,gesty_nowy_dzien/wyniki_1511/wyniki.csv (training: all other sessions)
-"gestures, 8 classes, another day",Outdoor 15.11,LC29H,GPSense 1:1,accuracy,0.16333333333333333,0.10783708502304114,0.23971582068482777,120,,0.125,gesty_nowy_dzien/wyniki_1511/wyniki.csv (training: all other sessions)
+section,place,device,item,measure,value,lo,hi,n,n_neg,chance
+"gestures, 8 classes, within the day",Outdoor 24.10,LC29H,GPSense 1:1,accuracy,0.1,0.07429925896513231,0.1333105766212138,400,,0.125
+"gestures, 8 classes, within the day",Indoor 17.10,LC29H,GPSense 1:1,accuracy,0.1866,0.1607724469149013,0.21551118344233663,777,,0.125
+"gestures, 8 classes, another day",Indoor 13.11,LC29H,GPSense 1:1,accuracy,0.1225,0.06751684390441974,0.2120758444156245,80,,0.125
+"gestures, 8 classes, another day",Indoor 14.11,LC29H,GPSense 1:1,accuracy,0.13416666666666666,0.08442322551448633,0.2066057982621336,120,,0.125
+"gestures, 8 classes, another day",Outdoor 14.11,LC29H,GPSense 1:1,accuracy,0.1275,0.07918646661306535,0.1989228127221263,120,,0.125
+"gestures, 8 classes, another day",Indoor 15.11,LC29H,GPSense 1:1,accuracy,0.0825,0.04529402133377963,0.14560698302177075,120,,0.125
+"gestures, 8 classes, another day",Outdoor 15.11,LC29H,GPSense 1:1,accuracy,0.16333333333333333,0.10783708502304114,0.23971582068482777,120,,0.125

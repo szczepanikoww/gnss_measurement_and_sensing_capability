@@ -30,9 +30,3 @@ FILES
   c2_tracked_by_system.png
   attenuation.csv  (48 rows) - per segment and signal; signal ALL = all signals together
   tracked_satellites.csv  (4 rows) - satellites per 1 s epoch (GPS, Galileo, BeiDou, GLONASS)
-
-SOURCES
--------
-  rysunki_finalne/goal2/*.png
-  dane/malina_0211/sesje/cel2_spp/tlumienie.csv (tlumienie_cel2.py)
-  rysunki_finalne/raport_rysunki.txt (step goal2_sats)
