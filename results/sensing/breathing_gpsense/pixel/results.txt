@@ -1,34 +1,53 @@
-Breathing - GPSense reproduced 1:1 (metody_finalne 5.1) - Pixel 8 Pro
+Breathing - GPSense (reimplementation from the paper description) with periodicity-based signal selection (metody_finalne 5.1) - Pixel 8 Pro
 ========================================================================
 
-Test day 15.11 (2 sessions indoors, 2 outdoors, person seated 0.5 m from the antennas, paced 7.5 and 6 breaths/min, stages of 90 s). GPSense: the 2 most variable signals, spline 25 Hz, peaks counted.
+Signals are chosen by periodicity and the rate is read from the
+spectrum. Everything is blind: the metronome rate is not used for selection or reading.
+
+METHOD
+------
+C/N0 amplitude (no phase), 1 Hz data interpolated to 25 Hz with a spline as in GPSense (the paper uses 25 Hz
+receivers; its smartphone result is Pixel 4 at 1 Hz interpolated to 25 Hz), FFT band-pass 0.08-0.45 Hz.
+Periodicity of a signal = highest periodogram peak in 0.08-0.45 Hz / median power in that band.
+M1 (main): the 2 GPS + BDS signals with the highest periodicity, combined as in GPSense
+(x1/sd1 + sign(corr) * x2/sd2); rate = spectrum peak of the combined waveform.
+M2: same waveform, narrow filter +-0.03 Hz around the M1 peak, then peak counting ("rate after filtering").
+M0: the previous GPSense reimplementation (2 most variable sectors, peak counting) - kept for comparison.
+Windows: whole stage and 60 s every 30 s. Hit = |error| <= 1 breath/min. Control = stages without paced
+breathing, scored against 7.5 and 6 /min (chance level about 9%).
+Sessions: outdoor 24.10, 14.11, 15.11 (x2); indoor 01.11, 13.11, 14.11, 15.11 (x2).
 
 KEY NUMBERS
 -----------
-Stages with the rate within 1 /min: 1 of 16 (no signal selected in 0).
-Both devices together: 2 of 32 stages.
-Figures: one per stage, rows LC29H / Pixel 8 Pro (labels in Polish).
+GPSense paper: mean error 0.57 /min outdoors (60 s window), 0.6 /min indoors with a repeater.
+outdoor, window 60 s:
+  M0 GPSense (reimplementation from the paper description), peak counting n  48  mean  4.96  median  5.34 /min  hits   8%  control hits 2%
+  M1 periodicity selection + spectrum peak (main)                        n  48  mean  0.59  median  0.25 /min  hits  77%  control hits 19%
+  M2 periodicity selection + narrow filter + peak counting               n  48  mean  0.63  median  0.30 /min  hits  71%  control hits 17%
+  reference: summed whitened spectrum of all signals (breathing_rate)    n  48  mean  2.43  median  0.17 /min  hits  79%  control hits 8%
+outdoor, window whole stage:
+  M0 GPSense (reimplementation from the paper description), peak counting n  14  mean  4.55  median  4.90 /min  hits   7%  control hits 2%
+  M1 periodicity selection + spectrum peak (main)                        n  14  mean  0.13  median  0.08 /min  hits 100%  control hits 19%
+  M2 periodicity selection + narrow filter + peak counting               n  14  mean  0.08  median  0.05 /min  hits 100%  control hits 17%
+  reference: summed whitened spectrum of all signals (breathing_rate)    n  14  mean  0.10  median  0.06 /min  hits 100%  control hits 8%
+indoor, window 60 s:
+  M0 GPSense (reimplementation from the paper description), peak counting n  72  mean  6.57  median  6.41 /min  hits   1%  control hits 0%
+  M1 periodicity selection + spectrum peak (main)                        n  72  mean  0.95  median  0.69 /min  hits  67%  control hits 30%
+  M2 periodicity selection + narrow filter + peak counting               n  72  mean  0.94  median  0.62 /min  hits  60%  control hits 22%
+  reference: summed whitened spectrum of all signals (breathing_rate)    n  72  mean  4.78  median  0.52 /min  hits  54%  control hits 12%
+indoor, window whole stage:
+  M0 GPSense (reimplementation from the paper description), peak counting n  16  mean  5.80  median  5.85 /min  hits   0%  control hits 0%
+  M1 periodicity selection + spectrum peak (main)                        n  16  mean  0.32  median  0.09 /min  hits  94%  control hits 30%
+  M2 periodicity selection + narrow filter + peak counting               n  16  mean  0.33  median  0.08 /min  hits  94%  control hits 22%
+  reference: summed whitened spectrum of all signals (breathing_rate)    n  16  mean  1.11  median  0.07 /min  hits  94%  control hits 12%
+
+Reading: M1 finds the rhythm well above the control level; the 60 s windows still score 19-31% in the
+control, so the whole-stage result is the main one. M0 (peak counting without filtering) stays near chance.
+The mean error is sensitive to missed windows - compare with GPSense only together with the hit rate.
 
 FILES
 -----
-  gpsense_ogrod_1511a_oddech10_1.png
-  gpsense_ogrod_1511a_oddech10_2.png
-  gpsense_ogrod_1511a_oddech8_1.png
-  gpsense_ogrod_1511a_oddech8_2.png
-  gpsense_ogrod_1511b_oddech10_1.png
-  gpsense_ogrod_1511b_oddech10_2.png
-  gpsense_ogrod_1511b_oddech8_1.png
-  gpsense_ogrod_1511b_oddech8_2.png
-  gpsense_pokoj_1511a_oddech10_1.png
-  gpsense_pokoj_1511a_oddech10_2.png
-  gpsense_pokoj_1511a_oddech8_1.png
-  gpsense_pokoj_1511a_oddech8_2.png
-  gpsense_pokoj_1511b_oddech10_1.png
-  gpsense_pokoj_1511b_oddech10_2.png
-  gpsense_pokoj_1511b_oddech8_1.png
-  gpsense_pokoj_1511b_oddech8_2.png
-  stages.csv  (16 rows)
-
-SOURCES
--------
-  rysunki_finalne/breathing/gpsense_1511/ (gpsense_widmo_1511.py), etapy.csv, raport.txt
+  summary.csv   all methods, places, windows (incl. ablations and the control)
+  windows.csv   every window: true rate, estimate, error, signals selected by M1
+  errors_all_methods.png   error per method (both devices; labels in Polish)
+  example_*.png  waveform and spectrum of one stage per session (labels in Polish)

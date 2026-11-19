@@ -1,0 +1,49 @@
+place,window,kind,method,device,n,no_estimate,mean_error_per_min,median_error_per_min,hit_rate_within_1_per_min
+outdoor,whole stage,breathing,"M0 GPSense (reimplementation from the paper description), peak counting",Pixel,14,0,4.547,4.899,0.071
+outdoor,whole stage,breathing,M1 periodicity selection + spectrum peak (main),Pixel,14,0,0.126,0.083,1.000
+outdoor,whole stage,breathing,M2 periodicity selection + narrow filter + peak counting,Pixel,14,0,0.078,0.048,1.000
+outdoor,whole stage,breathing,M3 periodicity selection + band 0.08-0.25 Hz + peak counting,Pixel,14,0,0.222,0.116,0.929
+outdoor,whole stage,breathing,ablation M1: all constellations,Pixel,14,0,0.124,0.083,1.000
+outdoor,whole stage,breathing,ablation M1: 1 signal,Pixel,14,0,0.131,0.083,1.000
+outdoor,whole stage,breathing,ablation M1: 4 signals,Pixel,14,0,0.106,0.083,1.000
+outdoor,whole stage,breathing,reference: summed whitened spectrum of all signals (breathing_rate),Pixel,14,0,0.095,0.063,1.000
+outdoor,60 s,breathing,"M0 GPSense (reimplementation from the paper description), peak counting",Pixel,48,0,4.960,5.345,0.083
+outdoor,60 s,breathing,M1 periodicity selection + spectrum peak (main),Pixel,48,0,0.591,0.250,0.771
+outdoor,60 s,breathing,M2 periodicity selection + narrow filter + peak counting,Pixel,48,0,0.628,0.298,0.708
+outdoor,60 s,breathing,M3 periodicity selection + band 0.08-0.25 Hz + peak counting,Pixel,48,0,0.697,0.271,0.750
+outdoor,60 s,breathing,ablation M1: all constellations,Pixel,48,0,0.591,0.250,0.833
+outdoor,60 s,breathing,ablation M1: 1 signal,Pixel,48,0,0.615,0.250,0.729
+outdoor,60 s,breathing,ablation M1: 4 signals,Pixel,48,0,0.664,0.250,0.729
+outdoor,60 s,breathing,reference: summed whitened spectrum of all signals (breathing_rate),Pixel,48,0,2.430,0.168,0.792
+outdoor,60 s,control,"M0 GPSense (reimplementation from the paper description), peak counting",Pixel,88,0,5.483,5.385,0.023
+outdoor,60 s,control,M1 periodicity selection + spectrum peak (main),Pixel,88,0,2.759,1.812,0.193
+outdoor,60 s,control,M2 periodicity selection + narrow filter + peak counting,Pixel,88,0,2.703,1.562,0.170
+outdoor,60 s,control,M3 periodicity selection + band 0.08-0.25 Hz + peak counting,Pixel,88,0,1.728,1.367,0.273
+outdoor,60 s,control,ablation M1: all constellations,Pixel,88,0,2.480,1.812,0.182
+outdoor,60 s,control,ablation M1: 1 signal,Pixel,88,0,2.506,1.938,0.182
+outdoor,60 s,control,ablation M1: 4 signals,Pixel,88,0,2.486,1.812,0.148
+outdoor,60 s,control,reference: summed whitened spectrum of all signals (breathing_rate),Pixel,88,0,9.659,10.037,0.080
+indoor,whole stage,breathing,"M0 GPSense (reimplementation from the paper description), peak counting",Pixel,16,0,5.798,5.846,0.000
+indoor,whole stage,breathing,M1 periodicity selection + spectrum peak (main),Pixel,16,0,0.317,0.086,0.938
+indoor,whole stage,breathing,M2 periodicity selection + narrow filter + peak counting,Pixel,16,0,0.331,0.076,0.938
+indoor,whole stage,breathing,M3 periodicity selection + band 0.08-0.25 Hz + peak counting,Pixel,16,0,0.847,0.409,0.625
+indoor,whole stage,breathing,ablation M1: all constellations,Pixel,16,0,0.153,0.083,0.938
+indoor,whole stage,breathing,ablation M1: 1 signal,Pixel,16,0,0.298,0.083,0.938
+indoor,whole stage,breathing,ablation M1: 4 signals,Pixel,16,0,0.198,0.090,1.000
+indoor,whole stage,breathing,reference: summed whitened spectrum of all signals (breathing_rate),Pixel,16,0,1.107,0.065,0.938
+indoor,60 s,breathing,"M0 GPSense (reimplementation from the paper description), peak counting",Pixel,72,0,6.567,6.414,0.014
+indoor,60 s,breathing,M1 periodicity selection + spectrum peak (main),Pixel,72,0,0.955,0.688,0.667
+indoor,60 s,breathing,M2 periodicity selection + narrow filter + peak counting,Pixel,72,0,0.942,0.619,0.597
+indoor,60 s,breathing,M3 periodicity selection + band 0.08-0.25 Hz + peak counting,Pixel,72,0,0.942,0.647,0.653
+indoor,60 s,breathing,ablation M1: all constellations,Pixel,72,0,0.823,0.500,0.736
+indoor,60 s,breathing,ablation M1: 1 signal,Pixel,72,0,1.017,0.812,0.611
+indoor,60 s,breathing,ablation M1: 4 signals,Pixel,72,0,1.016,0.562,0.611
+indoor,60 s,breathing,reference: summed whitened spectrum of all signals (breathing_rate),Pixel,72,0,4.780,0.520,0.542
+indoor,60 s,control,reference: summed whitened spectrum of all signals (breathing_rate),Pixel,116,0,9.524,9.189,0.121
+indoor,60 s,control,"M0 GPSense (reimplementation from the paper description), peak counting",Pixel,114,0,6.553,6.521,0.000
+indoor,60 s,control,M1 periodicity selection + spectrum peak (main),Pixel,114,0,1.697,1.125,0.298
+indoor,60 s,control,M2 periodicity selection + narrow filter + peak counting,Pixel,114,0,1.667,1.493,0.219
+indoor,60 s,control,M3 periodicity selection + band 0.08-0.25 Hz + peak counting,Pixel,114,0,1.460,1.231,0.430
+indoor,60 s,control,ablation M1: all constellations,Pixel,114,0,1.660,1.125,0.263
+indoor,60 s,control,ablation M1: 1 signal,Pixel,114,0,1.636,1.125,0.289
+indoor,60 s,control,ablation M1: 4 signals,Pixel,114,0,1.748,1.250,0.298

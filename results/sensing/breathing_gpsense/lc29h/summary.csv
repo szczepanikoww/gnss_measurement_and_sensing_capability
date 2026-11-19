@@ -1,0 +1,49 @@
+place,window,kind,method,device,n,no_estimate,mean_error_per_min,median_error_per_min,hit_rate_within_1_per_min
+outdoor,whole stage,breathing,"M0 GPSense (reimplementation from the paper description), peak counting",LC29H,13,0,4.523,5.200,0.077
+outdoor,whole stage,breathing,M1 periodicity selection + spectrum peak (main),LC29H,13,0,0.099,0.081,1.000
+outdoor,whole stage,breathing,M2 periodicity selection + narrow filter + peak counting,LC29H,13,0,0.129,0.079,1.000
+outdoor,whole stage,breathing,M3 periodicity selection + band 0.08-0.25 Hz + peak counting,LC29H,13,0,0.339,0.065,0.846
+outdoor,whole stage,breathing,ablation M1: all constellations,LC29H,13,0,0.125,0.083,1.000
+outdoor,whole stage,breathing,ablation M1: 1 signal,LC29H,13,0,0.113,0.083,1.000
+outdoor,whole stage,breathing,ablation M1: 4 signals,LC29H,13,0,0.087,0.038,1.000
+outdoor,whole stage,breathing,reference: summed whitened spectrum of all signals (breathing_rate),LC29H,14,0,0.791,0.075,0.929
+outdoor,60 s,breathing,"M0 GPSense (reimplementation from the paper description), peak counting",LC29H,46,0,4.151,4.374,0.174
+outdoor,60 s,breathing,M1 periodicity selection + spectrum peak (main),LC29H,46,0,0.587,0.125,0.891
+outdoor,60 s,breathing,M2 periodicity selection + narrow filter + peak counting,LC29H,46,0,0.605,0.119,0.891
+outdoor,60 s,breathing,M3 periodicity selection + band 0.08-0.25 Hz + peak counting,LC29H,46,0,0.813,0.266,0.674
+outdoor,60 s,breathing,ablation M1: all constellations,LC29H,46,0,0.856,0.125,0.826
+outdoor,60 s,breathing,ablation M1: 1 signal,LC29H,46,0,0.815,0.125,0.870
+outdoor,60 s,breathing,ablation M1: 4 signals,LC29H,46,0,0.679,0.125,0.891
+outdoor,60 s,breathing,reference: summed whitened spectrum of all signals (breathing_rate),LC29H,48,0,4.320,0.242,0.625
+outdoor,60 s,control,"M0 GPSense (reimplementation from the paper description), peak counting",LC29H,88,0,5.549,5.432,0.011
+outdoor,60 s,control,M1 periodicity selection + spectrum peak (main),LC29H,88,0,2.651,1.687,0.307
+outdoor,60 s,control,M2 periodicity selection + narrow filter + peak counting,LC29H,88,0,2.598,1.480,0.295
+outdoor,60 s,control,M3 periodicity selection + band 0.08-0.25 Hz + peak counting,LC29H,88,0,2.249,2.228,0.239
+outdoor,60 s,control,ablation M1: all constellations,LC29H,88,0,2.562,1.938,0.261
+outdoor,60 s,control,ablation M1: 1 signal,LC29H,88,0,2.994,2.312,0.250
+outdoor,60 s,control,ablation M1: 4 signals,LC29H,88,0,2.872,1.875,0.295
+outdoor,60 s,control,reference: summed whitened spectrum of all signals (breathing_rate),LC29H,88,0,9.173,9.020,0.102
+indoor,whole stage,breathing,reference: summed whitened spectrum of all signals (breathing_rate),LC29H,16,0,0.065,0.048,1.000
+indoor,60 s,breathing,"M0 GPSense (reimplementation from the paper description), peak counting",LC29H,56,0,4.957,4.815,0.018
+indoor,60 s,breathing,M1 periodicity selection + spectrum peak (main),LC29H,56,0,1.036,0.250,0.750
+indoor,60 s,breathing,M2 periodicity selection + narrow filter + peak counting,LC29H,56,0,1.122,0.472,0.696
+indoor,60 s,breathing,M3 periodicity selection + band 0.08-0.25 Hz + peak counting,LC29H,56,0,1.418,1.149,0.464
+indoor,60 s,breathing,ablation M1: all constellations,LC29H,56,0,0.864,0.375,0.768
+indoor,60 s,breathing,ablation M1: 1 signal,LC29H,56,0,0.629,0.312,0.786
+indoor,60 s,breathing,ablation M1: 4 signals,LC29H,56,0,0.844,0.250,0.786
+indoor,60 s,breathing,reference: summed whitened spectrum of all signals (breathing_rate),LC29H,72,0,5.230,0.407,0.583
+indoor,60 s,control,"M0 GPSense (reimplementation from the paper description), peak counting",LC29H,82,0,5.787,5.687,0.000
+indoor,60 s,control,M1 periodicity selection + spectrum peak (main),LC29H,82,0,3.848,2.562,0.256
+indoor,60 s,control,M2 periodicity selection + narrow filter + peak counting,LC29H,82,0,3.302,2.545,0.207
+indoor,60 s,control,M3 periodicity selection + band 0.08-0.25 Hz + peak counting,LC29H,82,0,2.559,2.467,0.159
+indoor,60 s,control,ablation M1: all constellations,LC29H,82,0,2.741,1.687,0.341
+indoor,60 s,control,ablation M1: 1 signal,LC29H,82,0,3.421,2.375,0.256
+indoor,60 s,control,ablation M1: 4 signals,LC29H,82,0,3.704,2.500,0.207
+indoor,60 s,control,reference: summed whitened spectrum of all signals (breathing_rate),LC29H,116,0,9.818,10.647,0.095
+indoor,whole stage,breathing,"M0 GPSense (reimplementation from the paper description), peak counting",LC29H,8,0,4.918,5.022,0.000
+indoor,whole stage,breathing,M1 periodicity selection + spectrum peak (main),LC29H,8,0,0.786,0.083,0.875
+indoor,whole stage,breathing,M2 periodicity selection + narrow filter + peak counting,LC29H,8,0,0.867,0.143,0.875
+indoor,whole stage,breathing,M3 periodicity selection + band 0.08-0.25 Hz + peak counting,LC29H,8,0,1.493,1.209,0.375
+indoor,whole stage,breathing,ablation M1: all constellations,LC29H,8,0,0.780,0.083,0.875
+indoor,whole stage,breathing,ablation M1: 1 signal,LC29H,8,0,0.148,0.083,1.000
+indoor,whole stage,breathing,ablation M1: 4 signals,LC29H,8,0,0.128,0.127,1.000
