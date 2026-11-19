@@ -60,11 +60,20 @@ FILES
   best_detecting_satellite_summary.csv  (4 rows) - all 7 days; satellite chosen on odd repetitions, judged on even ones (from the project log 16.11)
   best_detecting_satellite_2026-11-15_outdoor.csv  (8 rows) - details saved only for the last computed day (15.11 outdoor)
 
-SOURCES
--------
-  skrypty/diagnoza_gesty/b2/b2_najlepsze.py -> b2/wyniki/styl_gpsense/najlepsze/, najlepsze.csv, project log log_postepu_wpis_2026-11-16_b2_najlepsze_satelity.md
-  skrypty/gesty_podnosne/gesty_csi_obrot.py, wyniki_obrot/wyniki_klasy.csv
-  skrypty/gesty_nowy_dzien/ (wyniki_3metody, wyniki_1411, wyniki_1511)
-  rysunki_finalne/gestures/confusion_matrices/macierze_procent.csv (macierze_procent.py)
-  rysunki_finalne/gestures/diagnosis/ (figures_diagnosis.py)
-  rysunki_finalne/tables/t3_sensing_ci.csv
+WHY AUC < 0.5 FOR TURN?
+------------------------------------------------------------------------------------
+Turn (left + right as one class) vs walk, outdoor 24.10, LC29H: AUC 0.34 (95% CI 0.24-0.45). Pixel: 0.50.
+Hypotheses fixed before the results:
+  H1/H2 chance or cross-validation bias: 0.34 is below the permutation null (2.5-97.5% 0.38-0.62, two-sided
+     p 0.012), but only in one direction: trained on round 1 / tested on round 2 0.15, the other way 0.52.
+  H3 left and right cancel out: NOT confirmed - cos(left, right) is positive (+0.04 / +0.30).
+  H4 common part with walking: partly - cos(turn, walk) +0.31 / +0.08; walking is much stronger (pattern
+     energy 13.9 vs turn 6.0, rest 3.8).
+  Figures (best satellites, phase, B2 style): the turn has no repeatable trace - visible response in 0% of
+     candidate signals (walk 4%), repeatability between rounds +0.07 (walk +0.58), pattern norm 4.4 vs 12.3 for
+     walking, phase shows nothing (0%); walking is closer to the "turn" pattern than the turn itself.
+Conclusion: at 1 Hz and 1 dB steps a turn leaves no repeatable trace. The "turn" pattern learned on round 1 is
+mostly noise plus a part of walking, so on round 2 walking scores higher than turning. AUC 0.34 does not mean
+inverted information; the turn is not detected. Indoor 17.10 (classes in blocks): 0.62 / 0.62.
+Files: turn_auc_below_0_5.csv, turn_auc_below_0_5_figures.csv, turn_null_*.png (permutation null),
+turn_evidence_*.png (signals around the turn and walk), turn_phase_*.png (labels in Polish).

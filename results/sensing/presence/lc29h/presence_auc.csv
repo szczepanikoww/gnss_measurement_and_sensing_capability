@@ -1,8 +1,8 @@
-section,place,device,item,measure,value,lo,hi,n,n_neg,chance,source
-presence,Indoor 17.10,LC29H,person aside (control),AUC,0.62,0.3433614690894256,0.8966385309105744,6,16.0,0.5,tabela_a_v3.txt (M = 3)
-presence,Indoor 17.10,LC29H,person 1.0 m,AUC,0.82,0.5956635942548374,1.0,6,16.0,0.5,tabela_a_v3.txt (M = 3)
-presence,Indoor 17.10,LC29H,person 1.5 m,AUC,0.61,0.3325533696279032,0.8874466303720967,6,16.0,0.5,tabela_a_v3.txt (M = 3)
-presence,Indoor 17.10,LC29H,occlusion 10 s,AUC,0.76,0.5272669681726123,0.9927330318273877,6,48.0,0.5,tabela_a_v3.txt (M = 3)
-presence,Indoor 17.10,LC29H,occlusion 5 s,AUC,0.96,0.8494481615909965,1.0,6,96.0,0.5,tabela_a_v3.txt (M = 3)
-presence,Indoor 17.10,LC29H,occlusion 3 s,AUC,0.99,0.9336515649780263,1.0,6,160.0,0.5,tabela_a_v3.txt (M = 3)
-presence,Indoor 17.10,LC29H,occlusion 1 s,AUC,0.77,0.5471078893578243,0.9928921106421758,6,480.0,0.5,tabela_a_v3.txt (M = 3)
+section,place,device,item,measure,value,lo,hi,n,n_neg,chance
+presence,Indoor 17.10,LC29H,person aside (control),AUC,0.62,0.3433614690894256,0.8966385309105744,6,16.0,0.5
+presence,Indoor 17.10,LC29H,person 1.0 m,AUC,0.82,0.5956635942548374,1.0,6,16.0,0.5
+presence,Indoor 17.10,LC29H,person 1.5 m,AUC,0.61,0.3325533696279032,0.8874466303720967,6,16.0,0.5
+presence,Indoor 17.10,LC29H,occlusion 10 s,AUC,0.76,0.5272669681726123,0.9927330318273877,6,48.0,0.5
+presence,Indoor 17.10,LC29H,occlusion 5 s,AUC,0.96,0.8494481615909965,1.0,6,96.0,0.5
+presence,Indoor 17.10,LC29H,occlusion 3 s,AUC,0.99,0.9336515649780263,1.0,6,160.0,0.5
+presence,Indoor 17.10,LC29H,occlusion 1 s,AUC,0.77,0.5471078893578243,0.9928921106421758,6,480.0,0.5

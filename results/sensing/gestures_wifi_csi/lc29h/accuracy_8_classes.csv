@@ -1,8 +1,8 @@
-section,place,device,item,measure,value,lo,hi,n,n_neg,chance,source
-"gestures, 8 classes, within the day",Outdoor 24.10,LC29H,signal = subcarrier,accuracy,0.3425,0.29769101816545734,0.39030535459666654,400,,0.125,confusion_matrices/macierze_procent.csv
-"gestures, 8 classes, within the day",Indoor 17.10,LC29H,signal = subcarrier,accuracy,0.6036,0.568777536557262,0.6374031140330065,777,,0.125,confusion_matrices/macierze_procent.csv
-"gestures, 8 classes, another day",Indoor 13.11,LC29H,signal = subcarrier,accuracy,0.2875,0.19986924232910197,0.3946034630166183,80,,0.125,gesty_nowy_dzien/wyniki_3metody/wyniki.csv (training: all other sessions)
-"gestures, 8 classes, another day",Indoor 14.11,LC29H,signal = subcarrier,accuracy,0.4583333333333333,0.37186128717406863,0.5473903100670041,120,,0.125,gesty_nowy_dzien/wyniki_1411/wyniki.csv (training: all other sessions)
-"gestures, 8 classes, another day",Outdoor 14.11,LC29H,signal = subcarrier,accuracy,0.21666666666666667,0.15236723520915835,0.2985436260301373,120,,0.125,gesty_nowy_dzien/wyniki_1411/wyniki.csv (training: all other sessions)
-"gestures, 8 classes, another day",Indoor 15.11,LC29H,signal = subcarrier,accuracy,0.31666666666666665,0.24022834549821193,0.4044786823625087,120,,0.125,gesty_nowy_dzien/wyniki_1511/wyniki.csv (training: all other sessions)
-"gestures, 8 classes, another day",Outdoor 15.11,LC29H,signal = subcarrier,accuracy,0.35,0.2705189953289611,0.4387867547389012,120,,0.125,gesty_nowy_dzien/wyniki_1511/wyniki.csv (training: all other sessions)
+section,place,device,item,measure,value,lo,hi,n,n_neg,chance
+"gestures, 8 classes, within the day",Outdoor 24.10,LC29H,signal = subcarrier,accuracy,0.3425,0.29769101816545734,0.39030535459666654,400,,0.125
+"gestures, 8 classes, within the day",Indoor 17.10,LC29H,signal = subcarrier,accuracy,0.6036,0.568777536557262,0.6374031140330065,777,,0.125
+"gestures, 8 classes, another day",Indoor 13.11,LC29H,signal = subcarrier,accuracy,0.2875,0.19986924232910197,0.3946034630166183,80,,0.125
+"gestures, 8 classes, another day",Indoor 14.11,LC29H,signal = subcarrier,accuracy,0.4583333333333333,0.37186128717406863,0.5473903100670041,120,,0.125
+"gestures, 8 classes, another day",Outdoor 14.11,LC29H,signal = subcarrier,accuracy,0.21666666666666667,0.15236723520915835,0.2985436260301373,120,,0.125
+"gestures, 8 classes, another day",Indoor 15.11,LC29H,signal = subcarrier,accuracy,0.31666666666666665,0.24022834549821193,0.4044786823625087,120,,0.125
+"gestures, 8 classes, another day",Outdoor 15.11,LC29H,signal = subcarrier,accuracy,0.35,0.2705189953289611,0.4387867547389012,120,,0.125

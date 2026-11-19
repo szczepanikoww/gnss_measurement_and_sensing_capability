@@ -1,0 +1,3 @@
+device,stage,window_s,n_events,n_background,auc,hanley_mcneil_lo,hanley_mcneil_hi,p_auc_le_obs_random_background,positive_deltas,median_delta_events_db,median_delta_background_db,auc_per_signal,fades_events,fades_background,auc_without_fades,auc_nonoverlapping_background,minutes_since_control
+LC29H,odl15,30,6,62,0.606,0.356,0.857,0.715,6/18,-1.500,0.000,GPS 15 sig1 0.91; GAL 21 sig7 0.24; BDS 38 sig1 0.69,0.000,0.000,0.606,0.569,20.001
+Pixel 8 Pro,odl15,30,6,62,0.315,0.116,0.513,0.166,10/15,1.343,0.151,BDS 38 1176MHz 0.34; GLO 3 1605MHz 0.50; GAL 7 1575MHz 0.18,0.000,0.000,0.315,0.333,20.001

@@ -1,33 +1,33 @@
-section,place,device,item,measure,value,lo,hi,n,n_neg,chance,source
-"gestures, within the day",Indoor 17.10,Pixel,Wave L: class vs other classes,AUC,0.568,0.4886916832902797,0.6473083167097202,100,100.0,0.5,gesty_podnosne/wyniki_obrot/wyniki_klasy.csv
-"gestures, within the day",Indoor 17.10,Pixel,Wave L: level control,AUC,0.626,0.5489190806068898,0.7030809193931102,100,100.0,0.5,gesty_podnosne/wyniki_obrot/wyniki_klasy.csv
-"gestures, within the day",Outdoor 24.10,Pixel,Wave L: class vs other classes,AUC,0.868,0.79595444337709,0.94004555662291,50,50.0,0.5,gesty_podnosne/wyniki_obrot/wyniki_klasy.csv
-"gestures, within the day",Outdoor 24.10,Pixel,Wave L: level control,AUC,0.466,0.3525968772176838,0.5794031227823163,50,50.0,0.5,gesty_podnosne/wyniki_obrot/wyniki_klasy.csv
-"gestures, within the day",Indoor 17.10,Pixel,Wave R: class vs other classes,AUC,0.503,0.422786776149031,0.5832132238509691,100,100.0,0.5,gesty_podnosne/wyniki_obrot/wyniki_klasy.csv
-"gestures, within the day",Indoor 17.10,Pixel,Wave R: level control,AUC,0.626,0.5489190806068898,0.7030809193931102,100,100.0,0.5,gesty_podnosne/wyniki_obrot/wyniki_klasy.csv
-"gestures, within the day",Outdoor 24.10,Pixel,Wave R: class vs other classes,AUC,0.854,0.7784232785245314,0.9295767214754685,50,50.0,0.5,gesty_podnosne/wyniki_obrot/wyniki_klasy.csv
-"gestures, within the day",Outdoor 24.10,Pixel,Wave R: level control,AUC,0.466,0.3525968772176838,0.5794031227823163,50,50.0,0.5,gesty_podnosne/wyniki_obrot/wyniki_klasy.csv
-"gestures, within the day",Indoor 17.10,Pixel,Arm up: class vs other classes,AUC,0.533,0.4529981038970174,0.6130018961029826,100,100.0,0.5,gesty_podnosne/wyniki_obrot/wyniki_klasy.csv
-"gestures, within the day",Indoor 17.10,Pixel,Arm up: level control,AUC,0.361,0.2846072660801,0.43739273391989997,100,100.0,0.5,gesty_podnosne/wyniki_obrot/wyniki_klasy.csv
-"gestures, within the day",Outdoor 24.10,Pixel,Arm up: class vs other classes,AUC,0.722,0.6223399705105588,0.8216600294894412,50,50.0,0.5,gesty_podnosne/wyniki_obrot/wyniki_klasy.csv
-"gestures, within the day",Outdoor 24.10,Pixel,Arm up: level control,AUC,0.452,0.33891493144063095,0.5650850685593691,50,50.0,0.5,gesty_podnosne/wyniki_obrot/wyniki_klasy.csv
-"gestures, within the day",Indoor 17.10,Pixel,Knee up: class vs other classes,AUC,0.526,0.44591725922962633,0.6060827407703737,100,100.0,0.5,gesty_podnosne/wyniki_obrot/wyniki_klasy.csv
-"gestures, within the day",Indoor 17.10,Pixel,Knee up: level control,AUC,0.361,0.2846072660801,0.43739273391989997,100,100.0,0.5,gesty_podnosne/wyniki_obrot/wyniki_klasy.csv
-"gestures, within the day",Outdoor 24.10,Pixel,Knee up: class vs other classes,AUC,0.75,0.6542822930075581,0.8457177069924419,50,50.0,0.5,gesty_podnosne/wyniki_obrot/wyniki_klasy.csv
-"gestures, within the day",Outdoor 24.10,Pixel,Knee up: level control,AUC,0.452,0.33891493144063095,0.5650850685593691,50,50.0,0.5,gesty_podnosne/wyniki_obrot/wyniki_klasy.csv
-"gestures, within the day",Indoor 17.10,Pixel,Squat: class vs other classes,AUC,0.986,0.9684659572757379,1.0,89,88.0,0.5,gesty_podnosne/wyniki_obrot/wyniki_klasy.csv
-"gestures, within the day",Indoor 17.10,Pixel,Squat: level control,AUC,0.901,0.8541533661584559,0.9478466338415441,89,88.0,0.5,gesty_podnosne/wyniki_obrot/wyniki_klasy.csv
-"gestures, within the day",Outdoor 24.10,Pixel,Squat: class vs other classes,AUC,0.987,0.9643727354799451,1.0,50,50.0,0.5,gesty_podnosne/wyniki_obrot/wyniki_klasy.csv
-"gestures, within the day",Outdoor 24.10,Pixel,Squat: level control,AUC,0.656,0.5491063116796429,0.7628936883203572,50,50.0,0.5,gesty_podnosne/wyniki_obrot/wyniki_klasy.csv
-"gestures, within the day",Indoor 17.10,Pixel,Stand up: class vs other classes,AUC,0.972,0.9470200803963219,0.996979919603678,88,89.0,0.5,gesty_podnosne/wyniki_obrot/wyniki_klasy.csv
-"gestures, within the day",Indoor 17.10,Pixel,Stand up: level control,AUC,0.901,0.8539744534668876,0.9480255465331124,88,89.0,0.5,gesty_podnosne/wyniki_obrot/wyniki_klasy.csv
-"gestures, within the day",Outdoor 24.10,Pixel,Stand up: class vs other classes,AUC,0.994,0.978647824047225,1.0,50,50.0,0.5,gesty_podnosne/wyniki_obrot/wyniki_klasy.csv
-"gestures, within the day",Outdoor 24.10,Pixel,Stand up: level control,AUC,0.656,0.5491063116796429,0.7628936883203572,50,50.0,0.5,gesty_podnosne/wyniki_obrot/wyniki_klasy.csv
-"gestures, within the day",Indoor 17.10,Pixel,Turn: class vs other classes,AUC,0.625,0.5478690567014608,0.7021309432985392,100,100.0,0.5,gesty_podnosne/wyniki_obrot/wyniki_klasy.csv
-"gestures, within the day",Indoor 17.10,Pixel,Turn: level control,AUC,0.86,0.8077919763350802,0.9122080236649198,100,100.0,0.5,gesty_podnosne/wyniki_obrot/wyniki_klasy.csv
-"gestures, within the day",Outdoor 24.10,Pixel,Turn: class vs other classes,AUC,0.504,0.39028146413399184,0.6177185358660082,50,50.0,0.5,gesty_podnosne/wyniki_obrot/wyniki_klasy.csv
-"gestures, within the day",Outdoor 24.10,Pixel,Turn: level control,AUC,0.438,0.3253422687182815,0.5506577312817185,50,50.0,0.5,gesty_podnosne/wyniki_obrot/wyniki_klasy.csv
-"gestures, within the day",Indoor 17.10,Pixel,Walk: class vs other classes,AUC,0.706,0.6343068110376898,0.7776931889623101,100,100.0,0.5,gesty_podnosne/wyniki_obrot/wyniki_klasy.csv
-"gestures, within the day",Indoor 17.10,Pixel,Walk: level control,AUC,0.86,0.8077919763350802,0.9122080236649198,100,100.0,0.5,gesty_podnosne/wyniki_obrot/wyniki_klasy.csv
-"gestures, within the day",Outdoor 24.10,Pixel,Walk: class vs other classes,AUC,0.869,0.7972160555624539,0.9407839444375461,50,50.0,0.5,gesty_podnosne/wyniki_obrot/wyniki_klasy.csv
-"gestures, within the day",Outdoor 24.10,Pixel,Walk: level control,AUC,0.438,0.3253422687182815,0.5506577312817185,50,50.0,0.5,gesty_podnosne/wyniki_obrot/wyniki_klasy.csv
+section,place,device,item,measure,value,lo,hi,n,n_neg,chance
+"gestures, within the day",Indoor 17.10,Pixel,Wave L: class vs other classes,AUC,0.568,0.4886916832902797,0.6473083167097202,100,100.0,0.5
+"gestures, within the day",Indoor 17.10,Pixel,Wave L: level control,AUC,0.626,0.5489190806068898,0.7030809193931102,100,100.0,0.5
+"gestures, within the day",Outdoor 24.10,Pixel,Wave L: class vs other classes,AUC,0.868,0.79595444337709,0.94004555662291,50,50.0,0.5
+"gestures, within the day",Outdoor 24.10,Pixel,Wave L: level control,AUC,0.466,0.3525968772176838,0.5794031227823163,50,50.0,0.5
+"gestures, within the day",Indoor 17.10,Pixel,Wave R: class vs other classes,AUC,0.503,0.422786776149031,0.5832132238509691,100,100.0,0.5
+"gestures, within the day",Indoor 17.10,Pixel,Wave R: level control,AUC,0.626,0.5489190806068898,0.7030809193931102,100,100.0,0.5
+"gestures, within the day",Outdoor 24.10,Pixel,Wave R: class vs other classes,AUC,0.854,0.7784232785245314,0.9295767214754685,50,50.0,0.5
+"gestures, within the day",Outdoor 24.10,Pixel,Wave R: level control,AUC,0.466,0.3525968772176838,0.5794031227823163,50,50.0,0.5
+"gestures, within the day",Indoor 17.10,Pixel,Arm up: class vs other classes,AUC,0.533,0.4529981038970174,0.6130018961029826,100,100.0,0.5
+"gestures, within the day",Indoor 17.10,Pixel,Arm up: level control,AUC,0.361,0.2846072660801,0.43739273391989997,100,100.0,0.5
+"gestures, within the day",Outdoor 24.10,Pixel,Arm up: class vs other classes,AUC,0.722,0.6223399705105588,0.8216600294894412,50,50.0,0.5
+"gestures, within the day",Outdoor 24.10,Pixel,Arm up: level control,AUC,0.452,0.33891493144063095,0.5650850685593691,50,50.0,0.5
+"gestures, within the day",Indoor 17.10,Pixel,Knee up: class vs other classes,AUC,0.526,0.44591725922962633,0.6060827407703737,100,100.0,0.5
+"gestures, within the day",Indoor 17.10,Pixel,Knee up: level control,AUC,0.361,0.2846072660801,0.43739273391989997,100,100.0,0.5
+"gestures, within the day",Outdoor 24.10,Pixel,Knee up: class vs other classes,AUC,0.75,0.6542822930075581,0.8457177069924419,50,50.0,0.5
+"gestures, within the day",Outdoor 24.10,Pixel,Knee up: level control,AUC,0.452,0.33891493144063095,0.5650850685593691,50,50.0,0.5
+"gestures, within the day",Indoor 17.10,Pixel,Squat: class vs other classes,AUC,0.986,0.9684659572757379,1.0,89,88.0,0.5
+"gestures, within the day",Indoor 17.10,Pixel,Squat: level control,AUC,0.901,0.8541533661584559,0.9478466338415441,89,88.0,0.5
+"gestures, within the day",Outdoor 24.10,Pixel,Squat: class vs other classes,AUC,0.987,0.9643727354799451,1.0,50,50.0,0.5
+"gestures, within the day",Outdoor 24.10,Pixel,Squat: level control,AUC,0.656,0.5491063116796429,0.7628936883203572,50,50.0,0.5
+"gestures, within the day",Indoor 17.10,Pixel,Stand up: class vs other classes,AUC,0.972,0.9470200803963219,0.996979919603678,88,89.0,0.5
+"gestures, within the day",Indoor 17.10,Pixel,Stand up: level control,AUC,0.901,0.8539744534668876,0.9480255465331124,88,89.0,0.5
+"gestures, within the day",Outdoor 24.10,Pixel,Stand up: class vs other classes,AUC,0.994,0.978647824047225,1.0,50,50.0,0.5
+"gestures, within the day",Outdoor 24.10,Pixel,Stand up: level control,AUC,0.656,0.5491063116796429,0.7628936883203572,50,50.0,0.5
+"gestures, within the day",Indoor 17.10,Pixel,Turn: class vs other classes,AUC,0.625,0.5478690567014608,0.7021309432985392,100,100.0,0.5
+"gestures, within the day",Indoor 17.10,Pixel,Turn: level control,AUC,0.86,0.8077919763350802,0.9122080236649198,100,100.0,0.5
+"gestures, within the day",Outdoor 24.10,Pixel,Turn: class vs other classes,AUC,0.504,0.39028146413399184,0.6177185358660082,50,50.0,0.5
+"gestures, within the day",Outdoor 24.10,Pixel,Turn: level control,AUC,0.438,0.3253422687182815,0.5506577312817185,50,50.0,0.5
+"gestures, within the day",Indoor 17.10,Pixel,Walk: class vs other classes,AUC,0.706,0.6343068110376898,0.7776931889623101,100,100.0,0.5
+"gestures, within the day",Indoor 17.10,Pixel,Walk: level control,AUC,0.86,0.8077919763350802,0.9122080236649198,100,100.0,0.5
+"gestures, within the day",Outdoor 24.10,Pixel,Walk: class vs other classes,AUC,0.869,0.7972160555624539,0.9407839444375461,50,50.0,0.5
+"gestures, within the day",Outdoor 24.10,Pixel,Walk: level control,AUC,0.438,0.3253422687182815,0.5506577312817185,50,50.0,0.5

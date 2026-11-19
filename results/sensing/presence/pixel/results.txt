@@ -18,7 +18,18 @@ FILES
   p3_best_method.png
   presence_auc.csv  (7 rows) - AUC with 95% CI (Hanley-McNeil), 6 events per stage
 
-SOURCES
--------
-  wyniki/1_obecnosc/pokoj_1710/tabela_a_v3.txt (tabela_a.py v3.1)
-  rysunki_finalne/tables/t3_sensing_ci.csv
+WHY AUC < 0.5?
+---------------------------------------------------------------------------------
+Person at 1.5 m, Pixel: AUC 0.31. Hypotheses fixed before the results:
+  H1 chance: with 6 events an AUC <= 0.31 occurs in 17% of random background draws (p 0.166 > 0.025);
+     Hanley-McNeil 0.12-0.51 and the non-overlapping background (H4) 0.33 (0.07-0.59) both include 0.5.
+  H2 direction: C/N0 rises in 10 of 15 event x signal pairs (median +1.3 dB vs background +0.2 dB) - the person
+     reflects the signal rather than blocking it. Per signal: GAL 7 0.18 (5 of 6 rises), BDS 38 0.34 (53% of
+     samples missing), GLO 3 0.50 - in practice one reliable signal causes the low AUC.
+  H3 fades: no -15 dB fades in events or background, so it is not an artefact of the fade rule.
+  H5 signal choice: the 3 signals were chosen in the control stage (antenna covered, -8.6 dB); at 1.5 m the
+     same signals change by +1.3 dB - the person is not on their line of sight.
+Conclusion: 0.31 is chance with 6 events; the small rise fits a reflection from the body. A person at 1.5 m is
+not detected - the result does not carry "inverted" information.
+Files: auc_below_0_5.csv (both devices), auc_below_0_5_figures.png (AUC of all stages, deltas per signal),
+auc_below_0_5_traces.png (C/N0 around every 1.5 m event against the background band; labels in Polish).

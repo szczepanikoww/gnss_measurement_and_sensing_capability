@@ -18,7 +18,10 @@ FILES
   p3_best_method.png
   presence_auc.csv  (7 rows) - AUC with 95% CI (Hanley-McNeil), 6 events per stage
 
-SOURCES
--------
-  wyniki/1_obecnosc/pokoj_1710/tabela_a_v3.txt (tabela_a.py v3.1)
-  rysunki_finalne/tables/t3_sensing_ci.csv
+WHY AUC < 0.5?
+---------------------------------------------------------------------------------
+Only the Pixel has AUC < 0.5 (person at 1.5 m: 0.31). The LC29H at 1.5 m has 0.61 and the same tests were run
+for it: Hanley-McNeil 0.36-0.86, non-overlapping background 0.57 (0.28-0.86) - also not different from 0.5.
+On the LC29H the Galileo signal (GAL 21) shows the same pattern as on the Pixel: AUC 0.24, C/N0 rises in 5 of 6
+events. Conclusion as for the Pixel: a person at 1.5 m is not detected.
+Files: auc_below_0_5.csv (both devices), auc_below_0_5_figures.png, auc_below_0_5_traces.png.

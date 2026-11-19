@@ -1,0 +1,3 @@
+session,device,auc,auc_left,auc_right,cos_LR_r1,cos_LR_r2,cos_turn_walk_r1,cos_turn_walk_r2,repeatability_turn,repeatability_walk,visible_turn_left,visible_turn_right,visible_walk,energy_turn_left,energy_turn_right,energy_walk,energy_rest,phase_visible_turn,phase_visible_walk,amp_visible_turn,amp_visible_walk
+indoor 17.10,LC29H,0.616,0.648,0.585,-0.134,-0.358,-0.185,0.040,0.226,0.503,0.000,0.040,0.040,16.037,15.480,20.117,10.525,,,0.000,0.053
+outdoor 24.10,LC29H,0.344,0.376,0.310,0.041,0.297,0.309,0.077,0.074,0.579,0.000,0.000,0.038,21.931,21.069,26.656,14.997,0.000,0.000,0.000,0.041
