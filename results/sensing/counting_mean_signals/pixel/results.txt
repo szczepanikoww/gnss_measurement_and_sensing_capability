@@ -1,4 +1,4 @@
-People counting - mean of 3 signals (metody_finalne 3.2, method 1) - Pixel 8 Pro
+People counting - mean of 3 signals (methods.md 3.2, method 1) - Pixel 8 Pro
 ========================================================================
 
 Delta C/N0 against the neighbouring rest periods, 3 signals chosen leave-one-out, threshold from 86 pseudo-events of the background (5% false alarms). Indoors 1/2/3 persons recorded in blocks, outdoors 1/2 persons in random order. Numbers from the project log.

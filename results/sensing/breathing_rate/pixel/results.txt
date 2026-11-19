@@ -1,4 +1,4 @@
-Breathing rate without training - combined spectrum (metody_finalne 5.2) - Pixel 8 Pro
+Breathing rate without training - combined spectrum (methods.md 5.2) - Pixel 8 Pro
 ========================================================================
 
 Periodicity searched in all signals at once: the spectrum of every signal is whitened against its noise and the spectra are summed; the peak in the breathing band = breathing rate. Nothing is learned. Test day 15.11 as for GPSense; controls = background stages without a paced rhythm.

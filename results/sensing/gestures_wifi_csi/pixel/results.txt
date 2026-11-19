@@ -1,4 +1,4 @@
-Gestures - every signal as a WiFi CSI subcarrier (metody_finalne 4.1) - Pixel 8 Pro
+Gestures - every signal as a WiFi CSI subcarrier (methods.md 4.1) - Pixel 8 Pro
 ========================================================================
 
 Each signal (satellite x band) is one subcarrier; the classifier gets the changes of all signals at once. 8 classes: wave L, wave R, arm up, knee up, squat, stand up, turn, walk.

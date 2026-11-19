@@ -1,4 +1,4 @@
-Presence detection (metody_finalne 3.1) - LC29H
+Presence detection (methods.md 3.1) - LC29H
 ========================================================================
 
 Indoors 17.10, session a. Mean change of C/N0 of the 3 most reactive signals (signals stable in the empty room only), threshold from the background at 5% false alarms. AUC of event versus background.

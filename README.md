@@ -18,6 +18,7 @@ The work had three parts, and the top-level folders follow them:
 | `indoor_measurements/` | goal 2: signal reception and positioning inside a building |
 | `sensing/` | goal 3: using GNSS signals to sense people (gestures, breathing) |
 | `results/` | figures and tables for every method, split by device |
+| `methods.md` | description of every method and its main result (section numbers used in `results/`) |
 
 Analysis scripts are not in this repository.
 

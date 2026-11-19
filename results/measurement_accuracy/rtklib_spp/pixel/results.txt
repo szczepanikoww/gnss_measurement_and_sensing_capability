@@ -1,4 +1,4 @@
-Single point positioning in RTKLIB (metody_finalne 1.2) - Pixel 8 Pro
+Single point positioning in RTKLIB (methods.md 1.2) - Pixel 8 Pro
 ========================================================================
 
 rnx2rtkp single point, broadcast ephemerides, C/N0 masks 35 / 40 dB-Hz (spp_snr35/40.conf).

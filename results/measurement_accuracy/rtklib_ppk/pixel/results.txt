@@ -1,4 +1,4 @@
-Post-processed kinematic positioning in RTKLIB (metody_finalne 1.2) - Pixel 8 Pro
+Post-processed kinematic positioning in RTKLIB (methods.md 1.2) - Pixel 8 Pro
 ========================================================================
 
 rnx2rtkp (RTKLIB EX 2.5.1), kinematic, combined, fix-and-hold, elevation mask 15 deg, base = ASG-EUPOS VRS RINEX from POZGEO D (config: measurement_accuracy/config/ppk_*.conf).

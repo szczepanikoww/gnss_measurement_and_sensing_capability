@@ -1,4 +1,4 @@
-Signal attenuation indoors (metody_finalne 2.1) - Pixel 8 Pro
+Signal attenuation indoors (methods.md 2.1) - Pixel 8 Pro
 ========================================================================
 
 Series 03.10, building 1: outdoor reference and three places inside (room 1.2 m from the window, inner room 5 m from the window, basement). Attenuation = drop of C/N0 against the outdoor curve C/N0(elevation) of the same signal type; both receivers recorded at the same time.

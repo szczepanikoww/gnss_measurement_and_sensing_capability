@@ -1,4 +1,4 @@
-Breathing - GPSense (reimplementation from the paper description) with periodicity-based signal selection (metody_finalne 5.1) - Pixel 8 Pro
+Breathing - GPSense (reimplementation from the paper description) with periodicity-based signal selection (methods.md 5.1) - Pixel 8 Pro
 ========================================================================
 
 Signals are chosen by periodicity and the rate is read from the

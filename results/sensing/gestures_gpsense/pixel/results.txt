@@ -1,4 +1,4 @@
-Gestures - GPSense (reimplementation from the paper description) (metody_finalne 4.2) - Pixel 8 Pro
+Gestures - GPSense (reimplementation from the paper description) (methods.md 4.2) - Pixel 8 Pro
 ========================================================================
 
 C/N0 + carrier phase, spline interpolation to 25 Hz, sky divided into sectors, in each sector the signal with the largest variability, template matching (as in Dong et al., MobiCom 2024; code not public).

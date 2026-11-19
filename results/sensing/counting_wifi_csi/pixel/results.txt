@@ -1,4 +1,4 @@
-People counting - every signal as a WiFi CSI subcarrier (metody_finalne 3.2, method 2) - Pixel 8 Pro
+People counting - every signal as a WiFi CSI subcarrier (methods.md 3.2, method 2) - Pixel 8 Pro
 ========================================================================
 
 Vector of linear amplitudes of all signals (satellite x band), nearest centroid, leave-one-event-out, 1 Hz samples with voting. Time control = the same classifier on rest periods labelled with the block.

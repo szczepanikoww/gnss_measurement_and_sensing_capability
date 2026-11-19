@@ -1,4 +1,4 @@
-Positioning computed by the receiver (metody_finalne 1.1) - Pixel 8 Pro
+Positioning computed by the receiver (methods.md 1.1) - Pixel 8 Pro
 ========================================================================
 
 LC29H: live RTK with ASG-EUPOS VRS corrections over NTRIP. Pixel 8 Pro: position from the phone chipset. Horizontal error vs the reference (Krakow: ground truth; open sky: median of the live RTK Fix of the session).

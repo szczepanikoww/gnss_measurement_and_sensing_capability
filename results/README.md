@@ -1,12 +1,12 @@
 # Results
 
-Results of the methods described in `metody_finalne.md`, in the same layout as the data:
+Results of the methods described in `methods.md`, in the same layout as the data:
 `results/<goal>/<method>/<device>/`.
 
 Each device folder contains the figures of the method (PNG; a figure that shows both devices is copied to both
 folders), CSV files with the numbers for this device and `results.txt` with a short summary and the sources.
 
-| Folder | Section of metody_finalne.md |
+| Folder | Section of methods.md |
 |---|---|
 | measurement_accuracy/receiver_positioning | 1.1 LC29H live RTK (ASG-EUPOS), Pixel 8 Pro chipset fix |
 | measurement_accuracy/rtklib_ppk | 1.2 PPK in RTKLIB |

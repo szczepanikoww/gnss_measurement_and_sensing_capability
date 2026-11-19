@@ -1,4 +1,4 @@
-Presence detection (metody_finalne 3.1) - Pixel 8 Pro
+Presence detection (methods.md 3.1) - Pixel 8 Pro
 ========================================================================
 
 Indoors 17.10, session a. Mean change of C/N0 of the 3 most reactive signals (signals stable in the empty room only), threshold from the background at 5% false alarms. AUC of event versus background.
