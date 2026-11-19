@@ -19,6 +19,8 @@ Tracked satellites per epoch (mean):
 
 FILES
 -----
+  c2_lost_satellites.png   share of satellites / signals lost indoors (both receivers)
+  lost_satellites.csv   satellites and signals per epoch and share lost, per place and receiver
   c2_attenuation_elevation_lc29h.png
   c2_attenuation_signal_lc29h.png
   c2_cn0_elevation_lc29h.png
@@ -30,3 +32,21 @@ FILES
   c2_tracked_by_system.png
   attenuation.csv  (48 rows) - per segment and signal; signal ALL = all signals together
   tracked_satellites.csv  (4 rows) - satellites per 1 s epoch (GPS, Galileo, BeiDou, GLONASS)
+
+LOST SATELLITES
+---------------
+Attenuation is computed only on signals that are still tracked. Indoors the receivers lose the weakest
+satellites, so the median attenuation of the remaining ones is a lower bound - this is why the inner room
+(8 dB on the LC29H) looks better than the room by the window (15 dB). Share lost relative to the outdoor
+reference (1 - mean per epoch inside / mean per epoch outside), elevation >= 5 deg:
+  place                       LC29H satellites (signals)    Pixel 8 Pro code lock satellites (signals)
+  room 1.2 m from window       19% (24%)                     41% (48%)
+  inner room 5 m               40% (46%)                     69% (70%)
+  basement                     46% (55%)                     58% (67%)
+For the Pixel only code lock (State bit STATE_CODE_LOCK) is a usable measure: with "C/N0 > 0" the phone
+reports more weak satellites inside than outside (room -11%, basement -18%), see lost_satellites.csv.
+The attenuation of the lost satellites cannot be estimated: the LC29H GSV sentences list only tracked
+satellites (0% entries without SNR), so there is no record of the satellites it stopped tracking.
+The outdoor reference was recorded 1-3 h before the indoor places; the number of satellites above the
+horizon changes by a few percent in that time.
+Files: lost_satellites.csv, c2_lost_satellites.png.

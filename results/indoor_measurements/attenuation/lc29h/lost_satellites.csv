@@ -1,0 +1,13 @@
+receiver,place,epochs,satellites_per_epoch,satellites_outdoor,lost_satellites_share,signals_per_epoch,signals_outdoor,lost_signals_share,usable
+LC29H (tracked),outdoor_reference,3193,40.020,40.020,0.000,65.310,65.310,0.000,True
+LC29H (tracked),room_1.2m_window_closed,584,32.510,40.020,0.188,49.340,65.310,0.245,True
+LC29H (tracked),inner_room_5m,600,24.210,40.020,0.395,35.430,65.310,0.458,True
+LC29H (tracked),basement,600,21.680,40.020,0.458,29.670,65.310,0.546,True
+Pixel 8 Pro (C/N0 > 0),outdoor_reference,3192,26.280,26.280,0.000,46.230,46.230,0.000,False
+Pixel 8 Pro (C/N0 > 0),room_1.2m_window_closed,584,29.080,26.280,-0.107,47.780,46.230,-0.034,False
+Pixel 8 Pro (C/N0 > 0),inner_room_5m,601,14.750,26.280,0.439,21.110,46.230,0.543,False
+Pixel 8 Pro (C/N0 > 0),basement,601,31.000,26.280,-0.180,49.000,46.230,-0.060,False
+Pixel 8 Pro (code lock),outdoor_reference,3192,22.890,22.890,0.000,33.500,33.500,0.000,True
+Pixel 8 Pro (code lock),room_1.2m_window_closed,584,13.450,22.890,0.412,17.550,33.500,0.476,True
+Pixel 8 Pro (code lock),inner_room_5m,601,7.190,22.890,0.686,9.950,33.500,0.703,True
+Pixel 8 Pro (code lock),basement,601,9.660,22.890,0.578,11.190,33.500,0.666,True
