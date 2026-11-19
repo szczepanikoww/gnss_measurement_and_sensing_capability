@@ -20,8 +20,11 @@ The work had three parts, and the top-level folders follow them:
 | `results/` | figures and tables for every method, split by device |
 | `methods.md` | description of every method and its main result (section numbers used in `results/`) |
 | `SPLITS.md` | for every result table: which data the model was trained on and which data it was tested on |
+| `LOG.md` | extract from my project log: a description of every recording session (what, setup, Pixel warm-up, problems) and the numbers in `results/` and `scripts/` that come from notes, not from a file in this repository |
+| `scripts/` | analysis and recording scripts, with a map from every `results/` folder to the scripts |
 
-Analysis scripts are not in this repository.
+The analysis and recording scripts are in `scripts/` (one folder). `scripts/README.md` says which script produced which
+result, which data layout the scripts read and where they write (`results/script_outputs/`).
 
 
 ## Things to know before using the data

@@ -20,7 +20,7 @@ Receiver firmware - CEP50 / P95 [m]:
   room_1.2m_control          0.70 / 3.35  (qGPS:100%)
   inner_room_5m              11.04 / 56.87  (qGPS:100%)
   basement                   8.20 / 20.30  (qGPS:100%)
-Warm-up indoors (01.11, from the project log, no data file): 17 signals 11 min after start of GnssLogger, 49 after about 2.5 h.
+Warm-up indoors (01.11, LOG.md entry 2026-11-01, no data file): 17 signals 11 min after start of GnssLogger, 49 after about 2.5 h.
 No figure was made for this method.
 
 FILES

@@ -67,5 +67,5 @@ FILES
   best_detecting_satellite/<gesture pair>/<indoor|outdoor>/*.png (25 figures)
   accuracy_8_classes.csv  8 classes on a day not used for training, S1 and S3 (chance 12.5%)
   confusion_matrices.csv  S1 and S3, every test day - percent of repetitions of the true class
-  best_detecting_satellite_summary.csv  (4 rows) - all 7 days; satellite chosen on odd repetitions, judged on even ones (from the project log 16.11)
+  best_detecting_satellite_summary.csv  (4 rows) - all 7 days; satellite chosen on odd repetitions, judged on even ones (LOG.md entry 2026-11-16)
   best_detecting_satellite_2026-11-15_outdoor.csv  (8 rows) - details saved only for the last computed day (15.11 outdoor)
