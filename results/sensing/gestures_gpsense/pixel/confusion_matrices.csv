@@ -1,273 +1,273 @@
 set,place,date,device,method,true_class,predicted_class,percent,count,matrix_accuracy
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,walk,walk,4.0,4.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,walk,knee up,5.0,5.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,walk,wave L,0.0,0.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,walk,wave R,4.0,4.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,walk,turn,15.0,15.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,walk,squat,28.0,28.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,walk,arm up,2.0,2.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,walk,stand up,32.0,32.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,walk,brak decyzji,10.0,10.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,knee up,walk,10.0,10.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,knee up,knee up,26.0,26.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,knee up,wave L,4.0,4.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,knee up,wave R,15.0,15.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,knee up,turn,30.0,30.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,knee up,squat,0.0,0.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,knee up,arm up,6.0,6.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,knee up,stand up,0.0,0.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,knee up,brak decyzji,9.0,9.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,wave L,walk,5.0,5.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,wave L,knee up,0.0,0.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,wave L,wave L,5.0,5.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,wave L,wave R,9.0,9.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,wave L,turn,54.0,54.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,wave L,squat,12.0,12.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,wave L,arm up,0.0,0.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,wave L,stand up,6.0,6.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,wave L,brak decyzji,9.0,9.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,wave R,walk,3.0,3.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,wave R,knee up,0.0,0.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,wave R,wave L,12.0,12.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,wave R,wave R,34.0,34.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,wave R,turn,30.0,30.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,wave R,squat,12.0,12.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,wave R,arm up,0.0,0.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,wave R,stand up,8.0,8.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,wave R,brak decyzji,1.0,1.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,turn,walk,9.0,9.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,turn,knee up,4.0,4.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,turn,wave L,20.0,20.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,turn,wave R,16.0,16.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,turn,turn,14.0,14.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,turn,squat,18.0,18.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,turn,arm up,2.0,2.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,turn,stand up,16.0,16.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,turn,brak decyzji,1.0,1.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,squat,walk,20.22,18.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,squat,knee up,0.0,0.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,squat,wave L,8.99,8.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,squat,wave R,12.36,11.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,squat,turn,23.6,21.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,squat,squat,32.58,29.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,squat,arm up,0.0,0.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,squat,stand up,0.0,0.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,squat,brak decyzji,2.25,2.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,arm up,walk,5.0,5.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,arm up,knee up,10.0,10.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,arm up,wave L,6.0,6.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,arm up,wave R,12.0,12.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,arm up,turn,40.0,40.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,arm up,squat,4.0,4.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,arm up,arm up,1.0,1.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,arm up,stand up,12.0,12.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,arm up,brak decyzji,10.0,10.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,stand up,walk,22.73,20.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,stand up,knee up,0.0,0.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,stand up,wave L,10.23,9.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,stand up,wave R,10.23,9.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,stand up,turn,25.0,22.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,stand up,squat,5.68,5.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,stand up,arm up,0.0,0.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,stand up,stand up,25.0,22.0,0.1737
-"first sessions, within the day",indoor (room),17.10,Pixel,GPSense 1:1,stand up,brak decyzji,1.14,1.0,0.1737
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,walk,walk,12.0,6.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,walk,knee up,4.0,2.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,walk,wave L,24.0,12.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,walk,wave R,24.0,12.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,walk,turn,6.0,3.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,walk,squat,12.0,6.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,walk,arm up,10.0,5.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,walk,stand up,8.0,4.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,knee up,walk,12.0,6.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,knee up,knee up,12.0,6.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,knee up,wave L,18.0,9.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,knee up,wave R,16.0,8.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,knee up,turn,10.0,5.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,knee up,squat,8.0,4.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,knee up,arm up,18.0,9.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,knee up,stand up,6.0,3.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,wave L,walk,8.0,4.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,wave L,knee up,6.0,3.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,wave L,wave L,18.0,9.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,wave L,wave R,10.0,5.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,wave L,turn,6.0,3.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,wave L,squat,22.0,11.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,wave L,arm up,18.0,9.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,wave L,stand up,12.0,6.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,wave R,walk,12.0,6.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,wave R,knee up,10.0,5.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,wave R,wave L,12.0,6.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,wave R,wave R,10.0,5.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,wave R,turn,12.0,6.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,wave R,squat,24.0,12.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,wave R,arm up,12.0,6.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,wave R,stand up,8.0,4.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,turn,walk,10.0,5.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,turn,knee up,2.0,1.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,turn,wave L,30.0,15.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,turn,wave R,12.0,6.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,turn,turn,8.0,4.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,turn,squat,18.0,9.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,turn,arm up,14.0,7.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,turn,stand up,6.0,3.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,squat,walk,6.0,3.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,squat,knee up,20.0,10.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,squat,wave L,10.0,5.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,squat,wave R,4.0,2.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,squat,turn,2.0,1.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,squat,squat,8.0,4.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,squat,arm up,50.0,25.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,squat,stand up,0.0,0.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,arm up,walk,12.0,6.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,arm up,knee up,8.0,4.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,arm up,wave L,16.0,8.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,arm up,wave R,16.0,8.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,arm up,turn,10.0,5.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,arm up,squat,12.0,6.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,arm up,arm up,18.0,9.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,arm up,stand up,8.0,4.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,stand up,walk,20.0,10.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,stand up,knee up,12.0,6.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,stand up,wave L,8.0,4.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,stand up,wave R,4.0,2.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,stand up,turn,6.0,3.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,stand up,squat,2.0,1.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,stand up,arm up,44.0,22.0,0.1125
-"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense 1:1,stand up,stand up,4.0,2.0,0.1125
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,walk,walk,22.67,3.4,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,walk,knee up,4.67,0.7,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,walk,wave L,15.33,2.3,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,walk,wave R,12.67,1.9,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,walk,turn,14.0,2.1,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,walk,squat,11.33,1.7,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,walk,arm up,11.33,1.7,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,walk,stand up,8.0,1.2,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,knee up,walk,20.0,3.0,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,knee up,knee up,5.33,0.8,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,knee up,wave L,10.0,1.5,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,knee up,wave R,10.0,1.5,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,knee up,turn,21.33,3.2,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,knee up,squat,7.33,1.1,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,knee up,arm up,7.33,1.1,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,knee up,stand up,18.67,2.8,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,wave L,walk,16.67,2.5,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,wave L,knee up,8.67,1.3,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,wave L,wave L,13.33,2.0,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,wave L,wave R,7.33,1.1,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,wave L,turn,15.33,2.3,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,wave L,squat,13.33,2.0,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,wave L,arm up,8.0,1.2,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,wave L,stand up,17.33,2.6,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,wave R,walk,16.0,2.4,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,wave R,knee up,4.0,0.6,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,wave R,wave L,7.33,1.1,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,wave R,wave R,2.67,0.4,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,wave R,turn,22.0,3.3,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,wave R,squat,14.0,2.1,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,wave R,arm up,8.67,1.3,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,wave R,stand up,25.33,3.8,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,turn,walk,12.67,1.9,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,turn,knee up,9.33,1.4,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,turn,wave L,22.0,3.3,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,turn,wave R,15.33,2.3,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,turn,turn,18.0,2.7,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,turn,squat,3.33,0.5,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,turn,arm up,13.33,2.0,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,turn,stand up,6.0,0.9,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,squat,walk,23.33,3.5,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,squat,knee up,6.0,0.9,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,squat,wave L,13.33,2.0,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,squat,wave R,15.33,2.3,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,squat,turn,17.33,2.6,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,squat,squat,8.67,1.3,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,squat,arm up,7.33,1.1,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,squat,stand up,8.67,1.3,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,arm up,walk,14.0,2.1,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,arm up,knee up,10.67,1.6,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,arm up,wave L,12.67,1.9,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,arm up,wave R,5.33,0.8,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,arm up,turn,20.67,3.1,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,arm up,squat,9.33,1.4,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,arm up,arm up,8.0,1.2,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,arm up,stand up,19.33,2.9,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,stand up,walk,22.67,3.4,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,stand up,knee up,6.0,0.9,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,stand up,wave L,15.33,2.3,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,stand up,wave R,11.33,1.7,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,stand up,turn,8.67,1.3,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,stand up,squat,10.0,1.5,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,stand up,arm up,10.67,1.6,0.1175
-test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense 1:1,stand up,stand up,15.33,2.3,0.1175
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,walk,walk,18.0,2.7,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,walk,knee up,11.33,1.7,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,walk,wave L,19.33,2.9,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,walk,wave R,12.67,1.9,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,walk,turn,12.0,1.8,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,walk,squat,8.0,1.2,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,walk,arm up,11.33,1.7,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,walk,stand up,7.33,1.1,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,walk,brak decyzji,0.0,0.0,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,knee up,walk,10.0,1.5,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,knee up,knee up,8.0,1.2,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,knee up,wave L,12.0,1.8,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,knee up,wave R,26.67,4.0,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,knee up,turn,10.0,1.5,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,knee up,squat,14.67,2.2,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,knee up,arm up,4.67,0.7,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,knee up,stand up,14.0,2.1,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,knee up,brak decyzji,0.0,0.0,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,wave L,walk,15.33,2.3,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,wave L,knee up,7.33,1.1,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,wave L,wave L,14.0,2.1,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,wave L,wave R,8.67,1.3,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,wave L,turn,14.67,2.2,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,wave L,squat,11.33,1.7,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,wave L,arm up,7.33,1.1,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,wave L,stand up,18.67,2.8,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,wave L,brak decyzji,2.67,0.4,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,wave R,walk,14.0,2.1,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,wave R,knee up,16.67,2.5,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,wave R,wave L,15.33,2.3,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,wave R,wave R,5.33,0.8,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,wave R,turn,15.33,2.3,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,wave R,squat,11.33,1.7,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,wave R,arm up,6.67,1.0,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,wave R,stand up,13.33,2.0,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,wave R,brak decyzji,2.0,0.3,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,turn,walk,14.67,2.2,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,turn,knee up,8.67,1.3,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,turn,wave L,13.33,2.0,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,turn,wave R,11.33,1.7,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,turn,turn,20.67,3.1,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,turn,squat,8.0,1.2,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,turn,arm up,10.67,1.6,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,turn,stand up,12.67,1.9,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,turn,brak decyzji,0.0,0.0,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,squat,walk,7.33,1.1,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,squat,knee up,3.33,0.5,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,squat,wave L,14.0,2.1,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,squat,wave R,14.67,2.2,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,squat,turn,21.33,3.2,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,squat,squat,22.0,3.3,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,squat,arm up,0.67,0.1,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,squat,stand up,10.0,1.5,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,squat,brak decyzji,6.67,1.0,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,arm up,walk,11.33,1.7,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,arm up,knee up,10.0,1.5,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,arm up,wave L,14.67,2.2,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,arm up,wave R,12.67,1.9,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,arm up,turn,6.67,1.0,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,arm up,squat,20.0,3.0,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,arm up,arm up,4.67,0.7,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,arm up,stand up,20.0,3.0,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,arm up,brak decyzji,0.0,0.0,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,stand up,walk,14.0,2.1,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,stand up,knee up,16.0,2.4,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,stand up,wave L,8.67,1.3,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,stand up,wave R,11.33,1.7,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,stand up,turn,6.0,0.9,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,stand up,squat,16.0,2.4,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,stand up,arm up,1.33,0.2,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,stand up,stand up,6.67,1.0,0.1242
-test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense 1:1,stand up,brak decyzji,20.0,3.0,0.1242
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),walk,walk,4.0,4.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),walk,knee up,5.0,5.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),walk,wave L,0.0,0.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),walk,wave R,4.0,4.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),walk,turn,15.0,15.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),walk,squat,28.0,28.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),walk,arm up,2.0,2.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),walk,stand up,32.0,32.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),walk,brak decyzji,10.0,10.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),knee up,walk,10.0,10.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),knee up,knee up,26.0,26.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),knee up,wave L,4.0,4.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),knee up,wave R,15.0,15.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),knee up,turn,30.0,30.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),knee up,squat,0.0,0.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),knee up,arm up,6.0,6.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),knee up,stand up,0.0,0.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),knee up,brak decyzji,9.0,9.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),wave L,walk,5.0,5.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),wave L,knee up,0.0,0.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),wave L,wave L,5.0,5.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),wave L,wave R,9.0,9.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),wave L,turn,54.0,54.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),wave L,squat,12.0,12.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),wave L,arm up,0.0,0.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),wave L,stand up,6.0,6.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),wave L,brak decyzji,9.0,9.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),wave R,walk,3.0,3.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),wave R,knee up,0.0,0.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),wave R,wave L,12.0,12.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),wave R,wave R,34.0,34.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),wave R,turn,30.0,30.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),wave R,squat,12.0,12.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),wave R,arm up,0.0,0.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),wave R,stand up,8.0,8.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),wave R,brak decyzji,1.0,1.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),turn,walk,9.0,9.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),turn,knee up,4.0,4.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),turn,wave L,20.0,20.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),turn,wave R,16.0,16.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),turn,turn,14.0,14.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),turn,squat,18.0,18.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),turn,arm up,2.0,2.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),turn,stand up,16.0,16.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),turn,brak decyzji,1.0,1.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),squat,walk,20.22,18.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),squat,knee up,0.0,0.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),squat,wave L,8.99,8.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),squat,wave R,12.36,11.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),squat,turn,23.6,21.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),squat,squat,32.58,29.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),squat,arm up,0.0,0.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),squat,stand up,0.0,0.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),squat,brak decyzji,2.25,2.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),arm up,walk,5.0,5.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),arm up,knee up,10.0,10.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),arm up,wave L,6.0,6.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),arm up,wave R,12.0,12.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),arm up,turn,40.0,40.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),arm up,squat,4.0,4.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),arm up,arm up,1.0,1.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),arm up,stand up,12.0,12.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),arm up,brak decyzji,10.0,10.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),stand up,walk,22.73,20.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),stand up,knee up,0.0,0.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),stand up,wave L,10.23,9.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),stand up,wave R,10.23,9.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),stand up,turn,25.0,22.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),stand up,squat,5.68,5.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),stand up,arm up,0.0,0.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),stand up,stand up,25.0,22.0,0.1737
+"first sessions, within the day",indoor (room),17.10,Pixel,GPSense (reimplementation),stand up,brak decyzji,1.14,1.0,0.1737
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),walk,walk,12.0,6.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),walk,knee up,4.0,2.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),walk,wave L,24.0,12.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),walk,wave R,24.0,12.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),walk,turn,6.0,3.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),walk,squat,12.0,6.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),walk,arm up,10.0,5.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),walk,stand up,8.0,4.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),knee up,walk,12.0,6.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),knee up,knee up,12.0,6.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),knee up,wave L,18.0,9.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),knee up,wave R,16.0,8.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),knee up,turn,10.0,5.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),knee up,squat,8.0,4.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),knee up,arm up,18.0,9.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),knee up,stand up,6.0,3.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),wave L,walk,8.0,4.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),wave L,knee up,6.0,3.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),wave L,wave L,18.0,9.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),wave L,wave R,10.0,5.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),wave L,turn,6.0,3.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),wave L,squat,22.0,11.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),wave L,arm up,18.0,9.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),wave L,stand up,12.0,6.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),wave R,walk,12.0,6.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),wave R,knee up,10.0,5.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),wave R,wave L,12.0,6.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),wave R,wave R,10.0,5.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),wave R,turn,12.0,6.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),wave R,squat,24.0,12.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),wave R,arm up,12.0,6.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),wave R,stand up,8.0,4.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),turn,walk,10.0,5.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),turn,knee up,2.0,1.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),turn,wave L,30.0,15.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),turn,wave R,12.0,6.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),turn,turn,8.0,4.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),turn,squat,18.0,9.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),turn,arm up,14.0,7.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),turn,stand up,6.0,3.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),squat,walk,6.0,3.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),squat,knee up,20.0,10.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),squat,wave L,10.0,5.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),squat,wave R,4.0,2.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),squat,turn,2.0,1.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),squat,squat,8.0,4.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),squat,arm up,50.0,25.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),squat,stand up,0.0,0.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),arm up,walk,12.0,6.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),arm up,knee up,8.0,4.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),arm up,wave L,16.0,8.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),arm up,wave R,16.0,8.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),arm up,turn,10.0,5.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),arm up,squat,12.0,6.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),arm up,arm up,18.0,9.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),arm up,stand up,8.0,4.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),stand up,walk,20.0,10.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),stand up,knee up,12.0,6.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),stand up,wave L,8.0,4.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),stand up,wave R,4.0,2.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),stand up,turn,6.0,3.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),stand up,squat,2.0,1.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),stand up,arm up,44.0,22.0,0.1125
+"first sessions, within the day",outdoor (garden),24.10,Pixel,GPSense (reimplementation),stand up,stand up,4.0,2.0,0.1125
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),walk,walk,22.67,3.4,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),walk,knee up,4.67,0.7,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),walk,wave L,15.33,2.3,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),walk,wave R,12.67,1.9,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),walk,turn,14.0,2.1,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),walk,squat,11.33,1.7,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),walk,arm up,11.33,1.7,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),walk,stand up,8.0,1.2,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),knee up,walk,20.0,3.0,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),knee up,knee up,5.33,0.8,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),knee up,wave L,10.0,1.5,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),knee up,wave R,10.0,1.5,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),knee up,turn,21.33,3.2,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),knee up,squat,7.33,1.1,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),knee up,arm up,7.33,1.1,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),knee up,stand up,18.67,2.8,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),wave L,walk,16.67,2.5,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),wave L,knee up,8.67,1.3,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),wave L,wave L,13.33,2.0,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),wave L,wave R,7.33,1.1,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),wave L,turn,15.33,2.3,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),wave L,squat,13.33,2.0,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),wave L,arm up,8.0,1.2,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),wave L,stand up,17.33,2.6,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),wave R,walk,16.0,2.4,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),wave R,knee up,4.0,0.6,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),wave R,wave L,7.33,1.1,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),wave R,wave R,2.67,0.4,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),wave R,turn,22.0,3.3,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),wave R,squat,14.0,2.1,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),wave R,arm up,8.67,1.3,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),wave R,stand up,25.33,3.8,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),turn,walk,12.67,1.9,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),turn,knee up,9.33,1.4,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),turn,wave L,22.0,3.3,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),turn,wave R,15.33,2.3,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),turn,turn,18.0,2.7,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),turn,squat,3.33,0.5,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),turn,arm up,13.33,2.0,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),turn,stand up,6.0,0.9,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),squat,walk,23.33,3.5,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),squat,knee up,6.0,0.9,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),squat,wave L,13.33,2.0,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),squat,wave R,15.33,2.3,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),squat,turn,17.33,2.6,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),squat,squat,8.67,1.3,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),squat,arm up,7.33,1.1,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),squat,stand up,8.67,1.3,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),arm up,walk,14.0,2.1,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),arm up,knee up,10.67,1.6,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),arm up,wave L,12.67,1.9,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),arm up,wave R,5.33,0.8,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),arm up,turn,20.67,3.1,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),arm up,squat,9.33,1.4,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),arm up,arm up,8.0,1.2,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),arm up,stand up,19.33,2.9,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),stand up,walk,22.67,3.4,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),stand up,knee up,6.0,0.9,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),stand up,wave L,15.33,2.3,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),stand up,wave R,11.33,1.7,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),stand up,turn,8.67,1.3,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),stand up,squat,10.0,1.5,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),stand up,arm up,10.67,1.6,0.1175
+test day 15.11 (trained on all other sessions),indoor (room),15.11,Pixel,GPSense (reimplementation),stand up,stand up,15.33,2.3,0.1175
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),walk,walk,18.0,2.7,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),walk,knee up,11.33,1.7,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),walk,wave L,19.33,2.9,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),walk,wave R,12.67,1.9,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),walk,turn,12.0,1.8,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),walk,squat,8.0,1.2,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),walk,arm up,11.33,1.7,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),walk,stand up,7.33,1.1,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),walk,brak decyzji,0.0,0.0,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),knee up,walk,10.0,1.5,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),knee up,knee up,8.0,1.2,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),knee up,wave L,12.0,1.8,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),knee up,wave R,26.67,4.0,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),knee up,turn,10.0,1.5,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),knee up,squat,14.67,2.2,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),knee up,arm up,4.67,0.7,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),knee up,stand up,14.0,2.1,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),knee up,brak decyzji,0.0,0.0,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),wave L,walk,15.33,2.3,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),wave L,knee up,7.33,1.1,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),wave L,wave L,14.0,2.1,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),wave L,wave R,8.67,1.3,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),wave L,turn,14.67,2.2,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),wave L,squat,11.33,1.7,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),wave L,arm up,7.33,1.1,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),wave L,stand up,18.67,2.8,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),wave L,brak decyzji,2.67,0.4,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),wave R,walk,14.0,2.1,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),wave R,knee up,16.67,2.5,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),wave R,wave L,15.33,2.3,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),wave R,wave R,5.33,0.8,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),wave R,turn,15.33,2.3,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),wave R,squat,11.33,1.7,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),wave R,arm up,6.67,1.0,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),wave R,stand up,13.33,2.0,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),wave R,brak decyzji,2.0,0.3,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),turn,walk,14.67,2.2,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),turn,knee up,8.67,1.3,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),turn,wave L,13.33,2.0,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),turn,wave R,11.33,1.7,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),turn,turn,20.67,3.1,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),turn,squat,8.0,1.2,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),turn,arm up,10.67,1.6,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),turn,stand up,12.67,1.9,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),turn,brak decyzji,0.0,0.0,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),squat,walk,7.33,1.1,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),squat,knee up,3.33,0.5,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),squat,wave L,14.0,2.1,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),squat,wave R,14.67,2.2,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),squat,turn,21.33,3.2,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),squat,squat,22.0,3.3,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),squat,arm up,0.67,0.1,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),squat,stand up,10.0,1.5,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),squat,brak decyzji,6.67,1.0,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),arm up,walk,11.33,1.7,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),arm up,knee up,10.0,1.5,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),arm up,wave L,14.67,2.2,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),arm up,wave R,12.67,1.9,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),arm up,turn,6.67,1.0,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),arm up,squat,20.0,3.0,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),arm up,arm up,4.67,0.7,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),arm up,stand up,20.0,3.0,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),arm up,brak decyzji,0.0,0.0,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),stand up,walk,14.0,2.1,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),stand up,knee up,16.0,2.4,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),stand up,wave L,8.67,1.3,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),stand up,wave R,11.33,1.7,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),stand up,turn,6.0,0.9,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),stand up,squat,16.0,2.4,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),stand up,arm up,1.33,0.2,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),stand up,stand up,6.67,1.0,0.1242
+test day 15.11 (trained on all other sessions),outdoor (garden),15.11,Pixel,GPSense (reimplementation),stand up,brak decyzji,20.0,3.0,0.1242

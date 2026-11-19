@@ -17,7 +17,7 @@ folders), CSV files with the numbers for this device and `results.txt` with a sh
 | sensing/counting_mean_signals | 3.2 people counting, method 1 (mean of 3 signals) |
 | sensing/counting_wifi_csi | 3.2 people counting, method 2 (WiFi CSI) |
 | sensing/gestures_wifi_csi | 4.1 gestures, signal = subcarrier |
-| sensing/gestures_gpsense | 4.2 gestures, GPSense 1:1 |
+| sensing/gestures_gpsense | 4.2 gestures, GPSense (reimplementation from the paper description) |
 | sensing/breathing_gpsense | 5.1 breathing, GPSense (reimplementation from the paper description) with periodicity-based signal selection |
 | sensing/breathing_rate | 5.2 breathing rate without training |
 

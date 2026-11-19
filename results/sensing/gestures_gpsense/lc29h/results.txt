@@ -1,18 +1,22 @@
-Gestures - GPSense reproduced 1:1 (metody_finalne 4.2) - LC29H
+Gestures - GPSense (reimplementation from the paper description) (metody_finalne 4.2) - LC29H
 ========================================================================
 
 C/N0 + carrier phase, spline interpolation to 25 Hz, sky divided into sectors, in each sector the signal with the largest variability, template matching (as in Dong et al., MobiCom 2024; code not public).
 
+Our data are 1 Hz (LC29H and Pixel 8 Pro),
+interpolated to 25 Hz with a cubic spline. The paper uses 25 Hz receivers (97.6% for 8 activities); its smartphone
+test (Google Pixel 4, 1 Hz interpolated to 25 Hz, same 8 activities) reached 92.75% - that is the result to compare with.
+
 KEY NUMBERS
 -----------
 Accuracy, 8 classes:
-  Outdoor 24.10          GPSense 1:1                            accuracy 0.10 (95% CI 0.07-0.13, n 400, chance 0.125)
-  Indoor 17.10           GPSense 1:1                            accuracy 0.19 (95% CI 0.16-0.22, n 777, chance 0.125)
-  Indoor 13.11           GPSense 1:1                            accuracy 0.12 (95% CI 0.07-0.21, n 80, chance 0.125)
-  Indoor 14.11           GPSense 1:1                            accuracy 0.13 (95% CI 0.08-0.21, n 120, chance 0.125)
-  Outdoor 14.11          GPSense 1:1                            accuracy 0.13 (95% CI 0.08-0.20, n 120, chance 0.125)
-  Indoor 15.11           GPSense 1:1                            accuracy 0.08 (95% CI 0.05-0.15, n 120, chance 0.125)
-  Outdoor 15.11          GPSense 1:1                            accuracy 0.16 (95% CI 0.11-0.24, n 120, chance 0.125)
+  Outdoor 24.10          GPSense reimplementation                accuracy 0.10 (95% CI 0.07-0.13, n 400, chance 0.125)
+  Indoor 17.10           GPSense reimplementation                accuracy 0.19 (95% CI 0.16-0.22, n 777, chance 0.125)
+  Indoor 13.11           GPSense reimplementation                accuracy 0.12 (95% CI 0.07-0.21, n 80, chance 0.125)
+  Indoor 14.11           GPSense reimplementation                accuracy 0.13 (95% CI 0.08-0.21, n 120, chance 0.125)
+  Outdoor 14.11          GPSense reimplementation                accuracy 0.13 (95% CI 0.08-0.20, n 120, chance 0.125)
+  Indoor 15.11           GPSense reimplementation                accuracy 0.08 (95% CI 0.05-0.15, n 120, chance 0.125)
+  Outdoor 15.11          GPSense reimplementation                accuracy 0.16 (95% CI 0.11-0.24, n 120, chance 0.125)
 At 1 Hz and C/N0 in 1 dB steps the most variable signal of a sector is mostly the noisiest one, not the one that sees the gesture; pairs of gestures outdoors about 50%.
 b2_* figures: single satellite as in GPSense figs. 8-10 (LC29H only).
 Best-detecting satellite (single signal as in GPSense figs. 8-10; chosen after seeing the data, judged on the held-out half of the repetitions) - visible / sessions (random candidate):
