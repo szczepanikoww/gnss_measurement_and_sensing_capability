@@ -190,6 +190,25 @@ The stage names and instructions in `protokol.txt` are in Polish, since that is 
 recording, e.g. `MACHNIJ_LEWA` = wave with the left arm, `STOJ_G` = stand still, `PUSTKA` = nobody in front of the
 antennas.
 
+**Erratum: breathing recordings, posture and distance.** In all breathing recordings (listed below), `protokol.txt` says
+`STOJ` / `STAN na tasmie 40 cm przed antenami` (stand 40 cm in front of the antennas). That is what the recording
+program `pilot.py` showed on the screen, because its texts were never changed for these protocols, and the files are
+kept exactly as written during the recording. In reality the person **sat on a chair facing the antennas, sternum
+50 cm from the antennas, antennas at 75 cm**:
+
+- `room_session_1/breathing_7_5_per_min`
+- `outdoor_session_1/breathing`
+- `outdoor_session_2/breathing_90s_stages`
+- `outdoor_session_3/breathing_90s_stages_morning`, `outdoor_session_3/breathing_90s_stages_afternoon`
+- `room_session_2/breathing`
+- `room_session_3/breathing_90s_stages`
+- `room_session_4/breathing_90s_stages_morning`, `room_session_4/breathing_90s_stages_afternoon`
+- `room_session_breathing_only`
+
+The first line of each `protokol.txt` (`wersja pilot.py: …`) gives the version of `pilot.py` that ran the
+recording: 2.3 (24.10, 01.11, 13.11), 2.5 (garden, 14.11) or 2.6 (room 14.11, 15.11). The 17.10 recordings and
+`outdoor_session_1/people_counting_1_2_persons` have no version line. More about every session is in `LOG.md`.
+
 **Antenna-to-person axis.** Direction from the antennas towards the person. The stand was in the same place in all
 sessions of a given site.
 

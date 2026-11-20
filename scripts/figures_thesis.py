@@ -658,7 +658,7 @@ def g5_gap():
     return _phase_panels(d, keys, cols, ["A, all signals", "A, signals with phase (A|F1)", "F1 phase change"])
 
 
-BR_SESS = [("d2", "oddech", 7.5, "Indoor, standing\n7.5 " + MIN1), ("pokoj", "oddech8", 7.5, "Indoor, seated\n7.5 " + MIN1),
+BR_SESS = [("d2", "oddech", 7.5, "Indoor, seated (17.10)\n7.5 " + MIN1), ("pokoj", "oddech8", 7.5, "Indoor, seated\n7.5 " + MIN1),
            ("pokoj", "oddech10", 6.0, "Indoor, seated\n6 " + MIN1), ("ogrod", "oddech8", 7.5, "Outdoor, seated\n7.5 " + MIN1),
            ("ogrod", "oddech10", 6.0, "Outdoor, seated\n6 " + MIN1)]
 
@@ -743,8 +743,8 @@ def b3_detection():
     d = read(P("oddech_zbiorczo.csv"))
     d = d[d.obserwabla == "C/N0"].copy()
     d["ev"] = -np.log10(d[["p_koh_AB_norm", "p_koh_BA_norm"]].max(axis=1).clip(lower=1e-30))
-    cases = [("sw-d2", "oddech", 400, "Indoor\nstanding\n7.5 " + MIN1 + "\n400 s"),
-             ("sw-d2", "oddech", 296, "Indoor\nstanding\n7.5 " + MIN1 + "\n296 s"),
+    cases = [("sw-d2", "oddech", 400, "Indoor\n17.10\n7.5 " + MIN1 + "\n400 s"),
+             ("sw-d2", "oddech", 296, "Indoor\n17.10\n7.5 " + MIN1 + "\n296 s"),
              ("sw-dseria", "oddech/oddech8", 400, "Indoor\nseated\n7.5 " + MIN1),
              ("sw-dseria", "oddech/oddech10", 400, "Indoor\nseated\n6 " + MIN1),
              ("og-dseria", "oddech/oddech8", 400, "Outdoor\nseated\n7.5 " + MIN1),
@@ -819,7 +819,7 @@ def b5_finesat():
     f = f[(f.rodzaj == "oddech") & f.wariant.isin(["ref1", "ref2", "ref3"])]
     rows = [("ogrod", "oddech8", "Outdoor, seated, 7.5 " + MIN1), ("ogrod", "oddech10", "Outdoor, seated, 6 " + MIN1),
             ("pokoj", "oddech8", "Indoor, seated, 7.5 " + MIN1), ("pokoj", "oddech10", "Indoor, seated, 6 " + MIN1),
-            ("d2", "oddech", "Indoor, standing, 7.5 " + MIN1)]
+            ("d2", "oddech", "Indoor, seated (17.10), 7.5 " + MIN1)]
     cols = [(u, r) for u in ("LC29H", "Pixel") for r in ("ref1", "ref2", "ref3")]
     M = np.full((len(rows), len(cols)), np.nan)
     for i, (s, z, _) in enumerate(rows):

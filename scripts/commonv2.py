@@ -22,7 +22,7 @@ SES = {
     "b2":    dict(opis="ogrod 24.10, protokol b (1/2 osoby, losowo)", os=240.0,
                   malina="2410/malina/20261024_163657_og-b2",
                   pixel=[["2410/b2/gnss_log_2026_10_24_18_37_03.txt"]]),
-    "d2":    dict(opis="pokoj 17.10, oddech stojac 40 cm (d2)", os=225.0,
+    "d2":    dict(opis="pokoj 17.10, oddech siedzac 50 cm, antena 75 cm (d2)", os=225.0,
                   malina="1710/malina/20261017_203214_sw-d2",
                   pixel=[["1710/d/gnss_log_2026_10_17_22_32_19.txt",
                           "1710/pixel_all/gnss_log_2026_10_17_22_32_19.txt"]]),

@@ -54,7 +54,7 @@ restarted before each later recording.
 | `gestures_arm_knee` | 17:53:34–18:20:04 | raise right arm / right knee, 200 cues | `…_19_53_23` | **Pixel 4–9 signals for the whole recording** (until 18:18:30): 5 of 200 cues usable |
 | `gestures_squat_stand_up` | 18:48:47–19:09:23 | squat / stand up, alternating, 177 cues | `…_20_48_41` (no `.26o`) | GnssLogger crashed (`OutOfMemoryError`) at 19:09:19 and the recording was stopped: round 1 complete (50 pairs), round 2 about 38 pairs, no final background, on both devices |
 | `gestures_turn_walk` | 19:26:41–19:56:31 | turn 360° (left / right alternately) / two steps to the left and back, 200 cues | `…_21_26_37` | final background cut short by 33–46 s |
-| `breathing_7_5_per_min` | 20:32:26–20:42:42 | background 1.5 min; **standing 40 cm in front of the antennas** (antennas 110 cm), breathing in 4 s / out 4 s (7.5 /min), 50 cycles; then 1.5–2 min background; stopped by hand | `…_22_32_19` | an earlier attempt at 2 s / 2 s (20:25) was stopped after about 1.5 min (dizziness) and is not in the repository |
+| `breathing_7_5_per_min` | 20:32:26–20:42:42 | background 1.5 min; **seated** on a chair facing the antennas, sternum 50 cm from the antennas, antennas at 75 cm; breathing in 4 s / out 4 s (7.5 /min), 50 cycles; then 1.5–2 min background; stopped by hand | `…_22_32_19` | an earlier attempt at 2 s / 2 s (20:25) was stopped after about 1.5 min (dizziness) and is not in the repository |
 
 ### 24.10, garden (`outdoor_session_1`)
 
@@ -71,7 +71,7 @@ garden 12:53, squat 13:40, wave 14:01, turn / walk 14:27, arm / knee 14:50, brea
 | `gestures_wave_left_right` | 14:01:56–14:17:56 | 100 cues | `…_16_01_47` | |
 | `gestures_turn_walk` | 14:27:23–14:45:03 | 100 cues | `…_16_27_15` | |
 | `gestures_arm_knee` | 14:50:59–15:06:59 | 100 cues | `…_16_50_51` | |
-| `breathing` | 15:48:42–16:22:12 | background 5 min; 7.5 /min 400 s; break 60 s; free breathing 400 s; break 60 s; 6 /min 400 s; background 5 min. **Seated** on a wooden chair facing the antennas; antenna at the height of the diaphragm | `…_17_48_34`, `…_18_01_18` | the Pixel log was set to 24 min by mistake: it stopped after the 7.5 /min stage and a second log was started during the break. The breaks were spent seated. The notes from 24.10 give the sternum about 70 cm from the antennas and no antenna height; later notes describe this session as "sternum 50 cm, antenna 75 cm" |
+| `breathing` | 15:48:42–16:22:12 | background 5 min; 7.5 /min 400 s; break 60 s; free breathing 400 s; break 60 s; 6 /min 400 s; background 5 min. **Seated** on a wooden chair facing the antennas, sternum 50 cm from the antennas, antennas at 75 cm | `…_17_48_34`, `…_18_01_18` | the Pixel log was set to 24 min by mistake: it stopped after the 7.5 /min stage and a second log was started during the break. The breaks were spent seated. |
 | `people_counting_1_2_persons` | 16:37:09–16:57:39 | background 5 min; 5 × 1 person and 5 × 2 persons in random order (30 s + 30 s rest); background 5 min. A on the axis at 1.0 m; B (155 cm) 1.0 m along the axis and 0.8 m to the left | `…_18_37_03` | |
 
 ### 01.11, room (`room_session_breathing_only`)

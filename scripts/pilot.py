@@ -1,3 +1,14 @@
+#!/usr/bin/env python3
+"""
+Version 2.6 (14.11.2026): option --tlo - length of the background before and after in dseria90.
+Version 2.5 (13.11.2026): option --rundy - number of rounds in protocols g / g1-g4.
+Version 2.4 (13.11.2026): new protocol dseria90 - breathing in interleaved 90 s blocks.
+Version 2.3 (24.10.2026): options --losowo / --ziarno (random order of classes) and --ogrod (background X m from the stand).
+Version 2.2 (21.10.2026): new protocols a2, a_zam1 / a_zam2, d8 / d10 / d0 / dseria.
+Version 2.1 (17.10.2026): protocol g = 8 activities as in GPSense (Section 5.2).
+Version 2 (17.10.2026): protocol selection, cued rhythm and logging of phases to fazy.csv.
+"""
+
 import argparse
 import csv
 import datetime as dt
@@ -40,7 +51,7 @@ def losuj_kolejnosc(liczby, rng, maks=3):
             zostalo[k] -= 1
         if ok:
             return seq
-    sys.exit("Could not draw an order (too few classes for the run limit?)")
+    sys.exit("Nie udalo sie wylosowac kolejnosci (za malo klas na limit z rzedu?)")
 
 
 ODDECH = ["WDECH", "WYDECH"]
@@ -87,9 +98,10 @@ PROTOKOLY["a_zam2"] = PROTOKOLY["a_zam1"]
 
 
 ETAPY_D = {
-    "d8":  ("oddech8", "OD8S", 8),
-    "d10": ("oddech10", "OD10S", 10),
-    "d0":  ("obecnosc", "OD_SWOB", None),
+    # nazwa: (etap, stan, okres rytmu [s] albo None)
+    "d8":  ("oddech8", "OD8S", 8),       # 4 s / 4 s = 0,125 Hz, 50 cykli - powtorzenie d2
+    "d10": ("oddech10", "OD10S", 10),    # 5 s / 5 s = 0,100 Hz, 40 cykli - test czestotliwosci
+    "d0":  ("obecnosc", "OD_SWOB", None),  # stoi 40 cm, oddycha swobodnie - obecnosc bez rytmu
 }
 
 
@@ -119,7 +131,6 @@ def protokol_d90(losowo=False, rng=None, czas=90, powt=2, tlo=300):
                         (okres, ODDECH) if okres else None))
     out.append(blok("tlo_koniec", "PUSTKA", tlo, 1))
     return out
-
 
 def protokol_a2(cykle, pelne=False, sp=20):
     out = [blok("tlo_start", "PUSTKA", 300, 1)]
@@ -264,84 +275,85 @@ def protokol_g(powt, tylko=None, przerwa_s=120, losowo=False, rng=None, rundy=2)
     return out
 
 OPIS_PROT = {
-    "pelny": "version 1 (Krakow): background, PRZED x10, LINIA x10, background",
-    "krotki": "version 1 (Krakow): background, PRZED x8, LINIA x2, background",
-    "a": "alone: background, PRZED x8, BOK negative control, distance 1.0/1.5 m, time 10/5/3/1 s",
-    "a2": "alone: a INTERLEAVED - in each cycle odl10, czas5/3/1, BOK10 negative, PRZED "
-          "control (--pelne: + odl15, czas10); background 5 min, 3 min in the middle, 3 min at the end",
-    "a_zam1": "alone: SWAPPED POSITIONS, session 1 - STANDARD SETUP (LC29H and Pixel as "
-              "always); background 3 min, PRZED x8, O10 x8, background 3 min",
-    "a_zam2": "alone: SWAPPED POSITIONS, session 2 - LC29H and Pixel SWAPPED, the rest "
-              "unchanged; background 3 min, PRZED x8, O10 x8, background 3 min",
-    "b": "with helpers: empty room 5 min, 1/2/3 people 5 x 30 s each, empty room 5 min "
-         "(--losowo: N1/N2/N3 interleaved)",
-    "p": "with a helper (option): crossings (counting), movement behind the tripod",
-    "g": "alone: 8 activities as in GPSense 5.2 (--powt per activity, 2 rounds), on the axis at 1.0 m",
-    "g1": "alone: GPSense part 1 - left and right hand wave (2 rounds)",
-    "g2": "alone: GPSense part 2 - raising the arm and the leg (2 rounds)",
-    "g3": "alone: GPSense part 3 - squat / stand up (2 rounds)",
-    "g4": "alone: GPSense part 4 - turn and walking (2 rounds)",
-    "d": "alone, nobody else in the room: standing 40 cm from the antennas, 15 min of breathing 4 s / 4 s",
-    "d8": "alone, nobody else in the room: background 5 min, breathing 4 s / 4 s 400 s (50 cycles), background 5 min",
-    "d10": "alone, nobody else in the room: background 5 min, breathing 5 s / 5 s 400 s (40 cycles), background 5 min",
-    "d0": "alone, nobody else in the room: background 5 min, standing 40 cm WITHOUT rhythm 400 s, background 5 min",
-    "dseria": "alone, nobody else in the room: background 5 min, breathing 4/4 s, pause, standing without rhythm, "
-              "pause, breathing 5/5 s (400 s each), background 5 min",
-    "dseria90": "alone, nobody else in the room: background 5 min, get in position 30 s, 2 x [breathing 7.5/min (4/4 s), "
-                "breathing 6/min (5/5 s), standing without rhythm] 90 s each without pauses (--losowo: "
-                "random order), background 5 min",
+    "pelny": "wersja 1 (Krakow): tlo, PRZED x10, LINIA x10, tlo",
+    "krotki": "wersja 1 (Krakow): tlo, PRZED x8, LINIA x2, tlo",
+    "a": "sam: tlo, PRZED x8, kontrola negatywna BOK, odleglosc 1,0/1,5 m, czas 10/5/3/1 s",
+    "a2": "sam: a PRZEPLATANY - w kazdym cyklu odl10, czas5/3/1, negatyw BOK10, kontrola "
+          "PRZED (--pelne: + odl15, czas10); tlo 5 min, 3 min w srodku, 3 min na koncu",
+    "a_zam1": "sam: ZAMIANA MIEJSC, sesja 1 - USTAWIENIE STANDARDOWE (LC29H i Pixel jak "
+              "zawsze); tlo 3 min, PRZED x8, O10 x8, tlo 3 min",
+    "a_zam2": "sam: ZAMIANA MIEJSC, sesja 2 - LC29H i Pixel ZAMIENIONE MIEJSCAMI, reszta bez "
+              "zmian; tlo 3 min, PRZED x8, O10 x8, tlo 3 min",
+    "b": "z pomocnikami: pusty pokoj 5 min, 1/2/3 osoby po 5 x 30 s, pusty pokoj 5 min "
+         "(--losowo: N1/N2/N3 przeplatane)",
+    "p": "z pomocnikiem (opcja): przejscia (zliczanie), ruch za statywem",
+    "g": "sam: 8 aktywnosci jak GPSense 5.2 (--powt na aktywnosc, 2 rundy), na osi 1,0 m",
+    "g1": "sam: GPSense czesc 1 - machniecie lewa i prawa reka (2 rundy)",
+    "g2": "sam: GPSense czesc 2 - podniesienie reki i nogi (2 rundy)",
+    "g3": "sam: GPSense czesc 3 - przysiad / wstawanie (2 rundy)",
+    "g4": "sam: GPSense czesc 4 - obrot i chodzenie (2 rundy)",
+    "d": "sam, nikt inny w pokoju: na stojaco 40 cm od anten, 15 min oddechu 4 s / 4 s",
+    "d8": "sam, nikt inny w pokoju: tlo 5 min, oddech 4 s / 4 s 400 s (50 cykli), tlo 5 min",
+    "d10": "sam, nikt inny w pokoju: tlo 5 min, oddech 5 s / 5 s 400 s (40 cykli), tlo 5 min",
+    "d0": "sam, nikt inny w pokoju: tlo 5 min, stanie 40 cm BEZ rytmu 400 s, tlo 5 min",
+    "dseria": "sam, nikt inny w pokoju: tlo 5 min, oddech 4/4 s, przerwa, stanie bez rytmu, "
+              "przerwa, oddech 5/5 s (po 400 s), tlo 5 min",
+    "dseria90": "sam, nikt inny w pokoju: tlo 5 min, ustaw 30 s, 2 x [oddech 7,5/min (4/4 s), "
+                "oddech 6/min (5/5 s), stanie bez rytmu] po 90 s bez przerw (--losowo: "
+                "losowa kolejnosc), tlo 5 min",
 }
 
 OPIS = {
-    "PUSTKA":     "STAND 1 m BEHIND the tripod, motionless (everyone)",
-    "SPOCZYNEK":  "RETURN 1-2 m BEHIND the tripod, motionless",
-    "PUSTY_POKOJ": "EVERYONE LEAVES the room (door in the same position for the whole session)",
-    "PRZED":      "STAND 20-30 cm IN FRONT of the antennas, on the axis (window side)",
-    "LINIA":      "STAND 1 m in front of the antenna, in line with the satellite",
-    "BOK10":      "STAND at the side: 1.0 m from the tripod, 80 cm to the LEFT of the axis",
-    "BOK15":      "STAND at the side: 1.5 m from the tripod, 80 cm to the LEFT of the axis",
-    "O10":        "STEP onto the axis, 1.0 m marker, facing the window",
-    "O15":        "STEP onto the axis, 1.5 m marker, facing the window",
-    "N1":         "1 PERSON: A on the axis at 1.0 m; the rest BEHIND the tripod",
-    "N2":         "2 PEOPLE: A on the axis at 1.0 m + B 1.0 m from the tripod, 80 cm to the LEFT",
-    "N3":         "3 PEOPLE: A + B + C 1.0 m from the tripod, 80 cm to the RIGHT",
-    "PRZ_CZEKA":  "WALKER waits at the end of the route (1.0 m from the tripod, 1 m to the side of the axis)",
-    "PRZ":        "WALKER: on the signal WALK SLOWLY (about 4 s) to the other side, line at 1.0 m",
-    "PRZ_N":      "WALKER: on the signal WALK at a normal pace to the other side, line at 1.0 m",
-    "CHODZI_ZA":  "ONE person walks back and forth 1-2 m BEHIND the tripod, the rest stand",
-    "STOJ_OD":    "STAND on the tape 40 cm in front of the antennas, on the axis, facing them, arms along the body",
-    "OD8S":       "STAND still, breathe calmly and shallowly: INHALE 4 s / EXHALE 4 s",
-    "OD10S":      "STAND still, breathe calmly and shallowly: INHALE 5 s / EXHALE 5 s",
-    "OD_SWOB":    "STAND still 40 cm in front of the antennas, breathe NATURALLY, do not count and do not "
-                  "listen to the signals (no rhythm)",
-    "STOJ_G":     "STAND on the axis at 1.0 m FACING the antennas, arms along the body, motionless",
-    "GA_LEWA":    "On the signal: WAVE once with the LEFT arm (straight, front-back), then stay still",
-    "GA_PRAWA":   "On the signal: WAVE once with the RIGHT arm (straight, front-back), then stay still",
-    "GA_REKA":    "On the signal: RAISE the right arm sideways above the head and lower it",
-    "GA_NOGA":    "On the signal: RAISE the right knee to the waist and lower it",
-    "GA_PRZYSIAD": "KUCNIJ = go down into a squat and stay; WSTAN = stand up and stay",
-    "GA_OBROT":   "On the signal: TURN 360 deg on the spot (direction as on the screen)",
-    "GA_CHODZ":   "On the signal: 2 steps LEFT along the window and 2 steps back to the marker",
+    "PUSTKA":     "STOJ 1 m ZA statywem, nieruchomo (wszyscy)",
+    "SPOCZYNEK":  "WROC(CIE) 1-2 m ZA statyw, nieruchomo",
+    "PUSTY_POKOJ": "WSZYSCY WYCHODZA z pokoju (drzwi tak samo przez cala sesje)",
+    "PRZED":      "STAN 20-30 cm PRZED antenami, na osi (od strony okna)",
+    "LINIA":      "STAN 1 m przed antena, w linii do satelity",
+    "BOK10":      "STAN z boku: 1,0 m od statywu, 80 cm w LEWO od osi",
+    "BOK15":      "STAN z boku: 1,5 m od statywu, 80 cm w LEWO od osi",
+    "O10":        "WEJDZ na os, znacznik 1,0 m, przodem do okna",
+    "O15":        "WEJDZ na os, znacznik 1,5 m, przodem do okna",
+    "N1":         "1 OSOBA: A na osi 1,0 m; reszta ZA statywem",
+    "N2":         "2 OSOBY: A na osi 1,0 m + B 1,0 m od statywu, 80 cm w LEWO",
+    "N3":         "3 OSOBY: A + B + C 1,0 m od statywu, 80 cm w PRAWO",
+    "PRZ_CZEKA":  "IDACY czeka na koncu trasy (1,0 m od statywu, 1 m w bok od osi)",
+    "PRZ":        "IDACY: na sygnal PRZEJDZ WOLNO (ok. 4 s) na druga strone, linia 1,0 m",
+    "PRZ_N":      "IDACY: na sygnal PRZEJDZ normalnym krokiem na druga strone, linia 1,0 m",
+    "CHODZI_ZA":  "JEDNA osoba chodzi tam i z powrotem 1-2 m ZA statywem, reszta stoi",
+    "STOJ_OD":    "STAN na tasmie 40 cm przed antenami, na osi, przodem do nich, rece wzdluz ciala",
+    "OD8S":       "STOJ bez ruchu, oddychaj spokojnie i plytko: WDECH 4 s / WYDECH 4 s",
+    "OD10S":      "STOJ bez ruchu, oddychaj spokojnie i plytko: WDECH 5 s / WYDECH 5 s",
+    "OD_SWOB":    "STOJ bez ruchu 40 cm przed antenami, oddychaj NATURALNIE, nie licz i nie "
+                  "sluchaj sygnalow (brak rytmu)",
+    "STOJ_G":     "STOJ na osi 1,0 m PRZODEM do anten, rece wzdluz ciala, nieruchomo",
+    "GA_LEWA":    "Na sygnal: MACHNIJ raz LEWA reka (prosta, przod-tyl), potem bez ruchu",
+    "GA_PRAWA":   "Na sygnal: MACHNIJ raz PRAWA reka (prosta, przod-tyl), potem bez ruchu",
+    "GA_REKA":    "Na sygnal: PODNIES prawa reke bokiem nad glowe i opusc",
+    "GA_NOGA":    "Na sygnal: PODNIES prawe kolano do pasa i opusc",
+    "GA_PRZYSIAD": "KUCNIJ = zejdz do przysiadu i zostan; WSTAN = wstan i stoj",
+    "GA_OBROT":   "Na sygnal: OBROC sie o 360 st. w miejscu (kierunek jak na ekranie)",
+    "GA_CHODZ":   "Na sygnal: 2 kroki w LEWO wzdluz okna i 2 kroki z powrotem na znacznik",
 }
 
 
 def opisy_ogrod(odl):
-    x = ("{:.1f}".format(odl))
-    OPIS["PUSTKA"] = "STAND {} m from the tripod, on the side OPPOSITE to the axis, motionless (everyone)".format(x)
-    OPIS["SPOCZYNEK"] = "RETURN {} m from the tripod, on the side OPPOSITE to the axis, motionless".format(x)
-    OPIS["PUSTY_POKOJ"] = "EVERYONE {} m from the tripod, on the side OPPOSITE to the axis".format(x)
-    OPIS["N1"] = "1 PERSON: A on the axis at 1.0 m; B {} m behind the tripod".format(x)
-    OPIS["O10"] = "STEP onto the axis, 1.0 m marker, facing the antennas"
-    OPIS["O15"] = "STEP onto the axis, 1.5 m marker, facing the antennas"
-    OPIS["PRZED"] = "STAND 20-30 cm IN FRONT of the antennas, on the axis, facing the antennas"
-    OPIS["GA_CHODZ"] = "On the signal: 2 steps LEFT (perpendicular to the axis) and 2 steps back to the marker"
+    x = ("{:.1f}".format(odl)).replace(".", ",")
+    OPIS["PUSTKA"] = "STOJ {} m od statywu, po stronie PRZECIWNEJ do osi, nieruchomo (wszyscy)".format(x)
+    OPIS["SPOCZYNEK"] = "WROC(CIE) {} m od statywu, po stronie PRZECIWNEJ do osi, nieruchomo".format(x)
+    OPIS["PUSTY_POKOJ"] = "WSZYSCY {} m od statywu, po stronie PRZECIWNEJ do osi".format(x)
+    OPIS["N1"] = "1 OSOBA: A na osi 1,0 m; B {} m za statywem".format(x)
+    OPIS["O10"] = "WEJDZ na os, znacznik 1,0 m, przodem do anten"
+    OPIS["O15"] = "WEJDZ na os, znacznik 1,5 m, przodem do anten"
+    OPIS["PRZED"] = "STAN 20-30 cm PRZED antenami, na osi, przodem do anten"
+    OPIS["GA_CHODZ"] = "Na sygnal: 2 kroki w LEWO (prostopadle do osi) i 2 kroki z powrotem na znacznik"
 
 
 OPIS_ETAP = {
-    ("czas1", "O10"):   "STEP onto the axis at 1.0 m and straight BACK",
-    ("negatyw", "BOK10"): "STAND at the side (BOK10) - negative control, motionless",
+    ("czas1", "O10"):   "KROK na os 1,0 m i OD RAZU z powrotem",
+    ("negatyw", "BOK10"): "STAN z boku (BOK10) - kontrola negatywna, nieruchomo",
 }
 
+# stany oznaczajace to samo miejsce - bez wstawiania spoczynku miedzy nimi
 MIEJSCE = {"PUSTKA": "ZA", "SPOCZYNEK": "ZA"}
 
 PROTOKOLY_D = {"d8": ["d8"], "d10": ["d10"], "d0": ["d0"], "dseria": ["d8", "d0", "d10"]}
@@ -379,7 +391,7 @@ def rozwin(protokol):
     return kroki
 
 
-def pobierz(nazwa, osob, powt=100, cykle=10, pelne=False, losowo=False, rng=None, rundy=2):
+def pobierz(nazwa, osob, powt=100, cykle=10, pelne=False, losowo=False, rng=None, rundy=2, tlo=300):
     if nazwa == "b":
         return protokol_b(osob, losowo, rng)
     if nazwa == "g":
@@ -391,7 +403,7 @@ def pobierz(nazwa, osob, powt=100, cykle=10, pelne=False, losowo=False, rng=None
     if nazwa == "a2":
         return protokol_a2(cykle, pelne)
     if nazwa == "dseria90":
-        return protokol_d90(losowo, rng)
+        return protokol_d90(losowo, rng, tlo=tlo)
     if nazwa in PROTOKOLY_D:
         return protokol_d(PROTOKOLY_D[nazwa])
     return PROTOKOLY[nazwa]
@@ -431,47 +443,49 @@ def lista(osob, powt, cykle, pelne, losowo, rundy=2):
             if not etapy or etapy[-1][0] != k[0]:
                 etapy.append([k[0], 0])
             etapy[-1][1] += k[3]
-        if nazwa == "a2" or (losowo and nazwa in Z_LOSOWANIEM):
+        if nazwa == "a2" or (losowo and nazwa in Z_LOSOWANIEM):   # przeplatane: sumy per etap
             suma = {}
             for e, s in etapy:
                 suma[e] = suma.get(e, 0) + s
-            print("        stages (total): " + ", ".join(
+            print("        etapy (lacznie): " + ", ".join(
                 "{} {:.1f}".format(e, s / 60) for e, s in suma.items()))
             continue
-        print("        stages: " + ", ".join("{} {:.1f}".format(e, s / 60) for e, s in etapy))
-    print("\n(b for --osob {}, g for --powt {}, a2 for --cykle {}{}{}; make the LC29H session longer by "
-          "approx. 5 min)".format(osob, powt, cykle, " --pelne" if pelne else "",
+        print("        etapy: " + ", ".join("{} {:.1f}".format(e, s / 60) for e, s in etapy))
+    print("\n(b dla --osob {}, g dla --powt {}, a2 dla --cykle {}{}{}; czas sesji LC29H dac o "
+          "ok. 5 min dluzszy)".format(osob, powt, cykle, " --pelne" if pelne else "",
                                       " --losowo" if losowo else ""))
 
 
 def main():
-    ap = argparse.ArgumentParser(description="Event protocol + ground truth")
-    ap.add_argument("katalog", nargs="?", help="session directory from session_lc29h.py")
+    ap = argparse.ArgumentParser(description="Protokol zdarzen + ground truth")
+    ap.add_argument("katalog", nargs="?", help="katalog sesji z session_lc29h.py")
     ap.add_argument("--protokol", default="pelny", choices=NAZWY)
-    ap.add_argument("--krotki", action="store_true", help="= --protokol short (version 1)")
+    ap.add_argument("--krotki", action="store_true", help="= --protokol krotki (wersja 1)")
     ap.add_argument("--osob", type=int, default=3, choices=[1, 2, 3],
-                    help="protocol b: how many people in total including you (3)")
+                    help="protokol b: ile osob lacznie z toba (3)")
     ap.add_argument("--powt", type=int, default=100,
-                    help="protocol g: repetitions of each activity in total, 2 rounds (100)")
+                    help="protokol g: powtorzen kazdej aktywnosci lacznie, 2 rundy (100)")
     ap.add_argument("--rundy", type=int, default=2, choices=[1, 2],
-                    help="protocol g / g1-g4: number of rounds (2); 1 = one continuous series, --powt = "
-                         "executions of each activity in total")
+                    help="protokol g / g1-g4: liczba rund (2); 1 = jedna ciagla seria, --powt = "
+                         "wykonan kazdej aktywnosci w calosci")
+    ap.add_argument("--tlo", type=int, default=300,
+                    help="dseria90: dlugosc tla przed i po w sekundach (300)")
     ap.add_argument("--cykle", type=int, default=10,
-                    help="protocol a2: number of interleaved cycles (10 = approx. 56 min; 12 = approx. 65 min)")
+                    help="protokol a2: liczba cykli przeplatanych (10 = ok. 56 min; 12 = ok. 65 min)")
     ap.add_argument("--pelne", action="store_true",
-                    help="protocol a2: add odl15 and czas10 (cycle longer by approx. 2 min)")
+                    help="protokol a2: dodaj odl15 i czas10 (cykl dluzszy o ok. 2 min)")
     ap.add_argument("--losowo", action="store_true",
-                    help="g / g1 / g2 / g4 / b / dseria90: classes in random order")
+                    help="g / g1 / g2 / g4 / b / dseria90: klasy w losowej kolejnosci")
     ap.add_argument("--ziarno", type=int, default=None,
-                    help="random seed (default random; saved in protokol.txt)")
+                    help="ziarno losowania (domyslnie losowe; zapisywane w protokol.txt)")
     ap.add_argument("--ogrod", type=float, default=None, metavar="X",
-                    help="outdoors: background / rest X m from the tripod on the side opposite to the axis")
-    ap.add_argument("--od", help="start from the stage with this name (resume)")
+                    help="na zewnatrz: tlo / spoczynek X m od statywu po stronie przeciwnej do osi")
+    ap.add_argument("--od", help="zacznij od etapu o tej nazwie (wznowienie)")
     ap.add_argument("--szybko", type=float, default=1.0,
-                    help="speed-up (dry-run test only)")
+                    help="przyspieszenie (tylko do testu na sucho)")
     ap.add_argument("--zapowiedz", type=int, default=5,
-                    help="how many seconds before a state change to give a warning")
-    ap.add_argument("--lista", action="store_true", help="show protocols and durations")
+                    help="ile sekund przed zmiana stanu dac ostrzezenie")
+    ap.add_argument("--lista", action="store_true", help="pokaz protokoly i czasy")
     a = ap.parse_args()
 
     if a.ogrod is not None:
@@ -480,21 +494,21 @@ def main():
         lista(a.osob, a.powt, a.cykle, a.pelne, a.losowo, a.rundy)
         return
     if not a.katalog:
-        sys.exit("Give the session directory (or --lista).")
+        sys.exit("Podaj katalog sesji (albo --lista).")
     if a.krotki:
         a.protokol = "krotki"
     if not os.path.isdir(a.katalog):
-        sys.exit("Directory not found: " + a.katalog)
+        sys.exit("Brak katalogu: " + a.katalog)
     if a.losowo and a.protokol == "g3":
-        print("Note: g3 - KUCNIJ/WSTAN alternate anyway, --losowo changes nothing.")
+        print("Uwaga: g3 - KUCNIJ/WSTAN i tak ida na zmiane, --losowo niczego nie zmienia.")
     elif a.losowo and a.protokol not in Z_LOSOWANIEM:
-        print("Note: --losowo works only for {} - ignored here.".format(", ".join(Z_LOSOWANIEM)))
+        print("Uwaga: --losowo dziala tylko dla {} - tu ignorowane.".format(", ".join(Z_LOSOWANIEM)))
     if a.losowo and a.protokol == "b" and a.osob < 2:
-        print("Note: b with --osob 1 has nothing to interleave.")
+        print("Uwaga: b z --osob 1 nie ma czego przeplatac.")
 
     ziarno = a.ziarno if a.ziarno is not None else random.randrange(100000)
     rng = random.Random(ziarno)
-    kroki = rozwin(pobierz(a.protokol, a.osob, a.powt, a.cykle, a.pelne, a.losowo, rng, a.rundy))
+    kroki = rozwin(pobierz(a.protokol, a.osob, a.powt, a.cykle, a.pelne, a.losowo, rng, a.rundy, a.tlo))
     if a.od:
         idx = [i for i, k in enumerate(kroki) if k[0] == a.od]
         if not idx:
@@ -502,7 +516,7 @@ def main():
             for k in kroki:
                 if k[0] not in etapy:
                     etapy.append(k[0])
-            sys.exit("No stage '{}'. Stages: {}".format(a.od, ", ".join(etapy)))
+            sys.exit("Nie ma etapu '{}'. Etapy: {}".format(a.od, ", ".join(etapy)))
         kroki = kroki[idx[0]:]
 
     test = a.szybko != 1
@@ -511,31 +525,31 @@ def main():
     calosc = sum(k[3] for k in kroki)
 
     with open(p_pr, "w") as fh:
-        fh.write("protocol: {}  ({})\n".format(a.protokol, OPIS_PROT[a.protokol]))
-        fh.write("parameters: osob={} powt={} rundy={} cykle={} pelne={} losowo={} ziarno={} ogrod={} "
+        fh.write("protokol: {}  ({})\n".format(a.protokol, OPIS_PROT[a.protokol]))
+        fh.write("parametry: tlo={} osob={} powt={} rundy={} cykle={} pelne={} losowo={} ziarno={} ogrod={} "
                  "od={} szybko={} zapowiedz={}\n"
-                 .format(a.osob, a.powt, a.rundy, a.cykle, a.pelne, a.losowo, ziarno, a.ogrod,
+                 .format(a.tlo, a.osob, a.powt, a.rundy, a.cykle, a.pelne, a.losowo, ziarno, a.ogrod,
                          a.od, a.szybko, a.zapowiedz))
-        fh.write("pilot.py version: 2.5\n")
+        fh.write("wersja pilot.py: 2.6\n")
         fh.write("start (UTC): {}\n".format(fmt(teraz())))
-        fh.write("protocol duration: {:.1f} min\n\nsteps (stage, rep, state, s, rhythm):\n".format(calosc / 60))
+        fh.write("czas protokolu: {:.1f} min\n\nkroki (etap, powt, stan, s, rytm):\n".format(calosc / 60))
         for k in kroki:
             fh.write("  {} {} {} {} {}\n".format(*k))
-        fh.write("\nstate descriptions:\n")
+        fh.write("\nopisy stanow:\n")
         for st in sorted(set((k[0], k[2]) for k in kroki)):
             fh.write("  {:<12} {:<14} {}\n".format(st[0], st[1], opis(*st)))
 
-    print("Protocol {}: {:.1f} min. Saved: {}".format(a.protokol, calosc / 60, p_zd))
+    print("Protokol {}: {:.1f} min. Zapis: {}".format(a.protokol, calosc / 60, p_zd))
     if a.losowo:
-        print("SEED = {}  (resume: same command + --ziarno {} --od <stage>)".format(ziarno, ziarno))
+        print("ZIARNO = {}  (wznowienie: ta sama komenda + --ziarno {} --od <etap>)".format(ziarno, ziarno))
     if a.ogrod is not None:
-        print("GARDEN: background / rest {} m from the tripod, on the side opposite to the axis".format(a.ogrod))
+        print("OGROD: tlo / spoczynek {} m od statywu, po stronie przeciwnej do osi".format(a.ogrod))
     if a.protokol in ("a_zam1", "a_zam2"):
         print("!!! " + OPIS_PROT[a.protokol])
     if z_rytmem:
-        print("Rhythm phases: {}".format(p_fz))
-    print("First state: {}".format(opis(kroki[0][0], kroki[0][2])))
-    print("Start in 10 s.\a")
+        print("Fazy rytmu: {}".format(p_fz))
+    print("Pierwszy stan: {}".format(opis(kroki[0][0], kroki[0][2])))
+    print("Start za 10 s.\a")
     time.sleep(10 / a.szybko)
 
     fz = open(p_fz, "w", newline="") if z_rytmem else None
@@ -580,11 +594,11 @@ def main():
                         wf.writerow([etap, powt, nazwa, f, nr, fmt(tf), fmt(tf + G)])
                         fz.flush()
                     else:
-                        print("\a\n   in {:.0f} s: {}".format(pre, opis(nastepny[0], nastepny[2])))
+                        print("\a\n   za {:.0f} s: {}".format(pre, opis(nastepny[0], nastepny[2])))
                     i += 1
                 if el >= sek:
                     break
-                print("\r   {:<30} remaining {:>4.0f} s ".format(biez, sek - el),
+                print("\r   {:<30} zostalo {:>4.0f} s ".format(biez, sek - el),
                       end="", flush=True)
                 nast = plan[i][0] if i < len(plan) else sek
                 time.sleep(max(0.0, min(0.1, (nast - el) / a.szybko)))
@@ -597,13 +611,13 @@ def main():
             for k, krok_ in enumerate(kroki):
                 stan(krok_, kroki[k + 1] if k + 1 < len(kroki) else None)
         except KeyboardInterrupt:
-            print("\nInterrupted - saved steps remain in the file. Resume: --od <stage>"
+            print("\nPrzerwane - zapisane kroki zostaja w pliku. Wznowienie: --od <etap>"
                   + (" --ziarno {}".format(ziarno) if a.losowo else ""))
         finally:
             if fz:
                 fz.close()
 
-    print("\a\nEND of protocol. File: {}".format(p_zd))
+    print("\a\nKONIEC protokolu. Plik: {}".format(p_zd))
 
 
 if __name__ == "__main__":

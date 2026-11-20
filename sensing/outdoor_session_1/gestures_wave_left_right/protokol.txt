@@ -1,3 +1,4 @@
+wersja pilot.py: 2.3
 
 kroki (etap, powt, stan, s, rytm):
   tlo_start 1 PUSTKA 120 None

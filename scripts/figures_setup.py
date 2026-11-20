@@ -25,8 +25,8 @@ GARDEN_AXIS_AZ = 240.0
 GARDEN_REST = 4.0
 SIDE_OFF = 0.8
 B2_OFF = 0.30
-D2_CHEST = 0.40
-DSERIA_STERNUM = 0.70
+DSERIA_STERNUM = 0.50
+DSERIA_ANT_H = 0.75
 
 
 BODY = "#4D4D4D"
@@ -264,15 +264,15 @@ def window_top(ax, x_glass=-ROOM_D_GLASS, ylim=1.25, cone_to=-3.0):
                          ec="none", zorder=1))
 
 
-def window_side(ax, x_glass=-ROOM_D_GLASS, ytop=2.75, cone_to=-3.0):
+def window_side(ax, x_glass=-ROOM_D_GLASS, ytop=2.75, cone_to=-3.0, h_ant=H_ANT):
     for y0, y1 in ((0.0, GLASS_LO), (GLASS_HI, ytop)):
         ax.add_patch(Rectangle((x_glass - WALL_T, y0), WALL_T, y1 - y0, fc=WALL, ec="none", zorder=2))
     ax.plot([x_glass - WALL_T / 2] * 2, [GLASS_LO, GLASS_HI], color=GLASS, lw=2.2, zorder=2,
             solid_capstyle="butt")
     k = cone_to / x_glass
-    ylo = H_ANT + (GLASS_LO - H_ANT) * k
-    yhi = H_ANT + (GLASS_HI - H_ANT) * k
-    ax.add_patch(Polygon([(0, H_ANT), (cone_to, ylo), (cone_to, yhi)], closed=True, fc=CONE,
+    ylo = h_ant + (GLASS_LO - h_ant) * k
+    yhi = h_ant + (GLASS_HI - h_ant) * k
+    ax.add_patch(Polygon([(0, h_ant), (cone_to, ylo), (cone_to, yhi)], closed=True, fc=CONE,
                          ec="none", zorder=1))
     ax.plot([x_glass, 1e3], [0, 0], color=LINE, lw=0.8, zorder=2)
 
@@ -461,61 +461,66 @@ def s3_gestures():
     return fig
 
 
+def chair_side(ax, x0):
+    ax.add_patch(Rectangle((x0 - 0.24, 0.42), 0.46, 0.035, fc=WALL, ec="none", zorder=3))
+    for x in (-0.22, 0.20):
+        ax.plot([x0 + x, x0 + x], [0, 0.42], color=WALL, lw=1.2, zorder=3)
+    ax.plot([x0 - 0.24, x0 - 0.26], [0.42, 1.00], color=WALL, lw=1.6, zorder=3)
+
+
 def s4_breathing_setup():
     xa, xb, yl = (-2.55, 1.35), (-1.05, 1.55), (-0.08, 2.62)
     fig, axs = plt.subplots(1, 2, figsize=ts.size(ts.TEXTWIDTH_CM, 6.6),
                             gridspec_kw=dict(width_ratios=[xa[1] - xa[0], xb[1] - xb[0]]))
 
+    d, h_ant = DSERIA_STERNUM, DSERIA_ANT_H
     ax = axs[0]
     setup_ax(ax, xa, yl)
-    window_side(ax, ytop=yl[1], cone_to=-2.55)
-    stand_side(ax)
-    x_body = -D2_CHEST - 0.125
-    person_side(ax, STAND_SIDE, x0=x_body, f=+1)
-    person_side(ax, STAND_SIDE, x0=1.0, f=-1, color=GHOST, far=GHOST, z=2)
-    yb0 = H_ANT + (GLASS_LO - H_ANT) * D2_CHEST / ROOM_D_GLASS
-    yb1 = H_ANT + (GLASS_HI - H_ANT) * D2_CHEST / ROOM_D_GLASS
-    ax.plot([-D2_CHEST + 0.02] * 2, [yb0, yb1], color=MOVE, lw=2.4, zorder=12, solid_capstyle="butt")
-    ax.annotate(f"cone crosses\nthe body at\n{yb0:.2f}–{yb1:.2f} m", xy=(-D2_CHEST + 0.01, yb0 + 0.05),
+    window_side(ax, ytop=yl[1], cone_to=-2.55, h_ant=h_ant)
+    stand_side(ax, h=h_ant)
+    ax.text(0.13, h_ant - 0.22, "antennas\n0.75 m", fontsize=SMALL - 1, ha="left", va="top")
+    x_room = -d - 0.125
+    chair_side(ax, x_room)
+    person_side(ax, SIT_SIDE, x0=x_room, f=+1)
+    yb0 = h_ant + (GLASS_LO - h_ant) * d / ROOM_D_GLASS
+    yb1 = h_ant + (GLASS_HI - h_ant) * d / ROOM_D_GLASS
+    ax.plot([-d + 0.02] * 2, [yb0, yb1], color=MOVE, lw=2.4, zorder=12, solid_capstyle="butt")
+    ax.annotate(f"cone crosses\nthe body at\n{yb0:.2f}–{yb1:.2f} m", xy=(-d + 0.01, yb0 + 0.03),
                 xytext=(-1.92, 0.62), fontsize=SMALL, ha="left", va="top",
                 arrowprops=dict(arrowstyle="-", lw=0.5, color=ts.BLACK, shrinkA=1, shrinkB=1))
-    dim(ax, (-D2_CHEST, 1.92), (0, 1.92), "0.40 m")
-    ax.plot([-D2_CHEST, -D2_CHEST], [1.40, 1.92], color=LINE, lw=0.4, ls=":")
-    ax.plot([0, 0], [1.20, 1.92], color=LINE, lw=0.4, ls=":")
-    ax.text(-0.25, 2.42, "standing\nin 4 s / out 4 s (7.5 /min)", fontsize=SMALL, ha="left",
+    dim(ax, (-d, 1.55), (0, 1.55), "0.50 m")
+    ax.plot([-d, -d], [1.20, 1.55], color=LINE, lw=0.4, ls=":")
+    ax.plot([0, 0], [h_ant + 0.08, 1.55], color=LINE, lw=0.4, ls=":")
+    ax.text(-0.25, 2.25, "seated\n4 s / 4 s, free, 5 s / 5 s", fontsize=SMALL, ha="left",
             va="center")
-    ax.text(1.0, -0.06, "background", fontsize=SMALL, ha="center", va="top", color=ts.GREY)
     ts.panel(ax, "a")
 
     ax = axs[1]
     setup_ax(ax, xb, yl)
     ax.plot(xb, [0, 0], color=LINE, lw=0.8)
 
-    ax.add_patch(Rectangle((-0.24, 0.42), 0.46, 0.035, fc=WALL, ec="none", zorder=3))
-    for x in (-0.22, 0.20):
-        ax.plot([x, x], [0, 0.42], color=WALL, lw=1.2, zorder=3)
-    ax.plot([-0.24, -0.26], [0.42, 1.00], color=WALL, lw=1.6, zorder=3)
+    chair_side(ax, 0.0)
     person_side(ax, SIT_SIDE, x0=0.0, f=+1)
     x_ster = 0.125
-    h_ant = 0.80
+    h_ant = DSERIA_ANT_H
     x_ant = x_ster + DSERIA_STERNUM
     stand_side(ax, x=x_ant, h=h_ant, label=False)
     ax.text(x_ant + 0.12, h_ant + 0.13, "LC29H", color=ts.BLUE, fontsize=SMALL, ha="left")
     ax.text(x_ant + 0.12, h_ant - 0.04, "Pixel", color=ts.VERMILLION, fontsize=SMALL, ha="left",
             va="top")
-    ax.text(x_ant + 0.12, h_ant - 0.22, r"antenna $\approx$" "\ndiaphragm\nheight", fontsize=SMALL - 1,
+    ax.text(x_ant + 0.12, h_ant - 0.22, "antennas\n0.75 m", fontsize=SMALL - 1,
             ha="left", va="top")
     signal_ray(ax, (x_ant, h_ant + 0.03), 15, -1.0, x_block=-0.13)
     ax.text(-1.0, 1.36, "low-elevation\nLOS through\nthe chest", fontsize=SMALL, color=ts.BLUE,
             ha="left", va="bottom")
-    dim(ax, (x_ster, 1.55), (x_ant, 1.55), r"$\approx$ 0.7 m")
+    dim(ax, (x_ster, 1.55), (x_ant, 1.55), "0.50 m")
     ax.plot([x_ster, x_ster], [1.05, 1.55], color=LINE, lw=0.4, ls=":")
     ax.plot([x_ant, x_ant], [h_ant + 0.08, 1.55], color=LINE, lw=0.4, ls=":")
     ax.text(-1.0, 2.25, "seated\n4 s / 4 s, free, 5 s / 5 s", fontsize=SMALL, ha="left",
             va="center")
     ts.panel(ax, "b")
 
-    arrow(axs[0], (-D2_CHEST - 0.02, 1.36), (-D2_CHEST + 0.13, 1.36), MOVE, both=True, lw=0.9, ms=5)
+    arrow(axs[0], (x_room + 0.115, 0.88), (x_room + 0.265, 0.88), MOVE, both=True, lw=0.9, ms=5)
     arrow(axs[1], (x_ster - 0.01, 0.88), (x_ster + 0.14, 0.88), MOVE, both=True, lw=0.9, ms=5)
     return fig
 
@@ -601,7 +606,7 @@ CAPTIONS = """# Setup figures - draft captions (EN) and sources
 
 Illustrative schematics. To scale: distances along the axis, antenna height, person height,
 window size and the window cone. Schematic / not recorded: room extent, left/right order of the
-LC29H and Pixel antennas, the house in the garden, the antenna height in the seated session.
+LC29H and Pixel antennas, the house in the garden.
 
 - **s1_room_setup** - Indoor setup (room, 1st floor, window SW; 17.10). (a) Top view: light stand
   2.0 m from the glass on its axis, LC29H and Pixel 28 cm apart, person on the axis 1.0 m from
@@ -619,10 +624,10 @@ LC29H and Pixel antennas, the house in the garden, the antenna height in the sea
   (g) 360 deg turn (alternating left / right); (h) two steps to the left along the window and
   back. Grey: previous pose; green: moving limb. 50 (room: 100) repetitions per pair, prompt
   every 6 s (walking 8 s); garden in random order.
-- **s4_breathing_setup** - Breathing sessions. (a) Room, d2 (17.10): standing, chest 0.40 m
-  from the antennas, paced 4 s / 4 s; the window cone passes through the body at 1.08-1.32 m.
-  (b) Garden, dseria (24.10): seated on a wooden chair, sternum ~0.7 m from the antenna line,
-  antenna at about diaphragm height; paced 4 s / 4 s, free, 5 s / 5 s.
+- **s4_breathing_setup** - Breathing sessions, the same seated geometry indoors and outdoors:
+  seated on a wooden chair facing the antennas, sternum 0.50 m from the antenna line, antennas at
+  0.75 m; paced 4 s / 4 s, free breathing, 5 s / 5 s. (a) Room (stand 2.0 m from the glass, window
+  closed): the window cone passes through the body at 0.81-1.11 m. (b) Garden.
 - **s5_presence_counting** - (a) Room, protocol a (presence), one person at successive
   positions: 1 background (1 m behind the stand), 2 before (0.2-0.3 m), 3 side 1.0 m (negative
   control, 0.8 m left of the axis), 4 axis 1.0 m, 5 axis 1.5 m, 6 occlusion time 10/5/3/1 s at

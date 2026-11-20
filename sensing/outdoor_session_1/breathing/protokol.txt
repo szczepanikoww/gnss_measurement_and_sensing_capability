@@ -1,3 +1,4 @@
+wersja pilot.py: 2.3
 
 kroki (etap, powt, stan, s, rytm):
   tlo_start 1 PUSTKA 300 None
@@ -12,13 +13,13 @@ kroki (etap, powt, stan, s, rytm):
   tlo_koniec 1 PUSTKA 300 None
 
 opisy stanow:
-  obecnosc     OD_SWOB        SIEDZ bez ruchu na krzesle, mostek 50 cm od anten, oddychaj NATURALNIE, nie licz i nie sluchaj sygnalow (brak rytmu)
-  oddech10     OD10S          SIEDZ bez ruchu, oddychaj spokojnie i plytko: WDECH 5 s / WYDECH 5 s
-  oddech8      OD8S           SIEDZ bez ruchu, oddychaj spokojnie i plytko: WDECH 4 s / WYDECH 4 s
+  obecnosc     OD_SWOB        STOJ bez ruchu 40 cm przed antenami, oddychaj NATURALNIE, nie licz i nie sluchaj sygnalow (brak rytmu)
+  oddech10     OD10S          STOJ bez ruchu, oddychaj spokojnie i plytko: WDECH 5 s / WYDECH 5 s
+  oddech8      OD8S           STOJ bez ruchu, oddychaj spokojnie i plytko: WDECH 4 s / WYDECH 4 s
   przerwa1     PUSTKA         STOJ 4,0 m od statywu, po stronie PRZECIWNEJ do osi, nieruchomo (wszyscy)
   przerwa2     PUSTKA         STOJ 4,0 m od statywu, po stronie PRZECIWNEJ do osi, nieruchomo (wszyscy)
   tlo_koniec   PUSTKA         STOJ 4,0 m od statywu, po stronie PRZECIWNEJ do osi, nieruchomo (wszyscy)
   tlo_start    PUSTKA         STOJ 4,0 m od statywu, po stronie PRZECIWNEJ do osi, nieruchomo (wszyscy)
-  ustaw_obecnosc STOJ_OD        USIADZ na krzesle, mostek 50 cm od anten, na osi, przodem do nich
-  ustaw_oddech10 STOJ_OD        USIADZ na krzesle, mostek 50 cm od anten, na osi, przodem do nich
-  ustaw_oddech8 STOJ_OD        USIADZ na krzesle, mostek 50 cm od anten, na osi, przodem do nich
+  ustaw_obecnosc STOJ_OD        STAN na tasmie 40 cm przed antenami, na osi, przodem do nich, rece wzdluz ciala
+  ustaw_oddech10 STOJ_OD        STAN na tasmie 40 cm przed antenami, na osi, przodem do nich, rece wzdluz ciala
+  ustaw_oddech8 STOJ_OD        STAN na tasmie 40 cm przed antenami, na osi, przodem do nich, rece wzdluz ciala
