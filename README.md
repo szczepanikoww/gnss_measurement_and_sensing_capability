@@ -214,8 +214,8 @@ sessions of a given site.
 
 | Sessions | Site | Axis |
 |---|---|---|
-| `room_session_1` … `room_session_4`, `room_session_breathing_only` | room, window side | 225° (SW), measured with a compass |
-| `outdoor_session_1` … `outdoor_session_3` | garden | 240° (SW) |
+| `room_session_1` … `room_session_4`, `room_session_breathing_only` | room, window side | 225° (SW), measured with a phone compass |
+| `outdoor_session_1` … `outdoor_session_3` | garden | 240° (SW), measured with a phone compass |
 
 
 ## results/

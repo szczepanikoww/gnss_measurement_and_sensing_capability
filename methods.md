@@ -223,8 +223,11 @@ another day stay at 9-41%.
 
 ## 5. Breathing
 
-Paced breathing (metronome 7.5 and 6 breaths/min) in 90 s stages, with stages without paced breathing as a
-control. The person was **seated, 50 cm** (chest) from the antennas, antennas at 75 cm, in all sessions. Sessions: outdoor 24.10, 14.11, 15.11 (x2); room 01.11, 13.11, 14.11, 15.11 (x2).
+Paced breathing (metronome 7.5 and 6 breaths/min), with stages without paced breathing as a control. On 24.10,
+01.11 and 13.11 the stages were 400 s long, in a fixed order (7.5 /min, free breathing, 6 /min, 60 s breaks); on
+14.11 and 15.11 they were 90 s long and interleaved. The person was **seated, 50 cm** (chest) from the antennas,
+antennas at 75 cm, in all sessions. Sessions: outdoor 24.10, 14.11, 15.11 (x2); room 01.11, 13.11, 14.11,
+15.11 (x2).
 
 ### 5.1. GPSense (reimplementation) with periodicity-based signal selection
 
