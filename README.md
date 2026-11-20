@@ -207,7 +207,12 @@ kept exactly as written during the recording. In reality the person **sat on a c
 
 The first line of each `protokol.txt` (`wersja pilot.py: …`) gives the version of `pilot.py` that ran the
 recording: 2.3 (24.10, 01.11, 13.11), 2.5 (garden, 14.11) or 2.6 (room 14.11, 15.11). The 17.10 recordings and
-`outdoor_session_1/people_counting_1_2_persons` have no version line. More about every session is in `LOG.md`.
+`outdoor_session_1/people_counting_1_2_persons` have no version line. When the recordings were copied into this
+repository, the header lines written by `pilot.py` (`protokol: …`, `parametry: …` with the random seed `ziarno`,
+`start (UTC): …`, `czas protokolu: …`) were removed from 38 of the 41 `protokol.txt` files; only
+`room_session_1/presence_distance_and_duration`, `room_session_1/people_counting_1_2_3_persons` and
+`outdoor_session_1/people_counting_1_2_persons` keep them. The complete original files are kept by the author.
+More about every session is in `LOG.md`.
 
 **Antenna-to-person axis.** Direction from the antennas towards the person. The stand was in the same place in all
 sessions of a given site.
