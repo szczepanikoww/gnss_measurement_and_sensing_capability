@@ -1,0 +1,29 @@
+Gestures - GPSense (reimplementation, methods.md 4.2) with different upsampling methods - LC29H
+========================================================================
+
+GPSense exactly as gpsense_gestures.py (amplitude + carrier phase, GPS+BDS, sky half, most variable signal per sector,
+DTW against one template per class); only the 1 Hz -> 25 Hz step is replaced. Pairs within one recording, interleaved
+A/B split, both ways (chance 50%), 6 sessions. Main = template k 0 (as results/sensing/gestures_gpsense); also mean over 10 templates.
+Regression: cubic spline here = original spline, identical decisions in 48/48 recordings.
+Script: upsampling_gestures/scripts/gpsense_upsampling.py. Summary (Polish): upsampling_gestures/SUMMARY.md
+
+KEY NUMBERS (pooled accuracy, 95% Wilson CI; McNemar vs raw 1 Hz)
+-----------
+  LC29H raw 1 Hz               505/960 = 52.6% (49.4%-55.7%); mean of pairs 54.0%; mean over templates 52.4%; outdoor 50.8%, indoor 56.2%; pairs better/worse 0/0; McNemar 0/0 p nan; pairs > chance (Bonf.) 1/24
+  LC29H zero-order hold        512/960 = 53.3% (50.2%-56.5%); mean of pairs 53.9%; mean over templates 52.1%; outdoor 51.9%, indoor 56.2%; pairs better/worse 5/6; McNemar 27/34 p 0.443; pairs > chance (Bonf.) 1/24
+  LC29H linear                 517/960 = 53.9% (50.7%-57.0%); mean of pairs 55.6%; mean over templates 53.1%; outdoor 51.9%, indoor 57.8%; pairs better/worse 12/5; McNemar 39/51 p 0.246; pairs > chance (Bonf.) 1/24
+  LC29H quadratic B-spline     520/960 = 54.2% (51.0%-57.3%); mean of pairs 55.2%; mean over templates 52.5%; outdoor 52.5%, indoor 57.5%; pairs better/worse 10/6; McNemar 29/44 p 0.101; pairs > chance (Bonf.) 1/24
+  LC29H cubic spline           518/960 = 54.0% (50.8%-57.1%); mean of pairs 55.1%; mean over templates 52.6%; outdoor 52.2%, indoor 57.5%; pairs better/worse 10/7; McNemar 32/45 p 0.171; pairs > chance (Bonf.) 1/24
+  LC29H natural cubic spline   518/960 = 54.0% (50.8%-57.1%); mean of pairs 55.1%; mean over templates 52.6%; outdoor 52.2%, indoor 57.5%; pairs better/worse 10/7; McNemar 32/45 p 0.171; pairs > chance (Bonf.) 1/24
+  LC29H PCHIP                  514/960 = 53.5% (50.4%-56.7%); mean of pairs 54.9%; mean over templates 52.9%; outdoor 51.6%, indoor 57.5%; pairs better/worse 10/7; McNemar 34/43 p 0.362; pairs > chance (Bonf.) 1/24
+  LC29H Akima                  509/960 = 53.0% (49.9%-56.2%); mean of pairs 54.4%; mean over templates 52.8%; outdoor 50.9%, indoor 57.2%; pairs better/worse 9/8; McNemar 35/39 p 0.728; pairs > chance (Bonf.) 1/24
+  LC29H modified Akima         515/960 = 53.6% (50.5%-56.8%); mean of pairs 55.0%; mean over templates 52.9%; outdoor 51.7%, indoor 57.5%; pairs better/worse 11/8; McNemar 33/43 p 0.302; pairs > chance (Bonf.) 1/24
+  LC29H smoothing spline       516/960 = 53.8% (50.6%-56.9%); mean of pairs 55.3%; mean over templates 52.6%; outdoor 52.0%, indoor 57.2%; pairs better/worse 12/7; McNemar 80/91 p 0.445; pairs > chance (Bonf.) 1/24
+  LC29H sinc (FFT)             516/960 = 53.8% (50.6%-56.9%); mean of pairs 54.9%; mean over templates 52.5%; outdoor 52.2%, indoor 56.9%; pairs better/worse 10/5; McNemar 41/52 p 0.3; pairs > chance (Bonf.) 1/24
+  LC29H Lanczos-3              514/960 = 53.5% (50.4%-56.7%); mean of pairs 54.3%; mean over templates 52.5%; outdoor 52.0%, indoor 56.6%; pairs better/worse 8/9; McNemar 36/45 p 0.374; pairs > chance (Bonf.) 1/24
+  LC29H polyphase FIR          516/960 = 53.8% (50.6%-56.9%); mean of pairs 54.9%; mean over templates 52.6%; outdoor 52.0%, indoor 57.2%; pairs better/worse 9/5; McNemar 40/51 p 0.294; pairs > chance (Bonf.) 1/24
+
+FILES
+-----
+  accuracy_by_method.csv   pooled table
+  pairs_by_method.csv      every pair x method

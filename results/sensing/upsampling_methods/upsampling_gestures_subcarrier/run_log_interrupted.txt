@@ -1,0 +1,77 @@
+pairs_upsampling.py v1 --metoda subcarrier (signal = subcarrier) - 2026-11-21 17:21; pairs within one recording, interleaved A/B split; only d['z'] replaced by its upsampled version
+  Outdoor 24.10 LC29H g1 wave L / wave R   n=100 (225 s) [regression: results/ 54%, original code 54%, raw here 54%, identical True]
+      raw=54% zoh=50% linear=55% quadratic=55% cubic=55% natural=55% pchip=55% akima=56% makima=56% smooth=46% sinc=52% lanczos=54% poly=53%
+  Outdoor 24.10 LC29H g2 arm up / knee up  n=100 (251 s) [regression: results/ 84%, original code 84%, raw here 84%, identical True]
+      raw=84% zoh=84% linear=82% quadratic=86% cubic=86% natural=86% pchip=82% akima=83% makima=83% smooth=76% sinc=85% lanczos=86% poly=85%
+  Outdoor 24.10 LC29H g3 squat / stand up  n=100 (232 s) [regression: results/ 53%, original code 53%, raw here 53%, identical True]
+      raw=53% zoh=54% linear=54% quadratic=52% cubic=52% natural=52% pchip=52% akima=53% makima=53% smooth=57% sinc=54% lanczos=53% poly=54%
+  Outdoor 24.10 LC29H g4 turn / walk       n=100 (230 s) [regression: results/ 70%, original code 70%, raw here 70%, identical True]
+      raw=70% zoh=74% linear=74% quadratic=74% cubic=74% natural=74% pchip=75% akima=74% makima=74% smooth=75% sinc=74% lanczos=74% poly=74%
+  Outdoor 24.10 Pixel g1 wave L / wave R   n=100 (182 s) [regression: results/ 74%, original code 74%, raw here 74%, identical True]
+      raw=74% zoh=73% linear=74% quadratic=72% cubic=72% natural=72% pchip=74% akima=74% makima=74% smooth=68% sinc=73% lanczos=72% poly=73%
+  Outdoor 24.10 Pixel g2 arm up / knee up  n=100 (203 s) [regression: results/ 77%, original code 77%, raw here 77%, identical True]
+      raw=77% zoh=76% linear=72% quadratic=76% cubic=76% natural=76% pchip=74% akima=75% makima=75% smooth=66% sinc=76% lanczos=76% poly=76%
+  Outdoor 24.10 Pixel g3 squat / stand up  n=100 (194 s) [regression: results/ 77%, original code 77%, raw here 77%, identical True]
+      raw=77% zoh=78% linear=79% quadratic=79% cubic=79% natural=79% pchip=79% akima=80% makima=78% smooth=75% sinc=80% lanczos=79% poly=80%
+  Outdoor 24.10 Pixel g4 turn / walk       n=100 (185 s) [regression: results/ 79%, original code 79%, raw here 79%, identical True]
+      raw=79% zoh=82% linear=81% quadratic=81% cubic=80% natural=80% pchip=82% akima=81% makima=81% smooth=82% sinc=81% lanczos=79% poly=81%
+  Indoor 13.11  LC29H g1 wave L / wave R   n=20  (28 s) [regression: results/ 40%, original code 40%, raw here 40%, identical True]
+      raw=40% zoh=40% linear=40% quadratic=45% cubic=40% natural=40% pchip=40% akima=40% makima=40% smooth=55% sinc=45% lanczos=40% poly=45%
+  Indoor 13.11  LC29H g2 arm up / knee up  n=20  (26 s) [regression: results/ 45%, original code 45%, raw here 45%, identical True]
+      raw=45% zoh=40% linear=45% quadratic=40% cubic=45% natural=45% pchip=45% akima=45% makima=45% smooth=50% sinc=45% lanczos=50% poly=45%
+  Indoor 13.11  LC29H g3 squat / stand up  n=20  (22 s) [regression: results/ 80%, original code 80%, raw here 80%, identical True]
+      raw=80% zoh=80% linear=80% quadratic=80% cubic=80% natural=80% pchip=80% akima=80% makima=80% smooth=80% sinc=80% lanczos=80% poly=80%
+  Indoor 13.11  LC29H g4 turn / walk       n=20  (24 s) [regression: results/ 85%, original code 85%, raw here 85%, identical True]
+      raw=85% zoh=85% linear=85% quadratic=85% cubic=85% natural=85% pchip=85% akima=85% makima=85% smooth=80% sinc=85% lanczos=85% poly=85%
+  Indoor 13.11  Pixel g1 wave L / wave R   n=20  (38 s) [regression: results/ 85%, original code 85%, raw here 85%, identical True]
+      raw=85% zoh=75% linear=75% quadratic=75% cubic=70% natural=70% pchip=80% akima=75% makima=75% smooth=60% sinc=70% lanczos=70% poly=70%
+  Indoor 13.11  Pixel g2 arm up / knee up  n=20  (37 s) [regression: results/ 35%, original code 35%, raw here 35%, identical True]
+      raw=35% zoh=40% linear=50% quadratic=40% cubic=45% natural=45% pchip=50% akima=45% makima=45% smooth=45% sinc=40% lanczos=40% poly=40%
+  Indoor 13.11  Pixel g3 squat / stand up  n=20  (35 s) [regression: results/ 100%, original code 100%, raw here 100%, identical True]
+      raw=100% zoh=100% linear=100% quadratic=100% cubic=100% natural=100% pchip=100% akima=100% makima=100% smooth=100% sinc=100% lanczos=100% poly=100%
+  Indoor 13.11  Pixel g4 turn / walk       n=20  (29 s) [regression: results/ 85%, original code 85%, raw here 85%, identical True]
+      raw=85% zoh=85% linear=85% quadratic=90% cubic=90% natural=90% pchip=90% akima=90% makima=90% smooth=85% sinc=90% lanczos=90% poly=90%
+  Indoor 14.11  LC29H g1 wave L / wave R   n=30  (42 s) [regression: results/ 47%, original code 47%, raw here 47%, identical True]
+      raw=47% zoh=37% linear=40% quadratic=43% cubic=43% natural=43% pchip=40% akima=40% makima=40% smooth=43% sinc=40% lanczos=43% poly=47%
+  Indoor 14.11  LC29H g2 arm up / knee up  n=30  (34 s) [regression: results/ 43%, original code 43%, raw here 43%, identical True]
+      raw=43% zoh=40% linear=40% quadratic=40% cubic=40% natural=40% pchip=43% akima=40% makima=43% smooth=37% sinc=43% lanczos=40% poly=43%
+  Indoor 14.11  LC29H g3 squat / stand up  n=30  (31 s) [regression: results/ 97%, original code 97%, raw here 97%, identical True]
+      raw=97% zoh=97% linear=93% quadratic=97% cubic=97% natural=97% pchip=97% akima=97% makima=97% smooth=97% sinc=97% lanczos=97% poly=97%
+  Indoor 14.11  LC29H g4 turn / walk       n=30  (30 s) [regression: results/ 87%, original code 87%, raw here 87%, identical True]
+      raw=87% zoh=93% linear=80% quadratic=90% cubic=90% natural=90% pchip=87% akima=87% makima=87% smooth=77% sinc=93% lanczos=90% poly=93%
+  Indoor 14.11  Pixel g1 wave L / wave R   n=30  (42 s) [regression: results/ 67%, original code 67%, raw here 67%, identical True]
+      raw=67% zoh=70% linear=63% quadratic=73% cubic=73% natural=73% pchip=63% akima=63% makima=60% smooth=50% sinc=77% lanczos=73% poly=77%
+  Indoor 14.11  Pixel g2 arm up / knee up  n=30  (26 s) [regression: results/ 63%, original code 63%, raw here 63%, identical True]
+      raw=63% zoh=60% linear=60% quadratic=60% cubic=60% natural=60% pchip=60% akima=60% makima=60% smooth=70% sinc=63% lanczos=63% poly=63%
+  Indoor 14.11  Pixel g3 squat / stand up  n=30  (33 s) [regression: results/ 97%, original code 97%, raw here 97%, identical True]
+      raw=97% zoh=97% linear=97% quadratic=97% cubic=97% natural=97% pchip=97% akima=97% makima=97% smooth=97% sinc=97% lanczos=97% poly=97%
+  Indoor 14.11  Pixel g4 turn / walk       n=30  (42 s) [regression: results/ 90%, original code 90%, raw here 90%, identical True]
+      raw=90% zoh=90% linear=90% quadratic=90% cubic=90% natural=90% pchip=90% akima=90% makima=90% smooth=87% sinc=90% lanczos=90% poly=90%
+  Outdoor 14.11 LC29H g1 wave L / wave R   n=30  (52 s) [regression: results/ 60%, original code 60%, raw here 60%, identical True]
+      raw=60% zoh=57% linear=63% quadratic=57% cubic=57% natural=57% pchip=60% akima=63% makima=60% smooth=70% sinc=53% lanczos=57% poly=53%
+  Outdoor 14.11 LC29H g2 arm up / knee up  n=30  (49 s) [regression: results/ 67%, original code 67%, raw here 67%, identical True]
+      raw=67% zoh=73% linear=73% quadratic=73% cubic=73% natural=73% pchip=73% akima=73% makima=73% smooth=60% sinc=73% lanczos=73% poly=73%
+  Outdoor 14.11 LC29H g3 squat / stand up  n=30  (47 s) [regression: results/ 50%, original code 50%, raw here 50%, identical True]
+      raw=50% zoh=60% linear=53% quadratic=57% cubic=57% natural=57% pchip=50% akima=50% makima=53% smooth=50% sinc=57% lanczos=57% poly=57%
+  Outdoor 14.11 LC29H g4 turn / walk       n=30  (49 s) [regression: results/ 57%, original code 57%, raw here 57%, identical True]
+      raw=57% zoh=57% linear=47% quadratic=60% cubic=60% natural=60% pchip=50% akima=50% makima=50% smooth=47% sinc=60% lanczos=60% poly=60%
+  Outdoor 14.11 Pixel g1 wave L / wave R   n=30  (36 s) [regression: results/ 67%, original code 67%, raw here 67%, identical True]
+      raw=67% zoh=63% linear=67% quadratic=67% cubic=67% natural=67% pchip=63% akima=67% makima=67% smooth=63% sinc=63% lanczos=67% poly=63%
+  Outdoor 14.11 Pixel g2 arm up / knee up  n=30  (36 s) [regression: results/ 90%, original code 90%, raw here 90%, identical True]
+      raw=90% zoh=90% linear=87% quadratic=87% cubic=87% natural=87% pchip=87% akima=87% makima=87% smooth=87% sinc=87% lanczos=87% poly=87%
+  Outdoor 14.11 Pixel g3 squat / stand up  n=30  (36 s) [regression: results/ 100%, original code 100%, raw here 100%, identical True]
+      raw=100% zoh=100% linear=100% quadratic=100% cubic=100% natural=100% pchip=100% akima=100% makima=100% smooth=100% sinc=100% lanczos=100% poly=100%
+  Outdoor 14.11 Pixel g4 turn / walk       n=30  (35 s) [regression: results/ 70%, original code 70%, raw here 70%, identical True]
+      raw=70% zoh=70% linear=67% quadratic=70% cubic=70% natural=70% pchip=67% akima=70% makima=70% smooth=67% sinc=70% lanczos=70% poly=70%
+  Indoor 15.11  LC29H g1 wave L / wave R   n=30  (34 s) [regression: results/ 47%, original code 47%, raw here 47%, identical True]
+      raw=47% zoh=53% linear=43% quadratic=47% cubic=47% natural=47% pchip=47% akima=43% makima=47% smooth=57% sinc=53% lanczos=47% poly=50%
+  Indoor 15.11  LC29H g2 arm up / knee up  n=30  (33 s) [regression: results/ 67%, original code 67%, raw here 67%, identical True]
+      raw=67% zoh=70% linear=73% quadratic=73% cubic=70% natural=70% pchip=73% akima=73% makima=73% smooth=77% sinc=70% lanczos=73% poly=70%
+  Indoor 15.11  LC29H g3 squat / stand up  n=30  (33 s) [regression: results/ 90%, original code 90%, raw here 90%, identical True]
+      raw=90% zoh=90% linear=90% quadratic=90% cubic=90% natural=90% pchip=90% akima=90% makima=90% smooth=87% sinc=90% lanczos=90% poly=90%
+  Indoor 15.11  LC29H g4 turn / walk       n=30  (33 s) [regression: results/ 87%, original code 87%, raw here 87%, identical True]
+      raw=87% zoh=87% linear=87% quadratic=90% cubic=90% natural=90% pchip=87% akima=87% makima=87% smooth=80% sinc=90% lanczos=90% poly=90%
+  Indoor 15.11  Pixel g1 wave L / wave R   n=30  (37 s) [regression: results/ 67%, original code 67%, raw here 67%, identical True]
+      raw=67% zoh=70% linear=70% quadratic=70% cubic=70% natural=70% pchip=70% akima=70% makima=70% smooth=67% sinc=67% lanczos=70% poly=67%
+  Indoor 15.11  Pixel g2 arm up / knee up  n=30  (42 s) [regression: results/ 77%, original code 77%, raw here 77%, identical True]
+      raw=77% zoh=77% linear=77% quadratic=77% cubic=77% natural=77% pchip=77% akima=77% makima=77% smooth=70% sinc=77% lanczos=77% poly=77%

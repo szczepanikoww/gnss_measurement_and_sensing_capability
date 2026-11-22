@@ -1,0 +1,19 @@
+Gestures - signal = subcarrier with different upsampling methods - LC29H
+========================================================================
+
+Pairs within one recording (interleaved A/B split, both ways, chance 50%), 6 sessions. Original classifier code; only the input matrix z is upsampled 1 Hz -> 25 Hz. raw 1 Hz = results/sensing/gestures_wifi_csi (regression).
+
+KEY NUMBERS (pooled accuracy, 95% Wilson CI; McNemar vs raw 1 Hz)
+  LC29H raw 1 Hz               646/960 = 67.3% (64.3%-70.2%); mean of pairs 67.8%; outdoor 66.7%, indoor 68.4%; pairs better/worse 0/0; McNemar 0/0 p nan; pairs > chance (Bonf.) 9/24
+  LC29H zero-order hold        651/960 = 67.8% (64.8%-70.7%); mean of pairs 68.3%; outdoor 67.5%, indoor 68.4%; pairs better/worse 8/7; McNemar 14/19 p 0.487; pairs > chance (Bonf.) 9/24
+  LC29H linear                 643/960 = 67.0% (63.9%-69.9%); mean of pairs 67.0%; outdoor 67.0%, indoor 66.9%; pairs better/worse 8/10; McNemar 40/37 p 0.82; pairs > chance (Bonf.) 9/24
+  LC29H quadratic B-spline     655/960 = 68.2% (65.2%-71.1%); mean of pairs 68.5%; outdoor 67.8%, indoor 69.1%; pairs better/worse 11/8; McNemar 29/38 p 0.328; pairs > chance (Bonf.) 9/24
+  LC29H cubic spline           653/960 = 68.0% (65.0%-70.9%); mean of pairs 68.2%; outdoor 67.7%, indoor 68.8%; pairs better/worse 10/7; McNemar 29/36 p 0.457; pairs > chance (Bonf.) 8/24
+  LC29H natural cubic spline   653/960 = 68.0% (65.0%-70.9%); mean of pairs 68.2%; outdoor 67.7%, indoor 68.8%; pairs better/worse 10/7; McNemar 29/36 p 0.457; pairs > chance (Bonf.) 8/24
+  LC29H PCHIP                  647/960 = 67.4% (64.4%-70.3%); mean of pairs 67.7%; outdoor 66.9%, indoor 68.4%; pairs better/worse 6/6; McNemar 31/32 p 1; pairs > chance (Bonf.) 9/24
+  LC29H Akima                  649/960 = 67.6% (64.6%-70.5%); mean of pairs 67.7%; outdoor 67.5%, indoor 67.8%; pairs better/worse 7/7; McNemar 29/32 p 0.798; pairs > chance (Bonf.) 9/24
+  LC29H modified Akima         651/960 = 67.8% (64.8%-70.7%); mean of pairs 68.0%; outdoor 67.5%, indoor 68.4%; pairs better/worse 7/5; McNemar 28/33 p 0.609; pairs > chance (Bonf.) 9/24
+  LC29H smoothing spline       630/960 = 65.6% (62.6%-68.6%); mean of pairs 66.5%; outdoor 64.2%, indoor 68.4%; pairs better/worse 8/13; McNemar 78/62 p 0.205; pairs > chance (Bonf.) 7/24
+  LC29H sinc (FFT)             655/960 = 68.2% (65.2%-71.1%); mean of pairs 68.8%; outdoor 67.3%, indoor 70.0%; pairs better/worse 12/6; McNemar 31/40 p 0.342; pairs > chance (Bonf.) 9/24
+  LC29H Lanczos-3              655/960 = 68.2% (65.2%-71.1%); mean of pairs 68.6%; outdoor 67.7%, indoor 69.4%; pairs better/worse 10/6; McNemar 29/38 p 0.328; pairs > chance (Bonf.) 8/24
+  LC29H polyphase FIR          657/960 = 68.4% (65.4%-71.3%); mean of pairs 68.9%; outdoor 67.5%, indoor 70.3%; pairs better/worse 12/5; McNemar 28/39 p 0.222; pairs > chance (Bonf.) 9/24

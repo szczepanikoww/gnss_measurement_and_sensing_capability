@@ -1,0 +1,29 @@
+Gestures - GPSense (reimplementation, methods.md 4.2) with different upsampling methods - Pixel
+========================================================================
+
+GPSense exactly as gpsense_gestures.py (amplitude + carrier phase, GPS+BDS, sky half, most variable signal per sector,
+DTW against one template per class); only the 1 Hz -> 25 Hz step is replaced. Pairs within one recording, interleaved
+A/B split, both ways (chance 50%), 6 sessions. Main = template k 0 (as results/sensing/gestures_gpsense); also mean over 10 templates.
+Regression: cubic spline here = original spline, identical decisions in 48/48 recordings.
+Script: upsampling_gestures/scripts/gpsense_upsampling.py. Summary (Polish): upsampling_gestures/SUMMARY.md
+
+KEY NUMBERS (pooled accuracy, 95% Wilson CI; McNemar vs raw 1 Hz)
+-----------
+  Pixel raw 1 Hz               533/960 = 55.5% (52.4%-58.6%); mean of pairs 57.4%; mean over templates 53.7%; outdoor 53.1%, indoor 60.3%; pairs better/worse 0/0; McNemar 0/0 p nan; pairs > chance (Bonf.) 1/24
+  Pixel zero-order hold        528/960 = 55.0% (51.8%-58.1%); mean of pairs 56.6%; mean over templates 53.9%; outdoor 53.3%, indoor 58.4%; pairs better/worse 8/10; McNemar 39/34 p 0.64; pairs > chance (Bonf.) 1/24
+  Pixel linear                 528/960 = 55.0% (51.8%-58.1%); mean of pairs 56.7%; mean over templates 54.6%; outdoor 53.4%, indoor 58.1%; pairs better/worse 9/14; McNemar 56/51 p 0.699; pairs > chance (Bonf.) 1/24
+  Pixel quadratic B-spline     529/960 = 55.1% (51.9%-58.2%); mean of pairs 56.6%; mean over templates 54.2%; outdoor 53.6%, indoor 58.1%; pairs better/worse 8/14; McNemar 44/40 p 0.744; pairs > chance (Bonf.) 1/24
+  Pixel cubic spline           528/960 = 55.0% (51.8%-58.1%); mean of pairs 56.4%; mean over templates 54.4%; outdoor 53.4%, indoor 58.1%; pairs better/worse 8/12; McNemar 45/40 p 0.665; pairs > chance (Bonf.) 1/24
+  Pixel natural cubic spline   529/960 = 55.1% (51.9%-58.2%); mean of pairs 56.5%; mean over templates 54.4%; outdoor 53.6%, indoor 58.1%; pairs better/worse 8/11; McNemar 44/40 p 0.744; pairs > chance (Bonf.) 1/24
+  Pixel PCHIP                  519/960 = 54.1% (50.9%-57.2%); mean of pairs 55.7%; mean over templates 54.2%; outdoor 52.7%, indoor 56.9%; pairs better/worse 5/12; McNemar 54/40 p 0.18; pairs > chance (Bonf.) 1/24
+  Pixel Akima                  522/960 = 54.4% (51.2%-57.5%); mean of pairs 56.1%; mean over templates 54.4%; outdoor 52.8%, indoor 57.5%; pairs better/worse 7/13; McNemar 54/43 p 0.31; pairs > chance (Bonf.) 1/24
+  Pixel modified Akima         523/960 = 54.5% (51.3%-57.6%); mean of pairs 56.2%; mean over templates 54.3%; outdoor 53.0%, indoor 57.5%; pairs better/worse 6/11; McNemar 54/44 p 0.363; pairs > chance (Bonf.) 1/24
+  Pixel smoothing spline       524/960 = 54.6% (51.4%-57.7%); mean of pairs 56.1%; mean over templates 54.8%; outdoor 52.8%, indoor 58.1%; pairs better/worse 8/9; McNemar 99/90 p 0.561; pairs > chance (Bonf.) 1/24
+  Pixel sinc (FFT)             523/960 = 54.5% (51.3%-57.6%); mean of pairs 55.6%; mean over templates 54.4%; outdoor 53.0%, indoor 57.5%; pairs better/worse 6/15; McNemar 47/37 p 0.326; pairs > chance (Bonf.) 1/24
+  Pixel Lanczos-3              525/960 = 54.7% (51.5%-57.8%); mean of pairs 56.1%; mean over templates 54.3%; outdoor 53.1%, indoor 57.8%; pairs better/worse 8/13; McNemar 46/38 p 0.445; pairs > chance (Bonf.) 1/24
+  Pixel polyphase FIR          523/960 = 54.5% (51.3%-57.6%); mean of pairs 55.6%; mean over templates 54.5%; outdoor 53.0%, indoor 57.5%; pairs better/worse 6/16; McNemar 47/37 p 0.326; pairs > chance (Bonf.) 1/24
+
+FILES
+-----
+  accuracy_by_method.csv   pooled table
+  pairs_by_method.csv      every pair x method

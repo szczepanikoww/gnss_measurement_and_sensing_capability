@@ -1,0 +1,140 @@
+gpsense_upsampling.py v1 - 2026-11-21 13:04; GPSense as gpsense_gestures.py, only the upsampling step replaced; interleaved A/B split; main = template 0, plus mean over 10 templates; person axis room 225, garden 240 deg
+  Outdoor 24.10 LC29H g1 wave L / wave R   n=100 (301 s) [regression: results/ 53%, original spline 53%, cubic here 53%, identical True]
+      raw=52% zoh=55% linear=50% quadratic=53% cubic=53% natural=53% pchip=51% akima=51% makima=51% smooth=44% sinc=52% lanczos=54% poly=52%
+  Outdoor 24.10 LC29H g2 arm up / knee up  n=100 (299 s) [regression: results/ 50%, original spline 50%, cubic here 50%, identical True]
+      raw=51% zoh=51% linear=51% quadratic=50% cubic=50% natural=50% pchip=49% akima=50% makima=50% smooth=51% sinc=51% lanczos=50% poly=51%
+  Outdoor 24.10 LC29H g3 squat / stand up  n=100 (291 s) [regression: results/ 50%, original spline 50%, cubic here 50%, identical True]
+      raw=47% zoh=52% linear=49% quadratic=51% cubic=50% natural=50% pchip=50% akima=49% makima=50% smooth=46% sinc=50% lanczos=50% poly=50%
+  Outdoor 24.10 LC29H g4 turn / walk       n=100 (299 s) [regression: results/ 52%, original spline 52%, cubic here 52%, identical True]
+      raw=48% zoh=50% linear=51% quadratic=52% cubic=52% natural=52% pchip=52% akima=50% makima=52% smooth=55% sinc=52% lanczos=52% poly=52%
+  Outdoor 24.10 Pixel g1 wave L / wave R   n=100 (243 s) [regression: results/ 54%, original spline 54%, cubic here 54%, identical True]
+      raw=54% zoh=52% linear=51% quadratic=52% cubic=54% natural=54% pchip=50% akima=49% makima=50% smooth=51% sinc=52% lanczos=54% poly=53%
+  Outdoor 24.10 Pixel g2 arm up / knee up  n=100 (233 s) [regression: results/ 49%, original spline 49%, cubic here 49%, identical True]
+      raw=50% zoh=47% linear=55% quadratic=49% cubic=49% natural=50% pchip=49% akima=50% makima=50% smooth=51% sinc=49% lanczos=49% poly=49%
+  Outdoor 24.10 Pixel g3 squat / stand up  n=100 (235 s) [regression: results/ 46%, original spline 46%, cubic here 46%, identical True]
+      raw=47% zoh=47% linear=42% quadratic=46% cubic=46% natural=46% pchip=44% akima=44% makima=44% smooth=44% sinc=46% lanczos=46% poly=46%
+  Outdoor 24.10 Pixel g4 turn / walk       n=100 (237 s) [regression: results/ 57%, original spline 57%, cubic here 57%, identical True]
+      raw=53% zoh=58% linear=55% quadratic=59% cubic=57% natural=57% pchip=56% akima=57% makima=57% smooth=55% sinc=60% lanczos=57% poly=59%
+  Indoor 13.11  LC29H g1 wave L / wave R   n=20  (35 s) [regression: results/ 65%, original spline 65%, cubic here 65%, identical True]
+      raw=65% zoh=65% linear=70% quadratic=65% cubic=65% natural=65% pchip=70% akima=70% makima=70% smooth=50% sinc=70% lanczos=60% poly=65%
+  Indoor 13.11  LC29H g2 arm up / knee up  n=20  (36 s) [regression: results/ 35%, original spline 35%, cubic here 35%, identical True]
+      raw=40% zoh=35% linear=40% quadratic=35% cubic=35% natural=35% pchip=35% akima=35% makima=35% smooth=40% sinc=35% lanczos=35% poly=35%
+  Indoor 13.11  LC29H g3 squat / stand up  n=20  (36 s) [regression: results/ 70%, original spline 70%, cubic here 70%, identical True]
+      raw=70% zoh=70% linear=70% quadratic=70% cubic=70% natural=70% pchip=70% akima=70% makima=70% smooth=65% sinc=70% lanczos=70% poly=70%
+  Indoor 13.11  LC29H g4 turn / walk       n=20  (39 s) [regression: results/ 50%, original spline 50%, cubic here 50%, identical True]
+      raw=50% zoh=50% linear=60% quadratic=50% cubic=50% natural=50% pchip=55% akima=55% makima=55% smooth=40% sinc=55% lanczos=45% poly=55%
+  Indoor 13.11  Pixel g1 wave L / wave R   n=20  (50 s) [regression: results/ 40%, original spline 40%, cubic here 40%, identical True]
+      raw=50% zoh=30% linear=45% quadratic=40% cubic=40% natural=40% pchip=30% akima=45% makima=40% smooth=35% sinc=40% lanczos=45% poly=40%
+  Indoor 13.11  Pixel g2 arm up / knee up  n=20  (51 s) [regression: results/ 75%, original spline 75%, cubic here 75%, identical True]
+      raw=70% zoh=75% linear=65% quadratic=75% cubic=75% natural=75% pchip=70% akima=65% makima=70% smooth=70% sinc=75% lanczos=75% poly=75%
+  Indoor 13.11  Pixel g3 squat / stand up  n=20  (46 s) [regression: results/ 60%, original spline 60%, cubic here 60%, identical True]
+      raw=55% zoh=60% linear=60% quadratic=60% cubic=60% natural=60% pchip=60% akima=60% makima=60% smooth=55% sinc=55% lanczos=60% poly=55%
+  Indoor 13.11  Pixel g4 turn / walk       n=20  (34 s) [regression: results/ 50%, original spline 50%, cubic here 50%, identical True]
+      raw=55% zoh=60% linear=50% quadratic=50% cubic=50% natural=50% pchip=50% akima=50% makima=50% smooth=45% sinc=50% lanczos=50% poly=50%
+  Indoor 14.11  LC29H g1 wave L / wave R   n=30  (53 s) [regression: results/ 53%, original spline 53%, cubic here 53%, identical True]
+      raw=50% zoh=50% linear=50% quadratic=53% cubic=53% natural=53% pchip=50% akima=50% makima=50% smooth=57% sinc=53% lanczos=50% poly=57%
+  Indoor 14.11  LC29H g2 arm up / knee up  n=30  (59 s) [regression: results/ 50%, original spline 50%, cubic here 50%, identical True]
+      raw=50% zoh=57% linear=43% quadratic=50% cubic=50% natural=50% pchip=47% akima=43% makima=47% smooth=53% sinc=50% lanczos=50% poly=50%
+  Indoor 14.11  LC29H g3 squat / stand up  n=30  (57 s) [regression: results/ 60%, original spline 60%, cubic here 60%, identical True]
+      raw=50% zoh=53% linear=60% quadratic=60% cubic=60% natural=60% pchip=60% akima=60% makima=60% smooth=60% sinc=57% lanczos=60% poly=57%
+  Indoor 14.11  LC29H g4 turn / walk       n=30  (49 s) [regression: results/ 57%, original spline 57%, cubic here 57%, identical True]
+      raw=47% zoh=43% linear=57% quadratic=57% cubic=57% natural=57% pchip=57% akima=57% makima=57% smooth=60% sinc=50% lanczos=57% poly=53%
+  Indoor 14.11  Pixel g1 wave L / wave R   n=30  (73 s) [regression: results/ 53%, original spline 53%, cubic here 53%, identical True]
+      raw=60% zoh=57% linear=47% quadratic=53% cubic=53% natural=53% pchip=50% akima=50% makima=50% smooth=60% sinc=53% lanczos=50% poly=53%
+  Indoor 14.11  Pixel g2 arm up / knee up  n=30  (39 s) [regression: results/ 63%, original spline 63%, cubic here 63%, identical True]
+      raw=70% zoh=67% linear=63% quadratic=63% cubic=63% natural=63% pchip=63% akima=63% makima=63% smooth=67% sinc=63% lanczos=63% poly=63%
+  Indoor 14.11  Pixel g3 squat / stand up  n=30  (55 s) [regression: results/ 87%, original spline 87%, cubic here 87%, identical True]
+      raw=90% zoh=87% linear=87% quadratic=87% cubic=87% natural=87% pchip=87% akima=87% makima=87% smooth=90% sinc=87% lanczos=87% poly=87%
+  Indoor 14.11  Pixel g4 turn / walk       n=30  (75 s) [regression: results/ 70%, original spline 70%, cubic here 70%, identical True]
+      raw=67% zoh=70% linear=67% quadratic=70% cubic=70% natural=70% pchip=67% akima=70% makima=70% smooth=70% sinc=67% lanczos=70% poly=67%
+  Outdoor 14.11 LC29H g1 wave L / wave R   n=30  (91 s) [regression: results/ 77%, original spline 77%, cubic here 77%, identical True]
+      raw=70% zoh=70% linear=70% quadratic=77% cubic=77% natural=77% pchip=73% akima=73% makima=73% smooth=73% sinc=77% lanczos=73% poly=77%
+  Outdoor 14.11 LC29H g2 arm up / knee up  n=30  (91 s) [regression: results/ 60%, original spline 60%, cubic here 60%, identical True]
+      raw=57% zoh=57% linear=60% quadratic=60% cubic=60% natural=60% pchip=57% akima=57% makima=57% smooth=63% sinc=57% lanczos=57% poly=57%
+  Outdoor 14.11 LC29H g3 squat / stand up  n=30  (95 s) [regression: results/ 63%, original spline 63%, cubic here 63%, identical True]
+      raw=67% zoh=63% linear=57% quadratic=63% cubic=63% natural=63% pchip=57% akima=57% makima=57% smooth=53% sinc=63% lanczos=63% poly=60%
+  Outdoor 14.11 LC29H g4 turn / walk       n=30  (94 s) [regression: results/ 37%, original spline 37%, cubic here 37%, identical True]
+      raw=37% zoh=37% linear=47% quadratic=37% cubic=37% natural=37% pchip=40% akima=40% makima=40% smooth=43% sinc=40% lanczos=37% poly=40%
+  Outdoor 14.11 Pixel g1 wave L / wave R   n=30  (72 s) [regression: results/ 60%, original spline 60%, cubic here 60%, identical True]
+      raw=63% zoh=63% linear=60% quadratic=60% cubic=60% natural=60% pchip=60% akima=60% makima=60% smooth=50% sinc=57% lanczos=60% poly=57%
+  Outdoor 14.11 Pixel g2 arm up / knee up  n=30  (72 s) [regression: results/ 60%, original spline 60%, cubic here 60%, identical True]
+      raw=60% zoh=60% linear=63% quadratic=60% cubic=60% natural=60% pchip=60% akima=60% makima=60% smooth=60% sinc=57% lanczos=60% poly=57%
+  Outdoor 14.11 Pixel g3 squat / stand up  n=30  (70 s) [regression: results/ 50%, original spline 50%, cubic here 50%, identical True]
+      raw=53% zoh=53% linear=50% quadratic=50% cubic=50% natural=50% pchip=53% akima=53% makima=53% smooth=53% sinc=50% lanczos=50% poly=50%
+  Outdoor 14.11 Pixel g4 turn / walk       n=30  (69 s) [regression: results/ 43%, original spline 43%, cubic here 43%, identical True]
+      raw=43% zoh=40% linear=47% quadratic=40% cubic=43% natural=43% pchip=43% akima=40% makima=43% smooth=53% sinc=40% lanczos=40% poly=40%
+  Indoor 15.11  LC29H g1 wave L / wave R   n=30  (67 s) [regression: results/ 50%, original spline 50%, cubic here 50%, identical True]
+      raw=50% zoh=50% linear=53% quadratic=50% cubic=50% natural=50% pchip=50% akima=50% makima=50% smooth=57% sinc=50% lanczos=50% poly=50%
+  Indoor 15.11  LC29H g2 arm up / knee up  n=30  (62 s) [regression: results/ 50%, original spline 50%, cubic here 50%, identical True]
+      raw=53% zoh=53% linear=50% quadratic=50% cubic=50% natural=50% pchip=50% akima=50% makima=50% smooth=43% sinc=50% lanczos=50% poly=50%
+  Indoor 15.11  LC29H g3 squat / stand up  n=30  (66 s) [regression: results/ 87%, original spline 87%, cubic here 87%, identical True]
+      raw=87% zoh=87% linear=87% quadratic=87% cubic=87% natural=87% pchip=87% akima=87% makima=87% smooth=87% sinc=87% lanczos=87% poly=87%
+  Indoor 15.11  LC29H g4 turn / walk       n=30  (60 s) [regression: results/ 60%, original spline 60%, cubic here 60%, identical True]
+      raw=63% zoh=60% linear=57% quadratic=60% cubic=60% natural=60% pchip=60% akima=60% makima=60% smooth=63% sinc=57% lanczos=60% poly=57%
+  Indoor 15.11  Pixel g1 wave L / wave R   n=30  (74 s) [regression: results/ 47%, original spline 47%, cubic here 47%, identical True]
+      raw=37% zoh=47% linear=50% quadratic=47% cubic=47% natural=47% pchip=50% akima=47% makima=47% smooth=47% sinc=43% lanczos=43% poly=47%
+  Indoor 15.11  Pixel g2 arm up / knee up  n=30  (73 s) [regression: results/ 50%, original spline 50%, cubic here 50%, identical True]
+      raw=60% zoh=47% linear=53% quadratic=50% cubic=50% natural=50% pchip=50% akima=50% makima=50% smooth=47% sinc=50% lanczos=50% poly=50%
+  Indoor 15.11  Pixel g3 squat / stand up  n=30  (76 s) [regression: results/ 37%, original spline 37%, cubic here 37%, identical True]
+      raw=43% zoh=43% linear=37% quadratic=37% cubic=37% natural=37% pchip=37% akima=37% makima=37% smooth=30% sinc=40% lanczos=37% poly=40%
+  Indoor 15.11  Pixel g4 turn / walk       n=30  (78 s) [regression: results/ 63%, original spline 63%, cubic here 63%, identical True]
+      raw=63% zoh=57% linear=70% quadratic=63% cubic=63% natural=63% pchip=63% akima=63% makima=63% smooth=73% sinc=63% lanczos=63% poly=60%
+  Outdoor 15.11 LC29H g1 wave L / wave R   n=30  (95 s) [regression: results/ 37%, original spline 37%, cubic here 37%, identical True]
+      raw=40% zoh=37% linear=40% quadratic=37% cubic=37% natural=37% pchip=40% akima=37% makima=37% smooth=47% sinc=40% lanczos=37% poly=40%
+  Outdoor 15.11 LC29H g2 arm up / knee up  n=30  (98 s) [regression: results/ 53%, original spline 53%, cubic here 53%, identical True]
+      raw=57% zoh=53% linear=60% quadratic=57% cubic=53% natural=53% pchip=57% akima=57% makima=60% smooth=57% sinc=53% lanczos=53% poly=53%
+  Outdoor 15.11 LC29H g3 squat / stand up  n=30  (98 s) [regression: results/ 47%, original spline 47%, cubic here 47%, identical True]
+      raw=43% zoh=43% linear=47% quadratic=47% cubic=47% natural=47% pchip=47% akima=43% makima=47% smooth=53% sinc=43% lanczos=47% poly=43%
+  Outdoor 15.11 LC29H g4 turn / walk       n=30  (100 s) [regression: results/ 57%, original spline 57%, cubic here 57%, identical True]
+      raw=53% zoh=53% linear=57% quadratic=57% cubic=57% natural=57% pchip=57% akima=57% makima=57% smooth=67% sinc=57% lanczos=57% poly=57%
+  Outdoor 15.11 Pixel g1 wave L / wave R   n=30  (76 s) [regression: results/ 47%, original spline 47%, cubic here 47%, identical True]
+      raw=57% zoh=53% linear=53% quadratic=53% cubic=47% natural=47% pchip=53% akima=53% makima=53% smooth=50% sinc=47% lanczos=47% poly=47%
+  Outdoor 15.11 Pixel g2 arm up / knee up  n=30  (75 s) [regression: results/ 63%, original spline 63%, cubic here 63%, identical True]
+      raw=60% zoh=63% linear=67% quadratic=63% cubic=63% natural=63% pchip=63% akima=63% makima=63% smooth=63% sinc=63% lanczos=63% poly=63%
+  Outdoor 15.11 Pixel g3 squat / stand up  n=30  (74 s) [regression: results/ 63%, original spline 63%, cubic here 63%, identical True]
+      raw=53% zoh=60% linear=63% quadratic=63% cubic=63% natural=63% pchip=63% akima=63% makima=63% smooth=63% sinc=60% lanczos=60% poly=60%
+  Outdoor 15.11 Pixel g4 turn / walk       n=30  (75 s) [regression: results/ 67%, original spline 67%, cubic here 67%, identical True]
+      raw=63% zoh=63% linear=60% quadratic=67% cubic=67% natural=67% pchip=63% akima=67% makima=63% smooth=63% sinc=67% lanczos=67% poly=67%
+
+== Regression (cubic spline here vs original _spline_c vs results/sensing/gestures_gpsense)
+  identical decisions cubic vs original spline: 48/48; mean results/ 55.8%, original 55.8%, cubic 55.8%
+
+== Table
+| GPSense, odbiornik | raw 1 Hz | zero-order hold | linear | quadratic B-spline | cubic spline | natural cubic spline | PCHIP | Akima | modified Akima | smoothing spline | sinc (FFT) | Lanczos-3 | polyphase FIR |
+|---|---|---|---|---|---|---|---|---|---|---|---|---|---|
+| LC29H, wzorzec k=0 | 52,6% | 53,3% | 53,9% | 54,2% | 54,0% | 54,0% | 53,5% | 53,0% | 53,6% | 53,8% | 53,8% | 53,5% | 53,8% |
+| Pixel, wzorzec k=0 | 55,5% | 55,0% | 55,0% | 55,1% | 55,0% | 55,1% | 54,1% | 54,4% | 54,5% | 54,6% | 54,5% | 54,7% | 54,5% |
+| LC29H, œrednio 10 wzorców | 52,4% | 52,1% | 53,1% | 52,5% | 52,6% | 52,6% | 52,9% | 52,8% | 52,9% | 52,6% | 52,5% | 52,5% | 52,6% |
+| Pixel, œrednio 10 wzorców | 53,7% | 53,9% | 54,6% | 54,2% | 54,4% | 54,4% | 54,2% | 54,4% | 54,3% | 54,8% | 54,4% | 54,3% | 54,5% |
+
+Trafnoœæ ³¹czna 24 par (6 sesji: Outdoor 24.10, Indoor 13.11, Indoor 14.11, Outdoor 14.11, Indoor 15.11, Outdoor 15.11); GPSense jak w gpsense_gestures.py, zmieniony tylko krok nadpróbkowania. * = ró¿nica vs surowe 1 Hz istotna (McNemar, Bonferroni 24 testów).
+
+== Detail
+  LC29H raw 1 Hz               505/960 = 52.6% (49.4%-55.7%); mean of pairs 54.0%; mean over templates 52.4%; outdoor 50.8%, indoor 56.2%; pairs better/worse 0/0; McNemar 0/0 p nan; pairs > chance (Bonf.) 1/24
+  LC29H zero-order hold        512/960 = 53.3% (50.2%-56.5%); mean of pairs 53.9%; mean over templates 52.1%; outdoor 51.9%, indoor 56.2%; pairs better/worse 5/6; McNemar 27/34 p 0.443; pairs > chance (Bonf.) 1/24
+  LC29H linear                 517/960 = 53.9% (50.7%-57.0%); mean of pairs 55.6%; mean over templates 53.1%; outdoor 51.9%, indoor 57.8%; pairs better/worse 12/5; McNemar 39/51 p 0.246; pairs > chance (Bonf.) 1/24
+  LC29H quadratic B-spline     520/960 = 54.2% (51.0%-57.3%); mean of pairs 55.2%; mean over templates 52.5%; outdoor 52.5%, indoor 57.5%; pairs better/worse 10/6; McNemar 29/44 p 0.101; pairs > chance (Bonf.) 1/24
+  LC29H cubic spline           518/960 = 54.0% (50.8%-57.1%); mean of pairs 55.1%; mean over templates 52.6%; outdoor 52.2%, indoor 57.5%; pairs better/worse 10/7; McNemar 32/45 p 0.171; pairs > chance (Bonf.) 1/24
+  LC29H natural cubic spline   518/960 = 54.0% (50.8%-57.1%); mean of pairs 55.1%; mean over templates 52.6%; outdoor 52.2%, indoor 57.5%; pairs better/worse 10/7; McNemar 32/45 p 0.171; pairs > chance (Bonf.) 1/24
+  LC29H PCHIP                  514/960 = 53.5% (50.4%-56.7%); mean of pairs 54.9%; mean over templates 52.9%; outdoor 51.6%, indoor 57.5%; pairs better/worse 10/7; McNemar 34/43 p 0.362; pairs > chance (Bonf.) 1/24
+  LC29H Akima                  509/960 = 53.0% (49.9%-56.2%); mean of pairs 54.4%; mean over templates 52.8%; outdoor 50.9%, indoor 57.2%; pairs better/worse 9/8; McNemar 35/39 p 0.728; pairs > chance (Bonf.) 1/24
+  LC29H modified Akima         515/960 = 53.6% (50.5%-56.8%); mean of pairs 55.0%; mean over templates 52.9%; outdoor 51.7%, indoor 57.5%; pairs better/worse 11/8; McNemar 33/43 p 0.302; pairs > chance (Bonf.) 1/24
+  LC29H smoothing spline       516/960 = 53.8% (50.6%-56.9%); mean of pairs 55.3%; mean over templates 52.6%; outdoor 52.0%, indoor 57.2%; pairs better/worse 12/7; McNemar 80/91 p 0.445; pairs > chance (Bonf.) 1/24
+  LC29H sinc (FFT)             516/960 = 53.8% (50.6%-56.9%); mean of pairs 54.9%; mean over templates 52.5%; outdoor 52.2%, indoor 56.9%; pairs better/worse 10/5; McNemar 41/52 p 0.3; pairs > chance (Bonf.) 1/24
+  LC29H Lanczos-3              514/960 = 53.5% (50.4%-56.7%); mean of pairs 54.3%; mean over templates 52.5%; outdoor 52.0%, indoor 56.6%; pairs better/worse 8/9; McNemar 36/45 p 0.374; pairs > chance (Bonf.) 1/24
+  LC29H polyphase FIR          516/960 = 53.8% (50.6%-56.9%); mean of pairs 54.9%; mean over templates 52.6%; outdoor 52.0%, indoor 57.2%; pairs better/worse 9/5; McNemar 40/51 p 0.294; pairs > chance (Bonf.) 1/24
+  Pixel raw 1 Hz               533/960 = 55.5% (52.4%-58.6%); mean of pairs 57.4%; mean over templates 53.7%; outdoor 53.1%, indoor 60.3%; pairs better/worse 0/0; McNemar 0/0 p nan; pairs > chance (Bonf.) 1/24
+  Pixel zero-order hold        528/960 = 55.0% (51.8%-58.1%); mean of pairs 56.6%; mean over templates 53.9%; outdoor 53.3%, indoor 58.4%; pairs better/worse 8/10; McNemar 39/34 p 0.64; pairs > chance (Bonf.) 1/24
+  Pixel linear                 528/960 = 55.0% (51.8%-58.1%); mean of pairs 56.7%; mean over templates 54.6%; outdoor 53.4%, indoor 58.1%; pairs better/worse 9/14; McNemar 56/51 p 0.699; pairs > chance (Bonf.) 1/24
+  Pixel quadratic B-spline     529/960 = 55.1% (51.9%-58.2%); mean of pairs 56.6%; mean over templates 54.2%; outdoor 53.6%, indoor 58.1%; pairs better/worse 8/14; McNemar 44/40 p 0.744; pairs > chance (Bonf.) 1/24
+  Pixel cubic spline           528/960 = 55.0% (51.8%-58.1%); mean of pairs 56.4%; mean over templates 54.4%; outdoor 53.4%, indoor 58.1%; pairs better/worse 8/12; McNemar 45/40 p 0.665; pairs > chance (Bonf.) 1/24
+  Pixel natural cubic spline   529/960 = 55.1% (51.9%-58.2%); mean of pairs 56.5%; mean over templates 54.4%; outdoor 53.6%, indoor 58.1%; pairs better/worse 8/11; McNemar 44/40 p 0.744; pairs > chance (Bonf.) 1/24
+  Pixel PCHIP                  519/960 = 54.1% (50.9%-57.2%); mean of pairs 55.7%; mean over templates 54.2%; outdoor 52.7%, indoor 56.9%; pairs better/worse 5/12; McNemar 54/40 p 0.18; pairs > chance (Bonf.) 1/24
+  Pixel Akima                  522/960 = 54.4% (51.2%-57.5%); mean of pairs 56.1%; mean over templates 54.4%; outdoor 52.8%, indoor 57.5%; pairs better/worse 7/13; McNemar 54/43 p 0.31; pairs > chance (Bonf.) 1/24
+  Pixel modified Akima         523/960 = 54.5% (51.3%-57.6%); mean of pairs 56.2%; mean over templates 54.3%; outdoor 53.0%, indoor 57.5%; pairs better/worse 6/11; McNemar 54/44 p 0.363; pairs > chance (Bonf.) 1/24
+  Pixel smoothing spline       524/960 = 54.6% (51.4%-57.7%); mean of pairs 56.1%; mean over templates 54.8%; outdoor 52.8%, indoor 58.1%; pairs better/worse 8/9; McNemar 99/90 p 0.561; pairs > chance (Bonf.) 1/24
+  Pixel sinc (FFT)             523/960 = 54.5% (51.3%-57.6%); mean of pairs 55.6%; mean over templates 54.4%; outdoor 53.0%, indoor 57.5%; pairs better/worse 6/15; McNemar 47/37 p 0.326; pairs > chance (Bonf.) 1/24
+  Pixel Lanczos-3              525/960 = 54.7% (51.5%-57.8%); mean of pairs 56.1%; mean over templates 54.3%; outdoor 53.1%, indoor 57.8%; pairs better/worse 8/13; McNemar 46/38 p 0.445; pairs > chance (Bonf.) 1/24
+  Pixel polyphase FIR          523/960 = 54.5% (51.3%-57.6%); mean of pairs 55.6%; mean over templates 54.5%; outdoor 53.0%, indoor 57.5%; pairs better/worse 6/16; McNemar 47/37 p 0.326; pairs > chance (Bonf.) 1/24
+
+Time: 4827 s

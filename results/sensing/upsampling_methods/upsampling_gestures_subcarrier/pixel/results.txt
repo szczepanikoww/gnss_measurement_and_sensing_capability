@@ -1,0 +1,19 @@
+Gestures - signal = subcarrier with different upsampling methods - Pixel
+========================================================================
+
+Pairs within one recording (interleaved A/B split, both ways, chance 50%), 6 sessions. Original classifier code; only the input matrix z is upsampled 1 Hz -> 25 Hz. raw 1 Hz = results/sensing/gestures_wifi_csi (regression).
+
+KEY NUMBERS (pooled accuracy, 95% Wilson CI; McNemar vs raw 1 Hz)
+  Pixel raw 1 Hz               752/960 = 78.3% (75.6%-80.8%); mean of pairs 78.8%; outdoor 77.8%, indoor 79.4%; pairs better/worse 0/0; McNemar 0/0 p nan; pairs > chance (Bonf.) 15/24
+  Pixel zero-order hold        751/960 = 78.2% (75.5%-80.7%); mean of pairs 78.4%; outdoor 77.8%, indoor 79.1%; pairs better/worse 5/7; McNemar 13/12 p 1; pairs > chance (Bonf.) 14/24
+  Pixel linear                 746/960 = 77.7% (75.0%-80.2%); mean of pairs 78.2%; outdoor 76.9%, indoor 79.4%; pairs better/worse 4/9; McNemar 27/21 p 0.471; pairs > chance (Bonf.) 14/24
+  Pixel quadratic B-spline     753/960 = 78.4% (75.7%-80.9%); mean of pairs 78.9%; outdoor 77.7%, indoor 80.0%; pairs better/worse 7/7; McNemar 18/19 p 1; pairs > chance (Bonf.) 14/24
+  Pixel cubic spline           752/960 = 78.3% (75.6%-80.8%); mean of pairs 78.8%; outdoor 77.5%, indoor 80.0%; pairs better/worse 7/7; McNemar 19/19 p 1; pairs > chance (Bonf.) 14/24
+  Pixel natural cubic spline   752/960 = 78.3% (75.6%-80.8%); mean of pairs 78.8%; outdoor 77.5%, indoor 80.0%; pairs better/worse 7/7; McNemar 19/19 p 1; pairs > chance (Bonf.) 14/24
+  Pixel PCHIP                  749/960 = 78.0% (75.3%-80.5%); mean of pairs 78.4%; outdoor 77.0%, indoor 80.0%; pairs better/worse 5/10; McNemar 20/17 p 0.743; pairs > chance (Bonf.) 14/24
+  Pixel Akima                  750/960 = 78.1% (75.4%-80.6%); mean of pairs 78.3%; outdoor 77.5%, indoor 79.4%; pairs better/worse 5/8; McNemar 23/21 p 0.88; pairs > chance (Bonf.) 14/24
+  Pixel modified Akima         747/960 = 77.8% (75.1%-80.3%); mean of pairs 78.1%; outdoor 77.2%, indoor 79.1%; pairs better/worse 5/8; McNemar 24/19 p 0.542; pairs > chance (Bonf.) 14/24
+  Pixel smoothing spline       714/960 = 74.4% (71.5%-77.0%); mean of pairs 74.9%; outdoor 74.1%, indoor 75.0%; pairs better/worse 3/16; McNemar 78/40 p 0.000598; pairs > chance (Bonf.) 14/24
+  Pixel sinc (FFT)             750/960 = 78.1% (75.4%-80.6%); mean of pairs 78.2%; outdoor 77.3%, indoor 79.7%; pairs better/worse 5/9; McNemar 22/20 p 0.878; pairs > chance (Bonf.) 14/24
+  Pixel Lanczos-3              750/960 = 78.1% (75.4%-80.6%); mean of pairs 78.6%; outdoor 77.3%, indoor 79.7%; pairs better/worse 6/7; McNemar 20/18 p 0.871; pairs > chance (Bonf.) 14/24
+  Pixel polyphase FIR          750/960 = 78.1% (75.4%-80.6%); mean of pairs 78.2%; outdoor 77.3%, indoor 79.7%; pairs better/worse 5/9; McNemar 22/20 p 0.878; pairs > chance (Bonf.) 14/24
