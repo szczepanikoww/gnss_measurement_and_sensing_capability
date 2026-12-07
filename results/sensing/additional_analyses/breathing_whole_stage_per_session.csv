@@ -1,0 +1,19 @@
+session,device,stages,hits,max_abs_error
+indoor 01.11,LC29H,2,2,0.042
+indoor 01.11,Pixel,2,1,16.685
+indoor 13.11,LC29H,2,2,0.004
+indoor 13.11,Pixel,2,2,0.015
+indoor 14.11,LC29H,4,4,0.115
+indoor 14.11,Pixel,4,4,0.103
+indoor 15.11 n1,LC29H,4,4,0.105
+indoor 15.11 n1,Pixel,4,4,0.194
+indoor 15.11 n2,LC29H,4,4,0.223
+indoor 15.11 n2,Pixel,4,4,0.166
+outdoor 14.11,LC29H,4,4,0.209
+outdoor 14.11,Pixel,4,4,0.233
+outdoor 15.11 n1,LC29H,4,4,0.242
+outdoor 15.11 n1,Pixel,4,4,0.254
+outdoor 15.11 n2,LC29H,4,4,0.141
+outdoor 15.11 n2,Pixel,4,4,0.19
+outdoor 24.10,LC29H,2,1,9.853
+outdoor 24.10,Pixel,2,2,0.005

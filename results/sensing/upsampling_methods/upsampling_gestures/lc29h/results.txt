@@ -5,7 +5,7 @@ GPSense exactly as gpsense_gestures.py (amplitude + carrier phase, GPS+BDS, sky 
 DTW against one template per class); only the 1 Hz -> 25 Hz step is replaced. Pairs within one recording, interleaved
 A/B split, both ways (chance 50%), 6 sessions. Main = template k 0 (as results/sensing/gestures_gpsense); also mean over 10 templates.
 Regression: cubic spline here = original spline, identical decisions in 48/48 recordings.
-Script: upsampling_gestures/scripts/gpsense_upsampling.py. Summary (Polish): upsampling_gestures/SUMMARY.md
+Script: scripts/sensing/gestures/upsampling/gpsense_upsampling.py. Summary: results/sensing/upsampling_methods/README.md
 
 KEY NUMBERS (pooled accuracy, 95% Wilson CI; McNemar vs raw 1 Hz)
 -----------

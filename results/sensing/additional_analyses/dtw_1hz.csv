@@ -1,0 +1,109 @@
+day,device,recording,pair,variant,n,accuracy
+ogrod 24.10,LC29H,g1,machniecie L / P,"DTW 1 Hz, mean distance to all templates",100,0.56
+ogrod 24.10,LC29H,g1,machniecie L / P,"DTW 1 Hz, 1-NN",100,0.65
+ogrod 24.10,LC29H,g2,reka / kolano,"DTW 1 Hz, mean distance to all templates",100,0.56
+ogrod 24.10,LC29H,g2,reka / kolano,"DTW 1 Hz, 1-NN",100,0.8
+ogrod 24.10,LC29H,g3,przysiad / wstawanie,"DTW 1 Hz, mean distance to all templates",100,0.99
+ogrod 24.10,LC29H,g3,przysiad / wstawanie,"DTW 1 Hz, 1-NN",100,0.99
+ogrod 24.10,LC29H,g4,obrot / chodzenie,"DTW 1 Hz, mean distance to all templates",100,0.73
+ogrod 24.10,LC29H,g4,obrot / chodzenie,"DTW 1 Hz, 1-NN",100,0.85
+ogrod 24.10,Pixel,g1,machniecie L / P,"DTW 1 Hz, mean distance to all templates",100,0.83
+ogrod 24.10,Pixel,g1,machniecie L / P,"DTW 1 Hz, 1-NN",100,0.7
+ogrod 24.10,Pixel,g2,reka / kolano,"DTW 1 Hz, mean distance to all templates",100,0.78
+ogrod 24.10,Pixel,g2,reka / kolano,"DTW 1 Hz, 1-NN",100,0.71
+ogrod 24.10,Pixel,g3,przysiad / wstawanie,"DTW 1 Hz, mean distance to all templates",100,1.0
+ogrod 24.10,Pixel,g3,przysiad / wstawanie,"DTW 1 Hz, 1-NN",100,1.0
+ogrod 24.10,Pixel,g4,obrot / chodzenie,"DTW 1 Hz, mean distance to all templates",100,0.82
+ogrod 24.10,Pixel,g4,obrot / chodzenie,"DTW 1 Hz, 1-NN",100,0.91
+pokoj 13.11,LC29H,g1,machniecie L / P,"DTW 1 Hz, mean distance to all templates",20,0.5
+pokoj 13.11,LC29H,g1,machniecie L / P,"DTW 1 Hz, 1-NN",20,0.6
+pokoj 13.11,LC29H,g2,reka / kolano,"DTW 1 Hz, mean distance to all templates",20,0.6
+pokoj 13.11,LC29H,g2,reka / kolano,"DTW 1 Hz, 1-NN",20,0.6
+pokoj 13.11,LC29H,g3,przysiad / wstawanie,"DTW 1 Hz, mean distance to all templates",20,1.0
+pokoj 13.11,LC29H,g3,przysiad / wstawanie,"DTW 1 Hz, 1-NN",20,1.0
+pokoj 13.11,LC29H,g4,obrot / chodzenie,"DTW 1 Hz, mean distance to all templates",20,0.95
+pokoj 13.11,LC29H,g4,obrot / chodzenie,"DTW 1 Hz, 1-NN",20,0.9
+pokoj 13.11,Pixel,g1,machniecie L / P,"DTW 1 Hz, mean distance to all templates",20,0.55
+pokoj 13.11,Pixel,g1,machniecie L / P,"DTW 1 Hz, 1-NN",20,0.5
+pokoj 13.11,Pixel,g2,reka / kolano,"DTW 1 Hz, mean distance to all templates",20,0.9
+pokoj 13.11,Pixel,g2,reka / kolano,"DTW 1 Hz, 1-NN",20,0.65
+pokoj 13.11,Pixel,g3,przysiad / wstawanie,"DTW 1 Hz, mean distance to all templates",20,1.0
+pokoj 13.11,Pixel,g3,przysiad / wstawanie,"DTW 1 Hz, 1-NN",20,1.0
+pokoj 13.11,Pixel,g4,obrot / chodzenie,"DTW 1 Hz, mean distance to all templates",20,0.7
+pokoj 13.11,Pixel,g4,obrot / chodzenie,"DTW 1 Hz, 1-NN",20,0.65
+pokoj 14.11,LC29H,g1,machniecie L / P,"DTW 1 Hz, mean distance to all templates",30,0.6666666666666666
+pokoj 14.11,LC29H,g1,machniecie L / P,"DTW 1 Hz, 1-NN",30,0.6
+pokoj 14.11,LC29H,g2,reka / kolano,"DTW 1 Hz, mean distance to all templates",30,0.8333333333333334
+pokoj 14.11,LC29H,g2,reka / kolano,"DTW 1 Hz, 1-NN",30,0.8666666666666667
+pokoj 14.11,LC29H,g3,przysiad / wstawanie,"DTW 1 Hz, mean distance to all templates",30,0.9666666666666667
+pokoj 14.11,LC29H,g3,przysiad / wstawanie,"DTW 1 Hz, 1-NN",30,0.7333333333333333
+pokoj 14.11,LC29H,g4,obrot / chodzenie,"DTW 1 Hz, mean distance to all templates",30,0.6333333333333333
+pokoj 14.11,LC29H,g4,obrot / chodzenie,"DTW 1 Hz, 1-NN",30,0.6666666666666666
+pokoj 14.11,Pixel,g1,machniecie L / P,"DTW 1 Hz, mean distance to all templates",30,0.6333333333333333
+pokoj 14.11,Pixel,g1,machniecie L / P,"DTW 1 Hz, 1-NN",30,0.6333333333333333
+pokoj 14.11,Pixel,g2,reka / kolano,"DTW 1 Hz, mean distance to all templates",30,0.7333333333333333
+pokoj 14.11,Pixel,g2,reka / kolano,"DTW 1 Hz, 1-NN",30,0.6
+pokoj 14.11,Pixel,g3,przysiad / wstawanie,"DTW 1 Hz, mean distance to all templates",30,1.0
+pokoj 14.11,Pixel,g3,przysiad / wstawanie,"DTW 1 Hz, 1-NN",30,1.0
+pokoj 14.11,Pixel,g4,obrot / chodzenie,"DTW 1 Hz, mean distance to all templates",30,0.9
+pokoj 14.11,Pixel,g4,obrot / chodzenie,"DTW 1 Hz, 1-NN",30,0.9333333333333333
+ogrod 14.11,LC29H,g1,machniecie L / P,"DTW 1 Hz, mean distance to all templates",30,0.8666666666666667
+ogrod 14.11,LC29H,g1,machniecie L / P,"DTW 1 Hz, 1-NN",30,0.8
+ogrod 14.11,LC29H,g2,reka / kolano,"DTW 1 Hz, mean distance to all templates",30,1.0
+ogrod 14.11,LC29H,g2,reka / kolano,"DTW 1 Hz, 1-NN",30,0.9
+ogrod 14.11,LC29H,g3,przysiad / wstawanie,"DTW 1 Hz, mean distance to all templates",30,1.0
+ogrod 14.11,LC29H,g3,przysiad / wstawanie,"DTW 1 Hz, 1-NN",30,1.0
+ogrod 14.11,LC29H,g4,obrot / chodzenie,"DTW 1 Hz, mean distance to all templates",30,0.7333333333333333
+ogrod 14.11,LC29H,g4,obrot / chodzenie,"DTW 1 Hz, 1-NN",30,0.7333333333333333
+ogrod 14.11,Pixel,g1,machniecie L / P,"DTW 1 Hz, mean distance to all templates",30,0.7333333333333333
+ogrod 14.11,Pixel,g1,machniecie L / P,"DTW 1 Hz, 1-NN",30,0.6666666666666666
+ogrod 14.11,Pixel,g2,reka / kolano,"DTW 1 Hz, mean distance to all templates",30,0.9333333333333333
+ogrod 14.11,Pixel,g2,reka / kolano,"DTW 1 Hz, 1-NN",30,1.0
+ogrod 14.11,Pixel,g3,przysiad / wstawanie,"DTW 1 Hz, mean distance to all templates",30,1.0
+ogrod 14.11,Pixel,g3,przysiad / wstawanie,"DTW 1 Hz, 1-NN",30,1.0
+ogrod 14.11,Pixel,g4,obrot / chodzenie,"DTW 1 Hz, mean distance to all templates",30,0.9
+ogrod 14.11,Pixel,g4,obrot / chodzenie,"DTW 1 Hz, 1-NN",30,0.9
+pokoj 15.11,LC29H,g1,machniecie L / P,"DTW 1 Hz, mean distance to all templates",30,0.5666666666666667
+pokoj 15.11,LC29H,g1,machniecie L / P,"DTW 1 Hz, 1-NN",30,0.6
+pokoj 15.11,LC29H,g2,reka / kolano,"DTW 1 Hz, mean distance to all templates",30,0.6666666666666666
+pokoj 15.11,LC29H,g2,reka / kolano,"DTW 1 Hz, 1-NN",30,0.43333333333333335
+pokoj 15.11,LC29H,g3,przysiad / wstawanie,"DTW 1 Hz, mean distance to all templates",30,0.9666666666666667
+pokoj 15.11,LC29H,g3,przysiad / wstawanie,"DTW 1 Hz, 1-NN",30,0.5
+pokoj 15.11,LC29H,g4,obrot / chodzenie,"DTW 1 Hz, mean distance to all templates",30,0.6333333333333333
+pokoj 15.11,LC29H,g4,obrot / chodzenie,"DTW 1 Hz, 1-NN",30,0.43333333333333335
+pokoj 15.11,Pixel,g1,machniecie L / P,"DTW 1 Hz, mean distance to all templates",30,0.6
+pokoj 15.11,Pixel,g1,machniecie L / P,"DTW 1 Hz, 1-NN",30,0.6333333333333333
+pokoj 15.11,Pixel,g2,reka / kolano,"DTW 1 Hz, mean distance to all templates",30,0.8333333333333334
+pokoj 15.11,Pixel,g2,reka / kolano,"DTW 1 Hz, 1-NN",30,0.8666666666666667
+pokoj 15.11,Pixel,g3,przysiad / wstawanie,"DTW 1 Hz, mean distance to all templates",30,0.9333333333333333
+pokoj 15.11,Pixel,g3,przysiad / wstawanie,"DTW 1 Hz, 1-NN",30,1.0
+pokoj 15.11,Pixel,g4,obrot / chodzenie,"DTW 1 Hz, mean distance to all templates",30,0.9666666666666667
+pokoj 15.11,Pixel,g4,obrot / chodzenie,"DTW 1 Hz, 1-NN",30,0.9333333333333333
+ogrod 15.11,LC29H,g1,machniecie L / P,"DTW 1 Hz, mean distance to all templates",30,0.7666666666666667
+ogrod 15.11,LC29H,g1,machniecie L / P,"DTW 1 Hz, 1-NN",30,0.5
+ogrod 15.11,LC29H,g2,reka / kolano,"DTW 1 Hz, mean distance to all templates",30,0.8333333333333334
+ogrod 15.11,LC29H,g2,reka / kolano,"DTW 1 Hz, 1-NN",30,0.8333333333333334
+ogrod 15.11,LC29H,g3,przysiad / wstawanie,"DTW 1 Hz, mean distance to all templates",30,1.0
+ogrod 15.11,LC29H,g3,przysiad / wstawanie,"DTW 1 Hz, 1-NN",30,1.0
+ogrod 15.11,LC29H,g4,obrot / chodzenie,"DTW 1 Hz, mean distance to all templates",30,0.9333333333333333
+ogrod 15.11,LC29H,g4,obrot / chodzenie,"DTW 1 Hz, 1-NN",30,1.0
+ogrod 15.11,Pixel,g1,machniecie L / P,"DTW 1 Hz, mean distance to all templates",30,0.9
+ogrod 15.11,Pixel,g1,machniecie L / P,"DTW 1 Hz, 1-NN",30,0.8
+ogrod 15.11,Pixel,g2,reka / kolano,"DTW 1 Hz, mean distance to all templates",30,0.8333333333333334
+ogrod 15.11,Pixel,g2,reka / kolano,"DTW 1 Hz, 1-NN",30,0.9
+ogrod 15.11,Pixel,g3,przysiad / wstawanie,"DTW 1 Hz, mean distance to all templates",30,1.0
+ogrod 15.11,Pixel,g3,przysiad / wstawanie,"DTW 1 Hz, 1-NN",30,1.0
+ogrod 15.11,Pixel,g4,obrot / chodzenie,"DTW 1 Hz, mean distance to all templates",30,0.8333333333333334
+ogrod 15.11,Pixel,g4,obrot / chodzenie,"DTW 1 Hz, 1-NN",30,0.9
+Outdoor 24.10,LC29H,8 classes,S3,"DTW 1 Hz, 8 classes S3",400,0.1175
+Indoor 13.11,LC29H,8 classes,S3,"DTW 1 Hz, 8 classes S3",80,0.075
+Indoor 14.11,LC29H,8 classes,S3,"DTW 1 Hz, 8 classes S3",120,0.075
+Outdoor 14.11,LC29H,8 classes,S3,"DTW 1 Hz, 8 classes S3",120,0.06666666666666667
+Indoor 15.11,LC29H,8 classes,S3,"DTW 1 Hz, 8 classes S3",120,0.1
+Outdoor 15.11,LC29H,8 classes,S3,"DTW 1 Hz, 8 classes S3",120,0.125
+Outdoor 24.10,Pixel,8 classes,S3,"DTW 1 Hz, 8 classes S3",400,0.115
+Indoor 13.11,Pixel,8 classes,S3,"DTW 1 Hz, 8 classes S3",80,0.1875
+Indoor 14.11,Pixel,8 classes,S3,"DTW 1 Hz, 8 classes S3",120,0.15
+Outdoor 14.11,Pixel,8 classes,S3,"DTW 1 Hz, 8 classes S3",120,0.15
+Indoor 15.11,Pixel,8 classes,S3,"DTW 1 Hz, 8 classes S3",120,0.125
+Outdoor 15.11,Pixel,8 classes,S3,"DTW 1 Hz, 8 classes S3",120,0.18333333333333332

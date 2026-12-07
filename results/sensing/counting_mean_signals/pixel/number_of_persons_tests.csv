@@ -1,4 +1,4 @@
 place,device,test,value,p_value
 indoor 17.10,Pixel,"number of persons 1/2/3, nearest centroid, leave-one-out",40%,
 indoor 17.10,Pixel,Spearman: response vs number of persons,-0.42,0.12
-outdoor 24.10,Pixel,"1 vs 2 persons, nearest centroid, leave-one-out (chance 50%)",60% (6/10),0.381
+outdoor 24.10,Pixel,"1 vs 2 persons, mean of the 3 signals with the largest drop (chosen in each fold), nearest centroid, leave-one-out (chance 50%)",50% (5/10),0.605

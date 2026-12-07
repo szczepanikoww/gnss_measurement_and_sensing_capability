@@ -1,0 +1,28 @@
+auc_rotation.py v1 - 2026-12-03 22:32; permutacje 2000; metoda = gestures_csi.ocena_klasy
+
+=== 1710_g4 | LC29H | signals 28 | turn L 50, turn R 50, walking 100
+  Turn (L+R) vs walking: AUC 0.61 (95% CI Hanley-McNeil 0.53-0.68; n 100 / 100); H5 directions: r1->r2 0.62, r2->r1 0.58
+  H1/H2 null distribution (permutations): mean 0.499, 2,5-97,5% 0.41-0.59; P(null <= obs) 0.990, two-sided p 0.023
+  H3 cos(char. L, char. R): r1 -0.27, r2 -0.39 (< 0 = opposite patterns); AUC separately: L vs walking 0.72, R vs walking 0.59
+  H4 cos(char. turn, char. walking): r1 -0.10, r2 +0.06; energy of the characteristics (z-score norm): turn 3.3, walking 6.2, rest (mean over the same number of windows) 2.0
+
+=== 1710_g4 | Pixel | signals 41 | turn L 50, turn R 50, walking 100
+  Turn (L+R) vs walking: AUC 0.60 (95% CI Hanley-McNeil 0.53-0.68; n 100 / 100); H5 directions: r1->r2 0.59, r2->r1 0.60
+  H1/H2 null distribution (permutations): mean 0.500, 2,5-97,5% 0.41-0.59; P(null <= obs) 0.985, two-sided p 0.031
+  H3 cos(char. L, char. R): r1 -0.14, r2 -0.49 (< 0 = opposite patterns); AUC separately: L vs walking 0.50, R vs walking 0.66
+  H4 cos(char. turn, char. walking): r1 +0.19, r2 +0.01; energy of the characteristics (z-score norm): turn 2.7, walking 4.3, rest (mean over the same number of windows) 2.3
+
+=== 2410_g4 | LC29H | signals 55 | turn L 26, turn R 24, walking 50
+  Turn (L+R) vs walking: AUC 0.37 (95% CI Hanley-McNeil 0.26-0.48; n 50 / 50); H5 directions: r1->r2 0.19, r2->r1 0.56
+  H1/H2 null distribution (permutations): mean 0.500, 2,5-97,5% 0.38-0.62; P(null <= obs) 0.016, two-sided p 0.032
+  H3 cos(char. L, char. R): r1 +0.00, r2 +0.26 (< 0 = opposite patterns); AUC separately: L vs walking 0.54, R vs walking 0.35
+  H4 cos(char. turn, char. walking): r1 +0.26, r2 +0.05; energy of the characteristics (z-score norm): turn 6.3, walking 14.7, rest (mean over the same number of windows) 3.6
+
+=== 2410_g4 | Pixel | signals 42 | turn L 26, turn R 24, walking 50
+  Turn (L+R) vs walking: AUC 0.53 (95% CI Hanley-McNeil 0.42-0.65; n 50 / 50); H5 directions: r1->r2 0.39, r2->r1 0.67
+  H1/H2 null distribution (permutations): mean 0.498, 2,5-97,5% 0.38-0.62; P(null <= obs) 0.725, two-sided p 0.557
+  H3 cos(char. L, char. R): r1 -0.02, r2 +0.48 (< 0 = opposite patterns); AUC separately: L vs walking 0.64, R vs walking 0.49
+  H4 cos(char. turn, char. walking): r1 +0.22, r2 -0.07; energy of the characteristics (z-score norm): turn 6.3, walking 13.6, rest (mean over the same number of windows) 3.3
+
+How to read: H1 is confirmed when the observed AUC lies within 2.5-97.5% of the null distribution. H3 - when cos(L, R) < 0 and the AUC of L / R computed separately is higher than the pooled AUC (pooling opposite classes destroys the characteristic). H4 - when cos(turn, walking) > 0 and walking energy > turning energy. Several hypotheses may act at once; describe in the thesis those that the data confirm.
+Time: 10 s; results: results\sensing\additional_analyses\turn_vs_walk_window_6s

@@ -1,0 +1,63 @@
+Reconstructed GPSense ablation, pairs within a recording (chance 50%); one-template variants averaged over 10 template choices, variant (d) = 5 templates per class (averaged DTW distance)
+  ogrod 24.10  LC29H  g1 machniecie L / P       n 100 | base 50%  (a) 50%  (b) 52%  (c) 49%  (d) 51%  all: 51%   [117 s]
+  ogrod 24.10  LC29H  g2 reka / kolano          n 100 | base 50%  (a) 50%  (b) 50%  (c) 50%  (d) 47%  all: 43%   [235 s]
+  ogrod 24.10  LC29H  g3 przysiad / wstawanie   n 100 | base 54%  (a) 53%  (b) 55%  (c) 60%  (d) 41%  all: 46%   [349 s]
+  ogrod 24.10  LC29H  g4 obrot / chodzenie      n 100 | base 48%  (a) 49%  (b) 50%  (c) 48%  (d) 50%  all: 37%   [457 s]
+  ogrod 24.10  Pixel  g1 machniecie L / P       n 100 | base 52%  (a) 50%  (b) 48%  (c) 50%  (d) 49%  all: 47%   [556 s]
+  ogrod 24.10  Pixel  g2 reka / kolano          n 100 | base 50%  (a) 50%  (b) 49%  (c) 50%  (d) 42%  all: 40%   [657 s]
+  ogrod 24.10  Pixel  g3 przysiad / wstawanie   n 100 | base 54%  (a) 56%  (b) 57%  (c) 57%  (d) 51%  all: 58%   [757 s]
+  ogrod 24.10  Pixel  g4 obrot / chodzenie      n 100 | base 49%  (a) 48%  (b) 49%  (c) 48%  (d) 41%  all: 43%   [850 s]
+  pokoj 13.11  LC29H  g1 machniecie L / P       n  20 | base 67%  (a) 57%  (b) 66%  (c) 71%  (d) 70%  all: 65%   [865 s]
+  pokoj 13.11  LC29H  g2 reka / kolano          n  20 | base 58%  (a) 64%  (b) 53%  (c) 46%  (d) 70%  all: 60%   [881 s]
+  pokoj 13.11  LC29H  g3 przysiad / wstawanie   n  20 | base 64%  (a) 83%  (b) 74%  (c) 64%  (d) 65%  all: 85%   [896 s]
+  pokoj 13.11  LC29H  g4 obrot / chodzenie      n  20 | base 61%  (a) 72%  (b) 48%  (c) 55%  (d) 70%  all: 65%   [912 s]
+  pokoj 13.11  Pixel  g1 machniecie L / P       n  20 | base 51%  (a) 36%  (b) 39%  (c) 59%  (d) 50%  all: 40%   [932 s]
+  pokoj 13.11  Pixel  g2 reka / kolano          n  20 | base 44%  (a) 46%  (b) 50%  (c) 46%  (d) 55%  all: 65%   [952 s]
+  pokoj 13.11  Pixel  g3 przysiad / wstawanie   n  20 | base 70%  (a) 81%  (b) 77%  (c) 66%  (d) 90%  all: 70%   [971 s]
+  pokoj 13.11  Pixel  g4 obrot / chodzenie      n  20 | base 44%  (a) 52%  (b) 58%  (c) 44%  (d) 60%  all: 65%   [985 s]
+  pokoj 14.11  LC29H  g1 machniecie L / P       n  30 | base 41%  (a) 41%  (b) 45%  (c) 42%  (d) 50%  all: 50%   [1006 s]
+  pokoj 14.11  LC29H  g2 reka / kolano          n  30 | base 49%  (a) 57%  (b) 56%  (c) 63%  (d) 47%  all: 70%   [1032 s]
+  pokoj 14.11  LC29H  g3 przysiad / wstawanie   n  30 | base 68%  (a) 72%  (b) 67%  (c) 79%  (d) 77%  all: 77%   [1055 s]
+  pokoj 14.11  LC29H  g4 obrot / chodzenie      n  30 | base 56%  (a) 56%  (b) 62%  (c) 50%  (d) 63%  all: 53%   [1076 s]
+  pokoj 14.11  Pixel  g1 machniecie L / P       n  30 | base 52%  (a) 52%  (b) 54%  (c) 52%  (d) 63%  all: 50%   [1104 s]
+  pokoj 14.11  Pixel  g2 reka / kolano          n  30 | base 47%  (a) 52%  (b) 52%  (c) 52%  (d) 60%  all: 57%   [1122 s]
+  pokoj 14.11  Pixel  g3 przysiad / wstawanie   n  30 | base 86%  (a) 85%  (b) 88%  (c) 79%  (d) 83%  all: 70%   [1146 s]
+  pokoj 14.11  Pixel  g4 obrot / chodzenie      n  30 | base 68%  (a) 64%  (b) 69%  (c) 64%  (d) 80%  all: 73%   [1175 s]
+  ogrod 14.11  LC29H  g1 machniecie L / P       n  30 | base 60%  (a) 49%  (b) 61%  (c) 58%  (d) 70%  all: 37%   [1206 s]
+  ogrod 14.11  LC29H  g2 reka / kolano          n  30 | base 52%  (a) 50%  (b) 52%  (c) 58%  (d) 57%  all: 43%   [1236 s]
+  ogrod 14.11  LC29H  g3 przysiad / wstawanie   n  30 | base 60%  (a) 44%  (b) 48%  (c) 70%  (d) 53%  all: 57%   [1268 s]
+  ogrod 14.11  LC29H  g4 obrot / chodzenie      n  30 | base 48%  (a) 58%  (b) 50%  (c) 49%  (d) 43%  all: 57%   [1299 s]
+  ogrod 14.11  Pixel  g1 machniecie L / P       n  30 | base 46%  (a) 46%  (b) 51%  (c) 61%  (d) 47%  all: 47%   [1329 s]
+  ogrod 14.11  Pixel  g2 reka / kolano          n  30 | base 62%  (a) 56%  (b) 66%  (c) 60%  (d) 67%  all: 67%   [1357 s]
+  ogrod 14.11  Pixel  g3 przysiad / wstawanie   n  30 | base 60%  (a) 61%  (b) 61%  (c) 68%  (d) 73%  all: 83%   [1386 s]
+  ogrod 14.11  Pixel  g4 obrot / chodzenie      n  30 | base 48%  (a) 51%  (b) 55%  (c) 49%  (d) 50%  all: 53%   [1414 s]
+  pokoj 15.11  LC29H  g1 machniecie L / P       n  30 | base 50%  (a) 48%  (b) 51%  (c) 47%  (d) 57%  all: 53%   [1441 s]
+  pokoj 15.11  LC29H  g2 reka / kolano          n  30 | base 53%  (a) 51%  (b) 54%  (c) 50%  (d) 70%  all: 57%   [1461 s]
+  pokoj 15.11  LC29H  g3 przysiad / wstawanie   n  30 | base 54%  (a) 61%  (b) 53%  (c) 56%  (d) 70%  all: 87%   [1483 s]
+  pokoj 15.11  LC29H  g4 obrot / chodzenie      n  30 | base 48%  (a) 49%  (b) 51%  (c) 52%  (d) 60%  all: 53%   [1503 s]
+  pokoj 15.11  Pixel  g1 machniecie L / P       n  30 | base 51%  (a) 50%  (b) 52%  (c) 54%  (d) 43%  all: 40%   [1532 s]
+  pokoj 15.11  Pixel  g2 reka / kolano          n  30 | base 45%  (a) 59%  (b) 51%  (c) 51%  (d) 50%  all: 83%   [1562 s]
+  pokoj 15.11  Pixel  g3 przysiad / wstawanie   n  30 | base 62%  (a) 60%  (b) 60%  (c) 61%  (d) 47%  all: 63%   [1592 s]
+  pokoj 15.11  Pixel  g4 obrot / chodzenie      n  30 | base 63%  (a) 63%  (b) 66%  (c) 62%  (d) 77%  all: 63%   [1621 s]
+  ogrod 15.11  LC29H  g1 machniecie L / P       n  30 | base 46%  (a) 52%  (b) 53%  (c) 51%  (d) 40%  all: 53%   [1654 s]
+  ogrod 15.11  LC29H  g2 reka / kolano          n  30 | base 51%  (a) 47%  (b) 47%  (c) 50%  (d) 43%  all: 67%   [1689 s]
+  ogrod 15.11  LC29H  g3 przysiad / wstawanie   n  30 | base 56%  (a) 58%  (b) 55%  (c) 56%  (d) 50%  all: 47%   [1725 s]
+  ogrod 15.11  LC29H  g4 obrot / chodzenie      n  30 | base 49%  (a) 54%  (b) 56%  (c) 53%  (d) 70%  all: 43%   [1758 s]
+  ogrod 15.11  Pixel  g1 machniecie L / P       n  30 | base 46%  (a) 45%  (b) 49%  (c) 51%  (d) 47%  all: 50%   [1789 s]
+  ogrod 15.11  Pixel  g2 reka / kolano          n  30 | base 59%  (a) 58%  (b) 56%  (c) 56%  (d) 67%  all: 73%   [1819 s]
+  ogrod 15.11  Pixel  g3 przysiad / wstawanie   n  30 | base 67%  (a) 60%  (b) 55%  (c) 61%  (d) 60%  all: 50%   [1848 s]
+  ogrod 15.11  Pixel  g4 obrot / chodzenie      n  30 | base 56%  (a) 59%  (b) 51%  (c) 50%  (d) 63%  all: 40%   [1878 s]
+
+Mean over the 24 pairs (6 sessions x 4 pairs) per device, pooled accuracy with Wilson interval:
+  LC29H  base                     mean over pairs 53.9%, pooled 52.6% (49.4%-55.7%); machniecie L / P 52%, obrot / chodzenie 52%, przysiad / wstawanie 59%, reka / kolano 52%
+  LC29H  (a) all systems          mean over pairs 55.3%, pooled 53.3% (50.2%-56.5%); machniecie L / P 50%, obrot / chodzenie 56%, przysiad / wstawanie 62%, reka / kolano 53%
+  LC29H  (b) whole sky            mean over pairs 54.6%, pooled 53.5% (50.4%-56.7%); machniecie L / P 55%, obrot / chodzenie 53%, przysiad / wstawanie 59%, reka / kolano 52%
+  LC29H  (c) every signal         mean over pairs 55.4%, pooled 54.2% (51.0%-57.3%); machniecie L / P 53%, obrot / chodzenie 51%, przysiad / wstawanie 64%, reka / kolano 53%
+  LC29H  (d) several templates    mean over pairs 57.7%, pooled 54.2% (51.0%-57.3%); machniecie L / P 56%, obrot / chodzenie 59%, przysiad / wstawanie 59%, reka / kolano 56%
+  LC29H  all: (a)+(b)+(c)+(d)     mean over pairs 56.5%, pooled 52.4% (49.2%-55.5%); machniecie L / P 52%, obrot / chodzenie 51%, przysiad / wstawanie 66%, reka / kolano 57%
+  Pixel  base                     mean over pairs 55.5%, pooled 54.4% (51.2%-57.5%); machniecie L / P 50%, obrot / chodzenie 55%, przysiad / wstawanie 67%, reka / kolano 51%
+  Pixel  (a) all systems          mean over pairs 55.9%, pooled 54.7% (51.5%-57.8%); machniecie L / P 47%, obrot / chodzenie 56%, przysiad / wstawanie 67%, reka / kolano 54%
+  Pixel  (b) whole sky            mean over pairs 56.8%, pooled 55.1% (51.8%-58.1%); machniecie L / P 49%, obrot / chodzenie 58%, przysiad / wstawanie 66%, reka / kolano 54%
+  Pixel  (c) every signal         mean over pairs 56.2%, pooled 54.8% (51.6%-57.9%); machniecie L / P 55%, obrot / chodzenie 53%, przysiad / wstawanie 65%, reka / kolano 52%
+  Pixel  (d) several templates    mean over pairs 58.9%, pooled 54.9% (51.7%-58.0%); machniecie L / P 50%, obrot / chodzenie 62%, przysiad / wstawanie 67%, reka / kolano 57%
+  Pixel  all: (a)+(b)+(c)+(d)     mean over pairs 58.0%, pooled 54.7% (51.5%-57.8%); machniecie L / P 46%, obrot / chodzenie 56%, przysiad / wstawanie 66%, reka / kolano 64%

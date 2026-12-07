@@ -1,0 +1,13 @@
+Counting, garden 24.10 (1 vs 2 persons, random order, chance 50%): time control for the
+mean-of-three-signals classifier. mean3 = method as described in the thesis; qb2 = reproduction of
+counting_all_signals_garden.py (all-signal change vector), the source of the 70% / 60% used so far.
+LC29H: 10 events (N1 5, N2 5), 9 rests (labels {np.int64(1): np.int64(5), np.int64(2): np.int64(4)}), 58 signals in >= 80% of events; three signals chosen on all events: ['GPS 3 L1', 'BDS 28 L1', 'GLO 67 L1']
+  mean3 number of persons 40% (4/10, Wilson 17%-69%), perm p 0.772
+  mean3 time control      56% (5/9, Wilson 27%-81%), perm p 0.568
+  qb2   number of persons 70% (7/10, Wilson 40%-89%), perm p 0.203
+  qb2   time control      67% (6/9, Wilson 35%-88%), perm p 0.284
+Pixel: 10 events (N1 5, N2 5), 9 rests (labels {np.int64(1): np.int64(5), np.int64(2): np.int64(4)}), 44 signals in >= 80% of events; three signals chosen on all events: ['BDS 28 L1', 'GPS 32 L1', 'GAL 15 L1']
+  mean3 number of persons 50% (5/10, Wilson 24%-76%), perm p 0.605
+  mean3 time control      67% (6/9, Wilson 35%-88%), perm p 0.366
+  qb2   number of persons 60% (6/10, Wilson 31%-83%), perm p 0.397
+  qb2   time control      56% (5/9, Wilson 27%-81%), perm p 0.420

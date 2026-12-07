@@ -147,9 +147,9 @@ epochs per recording.
 
 ## 2026-10-13: goal 1, robust accuracy table (Kraków 05.10 / 06.10, open sky 03.10 / 04.10)
 
-Used in: `scripts/figures_thesis.py`, figures `c1_summary` and `c1_rtk_vs_ppk` (numbers typed into the code).
+Used in: `scripts/figures/figures_thesis.py`, figures `c1_summary` and `c1_rtk_vs_ppk` (numbers typed into the code).
 
-Horizontal error percentiles computed by `scripts/stat_robust.py` from the `.pos` files in `measurement_accuracy/`.
+Horizontal error percentiles computed by `scripts/measurement_accuracy/stat_robust.py` from the `.pos` files in `measurement_accuracy/`.
 Reference: Kraków = ground truth (`measurement_accuracy/reference/reference.md`); open sky = median of RTK Fix of the
 same session. The script printed to the console and wrote `stat_robust.txt` on the Raspberry Pi. That file is not in
 this repository, but the input `.pos` files are, so the numbers can be recomputed.
@@ -171,7 +171,7 @@ LC29H for 03.10 was computed later (16.11, `rtklib_0310.sh`). It is described in
 
 ## 2026-10-17: room setup and shadow geometry
 
-Used in: `scripts/figures_setup.py`, caption of `s1_room_setup`.
+Used in: `scripts/figures/figures_setup.py`, caption of `s1_room_setup`.
 
 - Room on the 1st floor, window facing SW. The light stand stood 2.0 m from the glass, on the axis of the window.
 - Window closed, no curtains. Glass 90 × 120 cm; lower edge 100 cm and upper edge 220 cm above the floor.
@@ -186,9 +186,9 @@ These are manual measurements. There is no data file for them.
 
 ## 2026-10-23: people counting indoors (17.10, `room_session_1/people_counting_1_2_3_persons`)
 
-Used in: `scripts/figures_thesis.py`, figure `n3_best_method`, indoor bars (numbers typed into the code).
+Used in: `scripts/figures/figures_thesis.py`, figure `n3_best_method`, indoor bars (numbers typed into the code).
 
-Computed by `scripts/people_b.py`, which prints its results only to the console. Method: delta C/N0 against the
+Computed by `scripts/sensing/counting/counting_mean_signals_room.py`, which prints its results only to the console. Method: delta C/N0 against the
 neighbouring rest periods, 3 signals chosen leave-one-out, threshold from 86 pseudo-events of the background (5%
 false alarms).
 
@@ -203,7 +203,7 @@ were recorded in blocks, so the LC29H result is confounded with recording time.
 
 ## 2026-10-24: garden setup and people counting outdoors (`outdoor_session_1`)
 
-Used in: `scripts/figures_setup.py`, caption of `s2_garden_setup`; `scripts/figures_thesis.py`, figure
+Used in: `scripts/figures/figures_setup.py`, caption of `s2_garden_setup`; `scripts/figures/figures_thesis.py`, figure
 `n3_best_method`, outdoor bars.
 
 Setup:
@@ -211,7 +211,7 @@ Setup:
 - Background / rest position 4 m from the stand on the side opposite to the axis (NE). From there a 179 cm person
   blocks only elevations below about 10°.
 
-People counting (1 vs 2 persons, random order, 5 events each) was computed by `scripts/quick_b2.py`, which prints
+People counting (1 vs 2 persons, random order, 5 events each) was computed by `scripts/sensing/counting/counting_all_signals_garden.py`, which prints
 only to the console. The method is the same as for 17.10.
 
 | | LC29H | Pixel |
@@ -220,9 +220,12 @@ only to the console. The method is the same as for 17.10.
 | 2 persons: AUC vs background | 0.71 | 0.60 |
 | Classification 1 vs 2 (chance 50%) | 70% (p 0.24) | 60% (p 0.38) |
 
+Note: the classification row uses the vector of C/N0 changes of all signals, not the mean of three signals; the
+mean of three signals gives 40% / 50% (entry 2026-12-05, used in `results/sensing/counting_mean_signals/`).
+
 ## 2026-11-01: Pixel warm-up indoors (`room_session_breathing_only`)
 
-Used in: `results/indoor_measurements/indoor_positioning/pixel/results.txt`; `scripts/figures_thesis.py`, figure
+Used in: `results/indoor_measurements/indoor_positioning/pixel/results.txt`; `scripts/figures/figures_thesis.py`, figure
 `c2_availability`, panel (b).
 
 Before the breathing recording in the room I read the number of signals off the GnssLogger screen (Measurements tab).
@@ -247,8 +250,8 @@ Start Log is pressed, so the warm-up is not in the Pixel logs.
 
 ## 2026-11-14: breathing rate without training, test day 14.11
 
-Used in: `results/sensing/breathing_rate/lc29h/results.txt` and `.../pixel/results.txt`; `scripts/ci_sensing.py`
-(the value 15/16 is typed into the code).
+Used in: `scripts/sensing/ci_sensing.py` (the value 15/16 is typed into the code). **No longer used:** the repository
+code gives 16/16 for this day, see the entry 2026-12-03 (chapter 6); `results/sensing/breathing_rate/` reports 16/16.
 
 Recordings: `sensing/room_session_3/breathing_90s_stages` and `sensing/outdoor_session_2/breathing_90s_stages`
 (seated, sternum 50 cm from the antennas). Blind breathing rate from the combined spectrum (`methods.md` 5.2), one
@@ -280,3 +283,91 @@ How the satellite was chosen:
 
 This choice was made after the earlier results had been seen. It is therefore always reported as a post-hoc variant.
 There is no overall significance test, only the comparison with a random candidate.
+
+## 2026-12-03: goal 1 - accuracy table with 900 s blocks, PPK repeated
+
+Used in: chapter 4 (table `tab:acc_realtime`, figure `c1_cdf`, section on PPK). Scripts: `figures_goal1_v5.py`
+(goal-1 figure code of the thesis, not in this repository; imports v4 and `thesis_style`), `scripts/measurement_accuracy/ppk_rtklib.ps1`, `scripts/measurement_accuracy/ppk_stats.py`.
+
+Table 4.1 (`results/measurement_accuracy/receiver_positioning/accuracy_table/`):
+- block bootstrap with 900 s blocks instead of 60 s (wrong-Fix episodes last 7-15 min); 600 s as a check;
+- every row has its share of the session (epochs / session length); the LC29H files have no gaps, so the Fix share
+  does not change; the Pixel covers 96.9 / 89.4 / 93.8 / 95.8% of the sessions;
+- the Pixel chipset fix is trimmed to the LC29H session window: on 03.10 the phone log started ~7 min earlier
+  (3900 epochs, 409 outside the session, 1 duplicate -> 3490); H50 under open sky 1.02 -> 1.10 m;
+- wrong Fix: no Fix epoch has an error between 0.5 and 1 m in any session, so ">0.5 m" and ">1 m" give the same
+  shares (05.10: 869 of 5078 = 17.1%; 06.10: 1113 of 7472 = 14.9%; 04.10: 6711 of 14470 = 46.4%).
+
+PPK (`results/measurement_accuracy/rtklib_ppk/README.md`):
+- control runs: LC29H with GPS L1 + Galileo E1 only; Pixel without ambiguity
+  resolution, C/N0 mask 25 and none; decision rule written down before the results (in that README);
+- while checking an implausible control result (4.3 satellites under open sky), it turned out that the
+  `misc-rnxopt2 = -GL5X -EL1X -CL5X` of every PPK config fits only the 05.10 base; the 03.10 and 06.10 VRS files use
+  GPS L5Q, Galileo L1C/L5Q, BeiDou L5P, so Galileo, GPS L5 and BeiDou B2a of the base were dropped without an error.
+  `ppk_rtklib.ps1` now selects the codes per base; all PPK runs repeated (Windows RTKLIB EX 2.5.1 for every day;
+  the old Krakow LC29H runs came from the Raspberry Pi build 3aedf054 and are not reproduced exactly);
+- results: LC29H 03.10 Fix 89%, H50 1.3 cm (live RTK 97%, 1.1 cm); Krakow Fix 28% / 8%, H50 Fix 8.6 cm / 4.8 m;
+  L1/E1 control worse everywhere; Pixel float 0.78-0.95 m under open sky, ~55 m in Krakow.
+- input files for the runs were unpacked from the repository zips to a temporary folder (not kept).
+
+## 2026-12-03: chapter 6 - additional analyses (summaries, time leak, gesture window, ablation, geometric groups)
+
+Used in: chapter 6 (gestures on another day, breathing, counting, Bonferroni, time leak of 17.10). Outputs:
+`results/sensing/additional_analyses/` (README there). Scripts: `scripts/sensing/aggregate_sensing_results.py` (summaries of
+existing result files, no new model), `scripts/sensing/gestures/gestures_time_leak.py`, `scripts/sensing/gestures/gestures_csi_window6.py` and
+`scripts/sensing/gestures/auc_rotation_window6.py`. The last three read the raw data through `INZ_ROOT` (author's
+layout).
+
+- Gestures, 8 classes on another day, mean over the 6 test days (t-interval, days as units), all-signal pattern,
+  S3: LC29H 37.5% (24.1-51.0%), Pixel 33.8% (24.8-42.9%); S1: 31.3% / 30.2%. Reconstructed GPSense S3: 11.4% / 12.1%.
+- Breathing in 60 s windows, with false detections split into the empty background (`tlo_*`) and free breathing
+  (`obecnosc*`): see `breathing_windows.csv`. Outdoors M1 0.59 /min, hits 77-89%, empty background 19-30%;
+  combined spectrum 62-79% hits, mean error 2.4-4.3 /min, empty background 6-9%.
+- Combined spectrum, whole stages, computed from `windows.csv` of `breathing_periodicity.py`: 14.11 16/16,
+  15.11 32/32. The 15/16 of the entry 2026-11-14 (`oddech_1411.py`, not in this repository) is not reproduced by
+  the repository code and is no longer used.
+- Gesture window +1..+6 s in `gestures_csi.py` / `auc_rotation.py` (was +1..+5 s): per-class AUC changes by at
+  most 0.04 (Wave R LC29H 0.65 -> 0.61, Pixel 0.85 -> 0.81); turn vs walk LC29H 0.37 (0.26-0.48), Pixel 0.53.
+- Bonferroni: 144 = 6 sessions x 4 pairs x 2 devices x 3 methods; 72 = 6 test days x 2 training sets x
+  3 methods x 2 devices in total (not per day; the column name `significant_bonferroni_72_per_day` is misleading).
+- Time leak 17.10: the same movement from the first and the last block (11.6-14.9 min apart) is told apart in
+  64-74% (LC29H) and 65-80% (Pixel) of the repetitions; the usual pair task gives 66-80% (LC29H). In the squat /
+  stand-up recording the classes alternated (blocks are the two rounds, 0.7 min apart): 64% / 69%.
+- Figure `g1_wifi_sensing` redrawn with the window +1..+6 s (`scripts/sensing/gestures/gestures_csi_rotation_window6.py`,
+  figure code of the thesis, not in this repository).
+- The scripts that read the gesture recordings of all days need `GG_DANE` set to the gesture data of all days
+  (`skrypty/gesty_nowy_dzien/dane` in the author's layout; the default `skrypty/gpsense_gesty/dane` has only 17.10
+  and 24.10).
+- All-signal features in geometric groups (`scripts/sensing/gestures/gestures_geometric_groups.py`, person axis room 225 deg measured,
+  garden 240 deg): pairs within a recording LC29H 67.8% -> 76.3% (left/right x elevation 40 deg) / 75.1% (cone
+  |daz| <= 30 deg, el < 35 deg), Pixel 78.8% -> 79.7% / 79.6%; squat / stand up LC29H 78 -> 90%, Pixel 93 -> 95%;
+  waves LC29H 53 -> 64% (cone), Pixel 70 -> 70%. 8 classes on another day (S3, mean of 6 days): 38.4 / 35.9%
+  (sides x el) and 33.9 / 33.0% (cone) vs 37.5 / 33.8% pooled - no gain. Cone: 4.3 signals on average (1-7).
+- GPS only (same script): 8 classes S3 23.3% (LC29H) / 28.0% (Pixel) vs 37.5 / 33.8% with all systems. Room
+  13.11 and 14.11 at nearly the same sidereal time, 15.11 ~6.5 h apart: test 14.11 <- 13.11 42.5 / 31.7%,
+  <- 15.11 46.7 / 40.0% (LC29H / Pixel); no advantage of the same sidereal time (also with GPS only).
+- Plain DTW on the 1 Hz z-scores of all signals (`scripts/sensing/gestures/gestures_dtw_1hz.py`): pairs within a recording
+  79.0% (LC29H) / 84.6% (Pixel) with the mean distance to all templates (1-NN 75.0 / 82.9%); 8 classes on another
+  day (S3, signals matched by name) 9.3% / 15.2% - chance level.
+- Ablation of the reconstructed GPSense (`scripts/sensing/gestures/gpsense_ablation.py --k 10 --kd 5`, pairs within a
+  recording, mean over 24 pairs): base 53.9 / 55.5% (LC29H / Pixel); (a) all systems 55.3 / 55.9; (b) whole sky
+  54.6 / 56.8; (c) every signal 55.4 / 56.2; (d) 5 templates per class 57.7 / 58.9; all together 56.5 / 58.0. Pooled
+  shares all within 52-55% with CI touching 50%. No single step keeps the method at chance; the input (a few
+  interpolated waveforms) does. Thesis: ch. 6.4.3 "Ablation" paragraph, appendix `tab:app_ablation`.
+
+## 2026-12-05: counting in the garden - time control for the "mean of three signals" classifier
+
+Used in: chapter 6, `tab:sens_counting` (row "Mean of three signals"). Script: `scripts/sensing/counting/time_control_mean_counting.py`
+(events and rests prepared by `counting_csi.przygotuj`, session `b2`; run with `INZ_ROOT` set to the author's layout). Outputs:
+`results/sensing/counting_mean_signals/time_control_mean_counting.{csv,txt}`.
+Thesis: the row "Mean of three signals" of `tab:sens_counting` now gives the mean3 values below.
+
+- Finding: the 70% / 60% of the entry 2026-10-24 (`counting_all_signals_garden.py`) do NOT come from the mean of three signals. That
+  classifier uses the vector of the C/N0 changes of all signals present in >= 80% of events (NaN -> 0, unscaled).
+  Reproduced exactly: 70% (7/10) LC29H, 60% (6/10) Pixel.
+- Classifier as described in the thesis (one feature = mean change of the 3 signals with the largest drop, chosen
+  again in every leave-one-out fold, nearest centroid): LC29H 40% (4/10, Wilson 17-69%, p 0.77), Pixel 50% (5/10,
+  24-76%, p 0.61). Time control (rests, labels from `etap`, 3 signals chosen on all events): 56% (5/9, 27-81%) and
+  67% (6/9, 35-88%).
+- Time control of the quick_b2 classifier: 67% (6/9, 35-88%) LC29H, 56% (5/9, 27-81%) Pixel.
+- Chance 50%; permutation p from 2000 label shuffles. None of the results is significant.

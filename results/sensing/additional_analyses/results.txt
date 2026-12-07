@@ -1,0 +1,120 @@
+Gestures, 8 classes on another day: all test days (17.10 excluded), model frozen before the test day
+    mean over days = mean of the per-day accuracies, 95% t-interval with days as units;
+    pooled = all repetitions of all test days together, Wilson interval (repetitions are not independent
+    within a day, so the pooled interval is nominal). Chance 12.5%.
+  all-signal pattern     LC29H  S1: mean over 6 days 31.3% (t-CI 20.0%-42.7%), pooled 26.2% (23.6%-29.1%), range 14.2%-45.8%, significant days 1
+      Indoor 13.11 33.8%; Indoor 14.11 45.8%; Indoor 15.11 38.3%; Outdoor 14.11 29.2%; Outdoor 15.11 26.7%; Outdoor 24.10 14.2%
+  all-signal pattern     LC29H  S3: mean over 6 days 37.5% (t-CI 24.1%-51.0%), pooled 30.9% (28.1%-33.9%), range 14.8%-50.8%, significant days 2
+      Indoor 13.11 36.2%; Indoor 14.11 48.3%; Indoor 15.11 39.2%; Outdoor 14.11 35.8%; Outdoor 15.11 50.8%; Outdoor 24.10 14.8%
+  all-signal pattern     Pixel  S1: mean over 6 days 30.2% (t-CI 19.4%-41.1%), pooled 26.6% (23.9%-29.4%), range 17.5%-43.3%, significant days 2
+      Indoor 13.11 37.5%; Indoor 14.11 43.3%; Indoor 15.11 17.5%; Outdoor 14.11 30.0%; Outdoor 15.11 34.2%; Outdoor 24.10 18.8%
+  all-signal pattern     Pixel  S3: mean over 6 days 33.8% (t-CI 24.8%-42.9%), pooled 30.5% (27.7%-33.5%), range 22.2%-45.0%, significant days 2
+      Indoor 13.11 32.5%; Indoor 14.11 41.7%; Indoor 15.11 26.7%; Outdoor 14.11 45.0%; Outdoor 15.11 35.0%; Outdoor 24.10 22.2%
+  reconstructed GPSense  LC29H  S1: mean over 6 days 11.8% (t-CI 10.5%-13.2%), pooled 12.1% (10.2%-14.4%), range 10.0%-13.0%, significant days 0
+      Indoor 13.11 10.8%; Indoor 14.11 12.9%; Indoor 15.11 11.7%; Outdoor 14.11 13.0%; Outdoor 15.11 10.0%; Outdoor 24.10 12.7%
+  reconstructed GPSense  LC29H  S3: mean over 6 days 11.4% (t-CI 8.8%-14.0%), pooled 10.8% (9.0%-12.9%), range 8.2%-14.9%, significant days 0
+      Indoor 13.11 13.4%; Indoor 14.11 14.9%; Indoor 15.11 8.2%; Outdoor 14.11 11.9%; Outdoor 15.11 10.3%; Outdoor 24.10 9.7%
+  reconstructed GPSense  Pixel  S1: mean over 6 days 13.9% (t-CI 11.5%-16.3%), pooled 13.6% (11.6%-16.0%), range 10.9%-17.5%, significant days 0
+      Indoor 13.11 12.9%; Indoor 14.11 10.9%; Indoor 15.11 17.5%; Outdoor 14.11 15.1%; Outdoor 15.11 14.2%; Outdoor 24.10 12.9%
+  reconstructed GPSense  Pixel  S3: mean over 6 days 12.1% (t-CI 9.6%-14.5%), pooled 12.1% (10.2%-14.3%), range 9.4%-15.9%, significant days 0
+      Indoor 13.11 9.4%; Indoor 14.11 10.0%; Indoor 15.11 12.1%; Outdoor 14.11 13.2%; Outdoor 15.11 15.9%; Outdoor 24.10 11.8%
+  all-signal pattern     LC29H  S3 outdoor: mean over 3 days 33.8% (t-CI -11.2%-78.8%), pooled 25.5%
+  all-signal pattern     LC29H  S3 indoor : mean over 3 days 41.2% (t-CI 25.6%-56.9%), pooled 41.9%
+  all-signal pattern     Pixel  S3 outdoor: mean over 3 days 34.1% (t-CI 5.8%-62.4%), pooled 28.9%
+  all-signal pattern     Pixel  S3 indoor : mean over 3 days 33.6% (t-CI 14.8%-52.4%), pooled 33.8%
+  reconstructed GPSense  LC29H  S3 outdoor: mean over 3 days 10.6% (t-CI 7.7%-13.5%), pooled 10.2%
+  reconstructed GPSense  LC29H  S3 indoor : mean over 3 days 12.2% (t-CI 3.4%-20.9%), pooled 12.0%
+  reconstructed GPSense  Pixel  S3 outdoor: mean over 3 days 13.6% (t-CI 8.4%-18.9%), pooled 12.8%
+  reconstructed GPSense  Pixel  S3 indoor : mean over 3 days 10.5% (t-CI 7.0%-14.0%), pooled 10.6%
+
+Breathing (windows.csv of breathing_periodicity.py). Hit = |error| <= 1 /min; Wilson interval.
+    Mean-error interval = bootstrap over windows (60 s windows overlap by 30 s, so it is nominal).
+    Control windows are scored against both paced rates (one row per rate, as in breathing_periodicity.py).
+    empty background = stages tlo_start / tlo_koniec (nobody in front of the antennas);
+    free breathing    = stages obecnosc (the person sits in front of the antennas, no metronome).
+  -- outdoor, window 60 s
+  M0 reconstructed GPSense        LC29H  n  46  mean  4.15 (3.41-4.89)  median  4.37 /min  hits  17% (9%-31%) | empty background: 2% (0%-8%, n 64) | free breathing: 0% (0%-14%, n 24)
+  M0 reconstructed GPSense        Pixel  n  48  mean  4.96 (4.26-5.64)  median  5.34 /min  hits   8% (3%-20%) | empty background: 3% (1%-11%, n 64) | free breathing: 0% (0%-14%, n 24)
+  M1 periodicity selection        LC29H  n  46  mean  0.59 (0.18-1.27)  median  0.12 /min  hits  89% (77%-95%) | empty background: 30% (20%-42%, n 64) | free breathing: 33% (18%-53%, n 24)
+  M1 periodicity selection        Pixel  n  48  mean  0.59 (0.39-0.83)  median  0.25 /min  hits  77% (63%-87%) | empty background: 19% (11%-30%, n 64) | free breathing: 21% (9%-40%, n 24)
+  M2 periodicity + peak counting  LC29H  n  46  mean  0.60 (0.20-1.29)  median  0.12 /min  hits  89% (77%-95%) | empty background: 28% (19%-40%, n 64) | free breathing: 33% (18%-53%, n 24)
+  M2 periodicity + peak counting  Pixel  n  48  mean  0.63 (0.42-0.86)  median  0.30 /min  hits  71% (57%-82%) | empty background: 16% (9%-26%, n 64) | free breathing: 21% (9%-40%, n 24)
+  combined spectrum               LC29H  n  48  mean  4.32 (2.65-6.14)  median  0.24 /min  hits  62% (48%-75%) | empty background: 9% (4%-19%, n 64) | free breathing: 12% (4%-31%, n 24)
+  combined spectrum               Pixel  n  48  mean  2.43 (1.15-3.93)  median  0.17 /min  hits  79% (66%-88%) | empty background: 6% (2%-15%, n 64) | free breathing: 12% (4%-31%, n 24)
+  -- outdoor, window whole stage
+  M0 reconstructed GPSense        LC29H  n  13  mean  4.52 (3.26-5.68)  median  5.20 /min  hits   8% (1%-33%)
+  M0 reconstructed GPSense        Pixel  n  14  mean  4.55 (3.44-5.59)  median  4.90 /min  hits   7% (1%-31%)
+  M1 periodicity selection        LC29H  n  13  mean  0.10 (0.05-0.16)  median  0.08 /min  hits 100% (77%-100%)
+  M1 periodicity selection        Pixel  n  14  mean  0.13 (0.08-0.17)  median  0.08 /min  hits 100% (78%-100%)
+  M2 periodicity + peak counting  LC29H  n  13  mean  0.13 (0.05-0.25)  median  0.08 /min  hits 100% (77%-100%)
+  M2 periodicity + peak counting  Pixel  n  14  mean  0.08 (0.05-0.11)  median  0.05 /min  hits 100% (78%-100%)
+  combined spectrum               LC29H  n  14  mean  0.79 (0.07-2.20)  median  0.07 /min  hits  93% (69%-99%)
+  combined spectrum               Pixel  n  14  mean  0.09 (0.05-0.14)  median  0.06 /min  hits 100% (78%-100%)
+  -- indoor, window 60 s
+  M0 reconstructed GPSense        LC29H  n  56  mean  4.96 (4.44-5.46)  median  4.81 /min  hits   2% (0%-9%) | empty background: 0% (0%-7%, n 54) | free breathing: 0% (0%-12%, n 28)
+  M0 reconstructed GPSense        Pixel  n  72  mean  6.57 (6.15-6.97)  median  6.41 /min  hits   1% (0%-7%) | empty background: 0% (0%-5%, n 78) | free breathing: 0% (0%-10%, n 36)
+  M1 periodicity selection        LC29H  n  56  mean  1.04 (0.60-1.60)  median  0.25 /min  hits  75% (62%-84%) | empty background: 28% (18%-41%, n 54) | free breathing: 21% (10%-40%, n 28)
+  M1 periodicity selection        Pixel  n  72  mean  0.95 (0.72-1.23)  median  0.69 /min  hits  67% (55%-76%) | empty background: 28% (19%-39%, n 78) | free breathing: 33% (20%-50%, n 36)
+  M2 periodicity + peak counting  LC29H  n  56  mean  1.12 (0.68-1.65)  median  0.47 /min  hits  70% (57%-80%) | empty background: 22% (13%-35%, n 54) | free breathing: 18% (8%-36%, n 28)
+  M2 periodicity + peak counting  Pixel  n  72  mean  0.94 (0.72-1.20)  median  0.62 /min  hits  60% (48%-70%) | empty background: 19% (12%-29%, n 78) | free breathing: 28% (16%-44%, n 36)
+  combined spectrum               LC29H  n  72  mean  5.23 (3.69-6.77)  median  0.41 /min  hits  58% (47%-69%) | empty background: 9% (4%-17%, n 80) | free breathing: 11% (4%-25%, n 36)
+  combined spectrum               Pixel  n  72  mean  4.78 (3.40-6.26)  median  0.52 /min  hits  54% (43%-65%) | empty background: 11% (6%-20%, n 80) | free breathing: 14% (6%-29%, n 36)
+  -- indoor, window whole stage
+  M0 reconstructed GPSense        LC29H  n   8  mean  4.92 (3.92-5.79)  median  5.02 /min  hits   0% (0%-32%)
+  M0 reconstructed GPSense        Pixel  n  16  mean  5.80 (5.03-6.64)  median  5.85 /min  hits   0% (0%-19%)
+  M1 periodicity selection        LC29H  n   8  mean  0.79 (0.06-2.15)  median  0.08 /min  hits  88% (53%-98%)
+  M1 periodicity selection        Pixel  n  16  mean  0.32 (0.10-0.65)  median  0.09 /min  hits  94% (72%-99%)
+  M2 periodicity + peak counting  LC29H  n   8  mean  0.87 (0.07-2.34)  median  0.14 /min  hits  88% (53%-98%)
+  M2 periodicity + peak counting  Pixel  n  16  mean  0.33 (0.11-0.64)  median  0.08 /min  hits  94% (72%-99%)
+  combined spectrum               LC29H  n  16  mean  0.06 (0.04-0.10)  median  0.05 /min  hits 100% (81%-100%)
+  combined spectrum               Pixel  n  16  mean  1.11 (0.05-3.19)  median  0.07 /min  hits  94% (72%-99%)
+
+Combined spectrum, whole stages, per session (same windows.csv; replaces the 15/16 for 14.11 typed into
+    ci_sensing.py from LOG.md 2026-11-14, whose script oddech_1411.py is not in this repository).
+  indoor 01.11      LC29H  2/2  max |error| 0.04 /min
+  indoor 01.11      Pixel  1/2  max |error| 16.68 /min
+  indoor 13.11      LC29H  2/2  max |error| 0.00 /min
+  indoor 13.11      Pixel  2/2  max |error| 0.01 /min
+  indoor 14.11      LC29H  4/4  max |error| 0.12 /min
+  indoor 14.11      Pixel  4/4  max |error| 0.10 /min
+  indoor 15.11 n1   LC29H  4/4  max |error| 0.10 /min
+  indoor 15.11 n1   Pixel  4/4  max |error| 0.19 /min
+  indoor 15.11 n2   LC29H  4/4  max |error| 0.22 /min
+  indoor 15.11 n2   Pixel  4/4  max |error| 0.17 /min
+  outdoor 14.11     LC29H  4/4  max |error| 0.21 /min
+  outdoor 14.11     Pixel  4/4  max |error| 0.23 /min
+  outdoor 15.11 n1  LC29H  4/4  max |error| 0.24 /min
+  outdoor 15.11 n1  Pixel  4/4  max |error| 0.25 /min
+  outdoor 15.11 n2  LC29H  4/4  max |error| 0.14 /min
+  outdoor 15.11 n2  Pixel  4/4  max |error| 0.19 /min
+  outdoor 24.10     LC29H  1/2  max |error| 9.85 /min
+  outdoor 24.10     Pixel  2/2  max |error| 0.01 /min
+  14.11 (both devices, both sites): 16/16 (Wilson 81%-100%)
+  15.11 (both devices, both sites): 32/32 (Wilson 89%-100%)
+
+Bonferroni denominators (read from the code):
+  144 = 6 sessions with random order x 4 pairs x 2 devices x 3 methods (gestures_pairs_in_recording.py:199;
+        methods: all-signal pattern, reconstructed GPSense, 'NAJLEPSZY' - the third is not in the thesis)
+   72 = 6 test days x 2 training sets (S1, S3) x 3 methods x 2 devices, over ALL test days together
+        (gestures_scenarios.py:116 via gestures_8class_without_first_session.py); the column name
+        'significant_bonferroni_72_per_day' in accuracy_8_classes.csv is misleading - it is 72 in total.
+
+Counting, garden 24.10 (1 vs 2 persons, random order, 10 events, chance 50%).
+  all-signal (CSI)  LC29H  section=counting  place=Indoor 17.10, 1/2/3  device=LC29H  item=number of persons  measure=accuracy  value=0.53  lo=0.2984400656645038  hi=0.749326936119707  n=15  n_neg=nan  chance=0.3333333333333333
+  all-signal (CSI)  LC29H  section=counting  place=Indoor 17.10, 1/2/3  device=LC29H  item=time control  measure=accuracy  value=0.07  lo=0.0122890522812851  hi=0.312878240365278  n=14  n_neg=nan  chance=0.3333333333333333
+  all-signal (CSI)  LC29H  section=counting  place=Outdoor 24.10, 1/2  device=LC29H  item=number of persons  measure=accuracy  value=0.8  lo=0.4901624691221323  hi=0.9433178490622331  n=10  n_neg=nan  chance=0.5
+  all-signal (CSI)  LC29H  section=counting  place=Outdoor 24.10, 1/2  device=LC29H  item=time control  measure=accuracy  value=0.56  lo=0.2699640008154218  hi=0.814138592977333  n=9  n_neg=nan  chance=0.5
+  mean of 3 signals LC29H  place=indoor 17.10  device=LC29H  test=number of persons 1/2/3, nearest centroid, leave-one-out (confounded with time - blocks)  value=67%  p_value=0.012
+  mean of 3 signals LC29H  place=indoor 17.10  device=LC29H  test=Spearman: response vs number of persons  value=+0.23  p_value=0.42
+  mean of 3 signals LC29H  place=outdoor 24.10  device=LC29H  test=1 vs 2 persons, mean of the 3 signals with the largest drop (chosen in each fold), nearest centroid, leave-one-out (chance 50%)  value=40% (4/10)  p_value=0.772
+  all-signal (CSI)  Pixel  section=counting  place=Indoor 17.10, 1/2/3  device=Pixel  item=number of persons  measure=accuracy  value=0.6  lo=0.357468299543445  hi=0.8017550397372577  n=15  n_neg=nan  chance=0.3333333333333333
+  all-signal (CSI)  Pixel  section=counting  place=Indoor 17.10, 1/2/3  device=Pixel  item=time control  measure=accuracy  value=0.0  lo=0.0  hi=0.2153108054029804  n=14  n_neg=nan  chance=0.3333333333333333
+  all-signal (CSI)  Pixel  section=counting  place=Outdoor 24.10, 1/2  device=Pixel  item=number of persons  measure=accuracy  value=0.9  lo=0.5958499704752279  hi=0.982123787103926  n=10  n_neg=nan  chance=0.5
+  all-signal (CSI)  Pixel  section=counting  place=Outdoor 24.10, 1/2  device=Pixel  item=time control  measure=accuracy  value=0.78  lo=0.4546837368243999  hi=0.9377950342084556  n=9  n_neg=nan  chance=0.5
+  mean of 3 signals Pixel  place=indoor 17.10  device=Pixel  test=number of persons 1/2/3, nearest centroid, leave-one-out  value=40%  p_value=nan
+  mean of 3 signals Pixel  place=indoor 17.10  device=Pixel  test=Spearman: response vs number of persons  value=-0.42  p_value=0.12
+  mean of 3 signals Pixel  place=outdoor 24.10  device=Pixel  test=1 vs 2 persons, mean of the 3 signals with the largest drop (chosen in each fold), nearest centroid, leave-one-out (chance 50%)  value=50% (5/10)  p_value=0.605
+  mean of 3 signals LC29H  number of persons: 40% (4/10, Wilson 17%-69%), permutation p 0.77
+  mean of 3 signals LC29H  time control: 56% (5/9, Wilson 27%-81%), permutation p 0.57
+  mean of 3 signals Pixel  number of persons: 50% (5/10, Wilson 24%-76%), permutation p 0.60
+  mean of 3 signals Pixel  time control: 67% (6/9, Wilson 35%-88%), permutation p 0.37

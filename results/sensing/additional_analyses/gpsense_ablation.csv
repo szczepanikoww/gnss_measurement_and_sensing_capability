@@ -1,0 +1,289 @@
+day,place,device,recording,pair,variant,n,accuracy,acc_min_choice,acc_max_choice
+ogrod 24.10,ogrod,LC29H,g1,machniecie L / P,base,100,0.499,0.44,0.58
+ogrod 24.10,ogrod,LC29H,g1,machniecie L / P,(a) all systems,100,0.501,0.41,0.59
+ogrod 24.10,ogrod,LC29H,g1,machniecie L / P,(b) whole sky,100,0.523,0.42,0.59
+ogrod 24.10,ogrod,LC29H,g1,machniecie L / P,(c) every signal,100,0.493,0.44,0.54
+ogrod 24.10,ogrod,LC29H,g1,machniecie L / P,(d) several templates,100,0.51,0.51,0.51
+ogrod 24.10,ogrod,LC29H,g1,machniecie L / P,all: (a)+(b)+(c)+(d),100,0.51,0.51,0.51
+ogrod 24.10,ogrod,LC29H,g2,reka / kolano,base,100,0.496,0.43,0.55
+ogrod 24.10,ogrod,LC29H,g2,reka / kolano,(a) all systems,100,0.499,0.42,0.66
+ogrod 24.10,ogrod,LC29H,g2,reka / kolano,(b) whole sky,100,0.502,0.43,0.57
+ogrod 24.10,ogrod,LC29H,g2,reka / kolano,(c) every signal,100,0.495,0.44,0.56
+ogrod 24.10,ogrod,LC29H,g2,reka / kolano,(d) several templates,100,0.47,0.47,0.47
+ogrod 24.10,ogrod,LC29H,g2,reka / kolano,all: (a)+(b)+(c)+(d),100,0.43,0.43,0.43
+ogrod 24.10,ogrod,LC29H,g3,przysiad / wstawanie,base,100,0.544,0.34,0.66
+ogrod 24.10,ogrod,LC29H,g3,przysiad / wstawanie,(a) all systems,100,0.533,0.44,0.61
+ogrod 24.10,ogrod,LC29H,g3,przysiad / wstawanie,(b) whole sky,100,0.551,0.38,0.66
+ogrod 24.10,ogrod,LC29H,g3,przysiad / wstawanie,(c) every signal,100,0.603,0.49,0.76
+ogrod 24.10,ogrod,LC29H,g3,przysiad / wstawanie,(d) several templates,100,0.41,0.41,0.41
+ogrod 24.10,ogrod,LC29H,g3,przysiad / wstawanie,all: (a)+(b)+(c)+(d),100,0.46,0.46,0.46
+ogrod 24.10,ogrod,LC29H,g4,obrot / chodzenie,base,100,0.484,0.42,0.55
+ogrod 24.10,ogrod,LC29H,g4,obrot / chodzenie,(a) all systems,100,0.486,0.4,0.6
+ogrod 24.10,ogrod,LC29H,g4,obrot / chodzenie,(b) whole sky,100,0.497,0.43,0.58
+ogrod 24.10,ogrod,LC29H,g4,obrot / chodzenie,(c) every signal,100,0.482,0.4,0.59
+ogrod 24.10,ogrod,LC29H,g4,obrot / chodzenie,(d) several templates,100,0.5,0.5,0.5
+ogrod 24.10,ogrod,LC29H,g4,obrot / chodzenie,all: (a)+(b)+(c)+(d),100,0.37,0.37,0.37
+ogrod 24.10,ogrod,Pixel,g1,machniecie L / P,base,100,0.516,0.39,0.6
+ogrod 24.10,ogrod,Pixel,g1,machniecie L / P,(a) all systems,100,0.505,0.44,0.59
+ogrod 24.10,ogrod,Pixel,g1,machniecie L / P,(b) whole sky,100,0.482,0.43,0.55
+ogrod 24.10,ogrod,Pixel,g1,machniecie L / P,(c) every signal,100,0.501,0.41,0.56
+ogrod 24.10,ogrod,Pixel,g1,machniecie L / P,(d) several templates,100,0.49,0.49,0.49
+ogrod 24.10,ogrod,Pixel,g1,machniecie L / P,all: (a)+(b)+(c)+(d),100,0.47,0.47,0.47
+ogrod 24.10,ogrod,Pixel,g2,reka / kolano,base,100,0.501,0.42,0.61
+ogrod 24.10,ogrod,Pixel,g2,reka / kolano,(a) all systems,100,0.505,0.45,0.65
+ogrod 24.10,ogrod,Pixel,g2,reka / kolano,(b) whole sky,100,0.493,0.4,0.6
+ogrod 24.10,ogrod,Pixel,g2,reka / kolano,(c) every signal,100,0.495,0.44,0.57
+ogrod 24.10,ogrod,Pixel,g2,reka / kolano,(d) several templates,100,0.42,0.42,0.42
+ogrod 24.10,ogrod,Pixel,g2,reka / kolano,all: (a)+(b)+(c)+(d),100,0.4,0.4,0.4
+ogrod 24.10,ogrod,Pixel,g3,przysiad / wstawanie,base,100,0.536,0.43,0.66
+ogrod 24.10,ogrod,Pixel,g3,przysiad / wstawanie,(a) all systems,100,0.562,0.49,0.67
+ogrod 24.10,ogrod,Pixel,g3,przysiad / wstawanie,(b) whole sky,100,0.569,0.48,0.64
+ogrod 24.10,ogrod,Pixel,g3,przysiad / wstawanie,(c) every signal,100,0.566,0.5,0.69
+ogrod 24.10,ogrod,Pixel,g3,przysiad / wstawanie,(d) several templates,100,0.51,0.51,0.51
+ogrod 24.10,ogrod,Pixel,g3,przysiad / wstawanie,all: (a)+(b)+(c)+(d),100,0.58,0.58,0.58
+ogrod 24.10,ogrod,Pixel,g4,obrot / chodzenie,base,100,0.487,0.4,0.57
+ogrod 24.10,ogrod,Pixel,g4,obrot / chodzenie,(a) all systems,100,0.485,0.39,0.59
+ogrod 24.10,ogrod,Pixel,g4,obrot / chodzenie,(b) whole sky,100,0.487,0.44,0.55
+ogrod 24.10,ogrod,Pixel,g4,obrot / chodzenie,(c) every signal,100,0.475,0.41,0.57
+ogrod 24.10,ogrod,Pixel,g4,obrot / chodzenie,(d) several templates,100,0.41,0.41,0.41
+ogrod 24.10,ogrod,Pixel,g4,obrot / chodzenie,all: (a)+(b)+(c)+(d),100,0.43,0.43,0.43
+pokoj 13.11,pokoj,LC29H,g1,machniecie L / P,base,20,0.67,0.4,0.75
+pokoj 13.11,pokoj,LC29H,g1,machniecie L / P,(a) all systems,20,0.575,0.45,0.65
+pokoj 13.11,pokoj,LC29H,g1,machniecie L / P,(b) whole sky,20,0.665,0.5,0.7
+pokoj 13.11,pokoj,LC29H,g1,machniecie L / P,(c) every signal,20,0.71,0.4,0.8
+pokoj 13.11,pokoj,LC29H,g1,machniecie L / P,(d) several templates,20,0.7,0.7,0.7
+pokoj 13.11,pokoj,LC29H,g1,machniecie L / P,all: (a)+(b)+(c)+(d),20,0.65,0.65,0.65
+pokoj 13.11,pokoj,LC29H,g2,reka / kolano,base,20,0.585,0.35,0.65
+pokoj 13.11,pokoj,LC29H,g2,reka / kolano,(a) all systems,20,0.64,0.4,0.75
+pokoj 13.11,pokoj,LC29H,g2,reka / kolano,(b) whole sky,20,0.53,0.3,0.6
+pokoj 13.11,pokoj,LC29H,g2,reka / kolano,(c) every signal,20,0.465,0.3,0.6
+pokoj 13.11,pokoj,LC29H,g2,reka / kolano,(d) several templates,20,0.7,0.7,0.7
+pokoj 13.11,pokoj,LC29H,g2,reka / kolano,all: (a)+(b)+(c)+(d),20,0.6,0.6,0.6
+pokoj 13.11,pokoj,LC29H,g3,przysiad / wstawanie,base,20,0.645,0.45,0.75
+pokoj 13.11,pokoj,LC29H,g3,przysiad / wstawanie,(a) all systems,20,0.83,0.65,0.9
+pokoj 13.11,pokoj,LC29H,g3,przysiad / wstawanie,(b) whole sky,20,0.735,0.55,0.8
+pokoj 13.11,pokoj,LC29H,g3,przysiad / wstawanie,(c) every signal,20,0.64,0.5,0.75
+pokoj 13.11,pokoj,LC29H,g3,przysiad / wstawanie,(d) several templates,20,0.65,0.65,0.65
+pokoj 13.11,pokoj,LC29H,g3,przysiad / wstawanie,all: (a)+(b)+(c)+(d),20,0.85,0.85,0.85
+pokoj 13.11,pokoj,LC29H,g4,obrot / chodzenie,base,20,0.61,0.5,0.75
+pokoj 13.11,pokoj,LC29H,g4,obrot / chodzenie,(a) all systems,20,0.725,0.6,0.8
+pokoj 13.11,pokoj,LC29H,g4,obrot / chodzenie,(b) whole sky,20,0.485,0.4,0.75
+pokoj 13.11,pokoj,LC29H,g4,obrot / chodzenie,(c) every signal,20,0.55,0.45,0.65
+pokoj 13.11,pokoj,LC29H,g4,obrot / chodzenie,(d) several templates,20,0.7,0.7,0.7
+pokoj 13.11,pokoj,LC29H,g4,obrot / chodzenie,all: (a)+(b)+(c)+(d),20,0.65,0.65,0.65
+pokoj 13.11,pokoj,Pixel,g1,machniecie L / P,base,20,0.51,0.2,0.65
+pokoj 13.11,pokoj,Pixel,g1,machniecie L / P,(a) all systems,20,0.36,0.35,0.4
+pokoj 13.11,pokoj,Pixel,g1,machniecie L / P,(b) whole sky,20,0.39,0.25,0.6
+pokoj 13.11,pokoj,Pixel,g1,machniecie L / P,(c) every signal,20,0.59,0.35,0.7
+pokoj 13.11,pokoj,Pixel,g1,machniecie L / P,(d) several templates,20,0.5,0.5,0.5
+pokoj 13.11,pokoj,Pixel,g1,machniecie L / P,all: (a)+(b)+(c)+(d),20,0.4,0.4,0.4
+pokoj 13.11,pokoj,Pixel,g2,reka / kolano,base,20,0.435,0.25,0.75
+pokoj 13.11,pokoj,Pixel,g2,reka / kolano,(a) all systems,20,0.46,0.4,0.65
+pokoj 13.11,pokoj,Pixel,g2,reka / kolano,(b) whole sky,20,0.495,0.45,0.75
+pokoj 13.11,pokoj,Pixel,g2,reka / kolano,(c) every signal,20,0.455,0.25,0.6
+pokoj 13.11,pokoj,Pixel,g2,reka / kolano,(d) several templates,20,0.55,0.55,0.55
+pokoj 13.11,pokoj,Pixel,g2,reka / kolano,all: (a)+(b)+(c)+(d),20,0.65,0.65,0.65
+pokoj 13.11,pokoj,Pixel,g3,przysiad / wstawanie,base,20,0.705,0.55,0.75
+pokoj 13.11,pokoj,Pixel,g3,przysiad / wstawanie,(a) all systems,20,0.81,0.75,0.9
+pokoj 13.11,pokoj,Pixel,g3,przysiad / wstawanie,(b) whole sky,20,0.77,0.7,0.8
+pokoj 13.11,pokoj,Pixel,g3,przysiad / wstawanie,(c) every signal,20,0.655,0.55,0.75
+pokoj 13.11,pokoj,Pixel,g3,przysiad / wstawanie,(d) several templates,20,0.9,0.9,0.9
+pokoj 13.11,pokoj,Pixel,g3,przysiad / wstawanie,all: (a)+(b)+(c)+(d),20,0.7,0.7,0.7
+pokoj 13.11,pokoj,Pixel,g4,obrot / chodzenie,base,20,0.44,0.4,0.55
+pokoj 13.11,pokoj,Pixel,g4,obrot / chodzenie,(a) all systems,20,0.52,0.5,0.6
+pokoj 13.11,pokoj,Pixel,g4,obrot / chodzenie,(b) whole sky,20,0.58,0.45,0.65
+pokoj 13.11,pokoj,Pixel,g4,obrot / chodzenie,(c) every signal,20,0.44,0.3,0.5
+pokoj 13.11,pokoj,Pixel,g4,obrot / chodzenie,(d) several templates,20,0.6,0.6,0.6
+pokoj 13.11,pokoj,Pixel,g4,obrot / chodzenie,all: (a)+(b)+(c)+(d),20,0.65,0.65,0.65
+pokoj 14.11,pokoj,LC29H,g1,machniecie L / P,base,30,0.4066666666666667,0.16666666666666666,0.5333333333333333
+pokoj 14.11,pokoj,LC29H,g1,machniecie L / P,(a) all systems,30,0.4066666666666667,0.16666666666666666,0.5333333333333333
+pokoj 14.11,pokoj,LC29H,g1,machniecie L / P,(b) whole sky,30,0.44666666666666666,0.16666666666666666,0.6
+pokoj 14.11,pokoj,LC29H,g1,machniecie L / P,(c) every signal,30,0.4166666666666667,0.2,0.5
+pokoj 14.11,pokoj,LC29H,g1,machniecie L / P,(d) several templates,30,0.5,0.5,0.5
+pokoj 14.11,pokoj,LC29H,g1,machniecie L / P,all: (a)+(b)+(c)+(d),30,0.5,0.5,0.5
+pokoj 14.11,pokoj,LC29H,g2,reka / kolano,base,30,0.49,0.3,0.6333333333333333
+pokoj 14.11,pokoj,LC29H,g2,reka / kolano,(a) all systems,30,0.57,0.36666666666666664,0.7
+pokoj 14.11,pokoj,LC29H,g2,reka / kolano,(b) whole sky,30,0.56,0.36666666666666664,0.6666666666666666
+pokoj 14.11,pokoj,LC29H,g2,reka / kolano,(c) every signal,30,0.63,0.3333333333333333,0.7666666666666667
+pokoj 14.11,pokoj,LC29H,g2,reka / kolano,(d) several templates,30,0.4666666666666667,0.4666666666666667,0.4666666666666667
+pokoj 14.11,pokoj,LC29H,g2,reka / kolano,all: (a)+(b)+(c)+(d),30,0.7,0.7,0.7
+pokoj 14.11,pokoj,LC29H,g3,przysiad / wstawanie,base,30,0.68,0.4666666666666667,0.8333333333333334
+pokoj 14.11,pokoj,LC29H,g3,przysiad / wstawanie,(a) all systems,30,0.7166666666666667,0.4666666666666667,0.8666666666666667
+pokoj 14.11,pokoj,LC29H,g3,przysiad / wstawanie,(b) whole sky,30,0.6733333333333333,0.4666666666666667,0.8333333333333334
+pokoj 14.11,pokoj,LC29H,g3,przysiad / wstawanie,(c) every signal,30,0.7933333333333333,0.5666666666666667,0.8666666666666667
+pokoj 14.11,pokoj,LC29H,g3,przysiad / wstawanie,(d) several templates,30,0.7666666666666667,0.7666666666666667,0.7666666666666667
+pokoj 14.11,pokoj,LC29H,g3,przysiad / wstawanie,all: (a)+(b)+(c)+(d),30,0.7666666666666667,0.7666666666666667,0.7666666666666667
+pokoj 14.11,pokoj,LC29H,g4,obrot / chodzenie,base,30,0.5566666666666666,0.4666666666666667,0.6666666666666666
+pokoj 14.11,pokoj,LC29H,g4,obrot / chodzenie,(a) all systems,30,0.56,0.4,0.7
+pokoj 14.11,pokoj,LC29H,g4,obrot / chodzenie,(b) whole sky,30,0.62,0.5,0.7666666666666667
+pokoj 14.11,pokoj,LC29H,g4,obrot / chodzenie,(c) every signal,30,0.49666666666666665,0.36666666666666664,0.5666666666666667
+pokoj 14.11,pokoj,LC29H,g4,obrot / chodzenie,(d) several templates,30,0.6333333333333333,0.6333333333333333,0.6333333333333333
+pokoj 14.11,pokoj,LC29H,g4,obrot / chodzenie,all: (a)+(b)+(c)+(d),30,0.5333333333333333,0.5333333333333333,0.5333333333333333
+pokoj 14.11,pokoj,Pixel,g1,machniecie L / P,base,30,0.52,0.4,0.6666666666666666
+pokoj 14.11,pokoj,Pixel,g1,machniecie L / P,(a) all systems,30,0.52,0.43333333333333335,0.6
+pokoj 14.11,pokoj,Pixel,g1,machniecie L / P,(b) whole sky,30,0.5366666666666666,0.4666666666666667,0.6666666666666666
+pokoj 14.11,pokoj,Pixel,g1,machniecie L / P,(c) every signal,30,0.5166666666666667,0.4,0.7
+pokoj 14.11,pokoj,Pixel,g1,machniecie L / P,(d) several templates,30,0.6333333333333333,0.6333333333333333,0.6333333333333333
+pokoj 14.11,pokoj,Pixel,g1,machniecie L / P,all: (a)+(b)+(c)+(d),30,0.5,0.5,0.5
+pokoj 14.11,pokoj,Pixel,g2,reka / kolano,base,30,0.47333333333333333,0.26666666666666666,0.6333333333333333
+pokoj 14.11,pokoj,Pixel,g2,reka / kolano,(a) all systems,30,0.5166666666666667,0.4,0.6666666666666666
+pokoj 14.11,pokoj,Pixel,g2,reka / kolano,(b) whole sky,30,0.5233333333333333,0.36666666666666664,0.5666666666666667
+pokoj 14.11,pokoj,Pixel,g2,reka / kolano,(c) every signal,30,0.5233333333333333,0.3,0.7
+pokoj 14.11,pokoj,Pixel,g2,reka / kolano,(d) several templates,30,0.6,0.6,0.6
+pokoj 14.11,pokoj,Pixel,g2,reka / kolano,all: (a)+(b)+(c)+(d),30,0.5666666666666667,0.5666666666666667,0.5666666666666667
+pokoj 14.11,pokoj,Pixel,g3,przysiad / wstawanie,base,30,0.8633333333333333,0.7,0.9666666666666667
+pokoj 14.11,pokoj,Pixel,g3,przysiad / wstawanie,(a) all systems,30,0.8533333333333334,0.7,0.9333333333333333
+pokoj 14.11,pokoj,Pixel,g3,przysiad / wstawanie,(b) whole sky,30,0.8766666666666667,0.7,1.0
+pokoj 14.11,pokoj,Pixel,g3,przysiad / wstawanie,(c) every signal,30,0.7866666666666666,0.6,0.9333333333333333
+pokoj 14.11,pokoj,Pixel,g3,przysiad / wstawanie,(d) several templates,30,0.8333333333333334,0.8333333333333334,0.8333333333333334
+pokoj 14.11,pokoj,Pixel,g3,przysiad / wstawanie,all: (a)+(b)+(c)+(d),30,0.7,0.7,0.7
+pokoj 14.11,pokoj,Pixel,g4,obrot / chodzenie,base,30,0.6833333333333333,0.5333333333333333,0.7666666666666667
+pokoj 14.11,pokoj,Pixel,g4,obrot / chodzenie,(a) all systems,30,0.64,0.3,0.8
+pokoj 14.11,pokoj,Pixel,g4,obrot / chodzenie,(b) whole sky,30,0.6866666666666666,0.5,0.8
+pokoj 14.11,pokoj,Pixel,g4,obrot / chodzenie,(c) every signal,30,0.6433333333333333,0.4666666666666667,0.7666666666666667
+pokoj 14.11,pokoj,Pixel,g4,obrot / chodzenie,(d) several templates,30,0.8,0.8,0.8
+pokoj 14.11,pokoj,Pixel,g4,obrot / chodzenie,all: (a)+(b)+(c)+(d),30,0.7333333333333333,0.7333333333333333,0.7333333333333333
+ogrod 14.11,ogrod,LC29H,g1,machniecie L / P,base,30,0.6,0.5,0.7666666666666667
+ogrod 14.11,ogrod,LC29H,g1,machniecie L / P,(a) all systems,30,0.49333333333333335,0.3333333333333333,0.6
+ogrod 14.11,ogrod,LC29H,g1,machniecie L / P,(b) whole sky,30,0.61,0.43333333333333335,0.7333333333333333
+ogrod 14.11,ogrod,LC29H,g1,machniecie L / P,(c) every signal,30,0.5833333333333334,0.4666666666666667,0.7
+ogrod 14.11,ogrod,LC29H,g1,machniecie L / P,(d) several templates,30,0.7,0.7,0.7
+ogrod 14.11,ogrod,LC29H,g1,machniecie L / P,all: (a)+(b)+(c)+(d),30,0.36666666666666664,0.36666666666666664,0.36666666666666664
+ogrod 14.11,ogrod,LC29H,g2,reka / kolano,base,30,0.5233333333333333,0.3,0.6333333333333333
+ogrod 14.11,ogrod,LC29H,g2,reka / kolano,(a) all systems,30,0.5033333333333333,0.26666666666666666,0.6666666666666666
+ogrod 14.11,ogrod,LC29H,g2,reka / kolano,(b) whole sky,30,0.5166666666666667,0.3,0.6
+ogrod 14.11,ogrod,LC29H,g2,reka / kolano,(c) every signal,30,0.5766666666666667,0.4,0.8
+ogrod 14.11,ogrod,LC29H,g2,reka / kolano,(d) several templates,30,0.5666666666666667,0.5666666666666667,0.5666666666666667
+ogrod 14.11,ogrod,LC29H,g2,reka / kolano,all: (a)+(b)+(c)+(d),30,0.43333333333333335,0.43333333333333335,0.43333333333333335
+ogrod 14.11,ogrod,LC29H,g3,przysiad / wstawanie,base,30,0.5966666666666667,0.5,0.7666666666666667
+ogrod 14.11,ogrod,LC29H,g3,przysiad / wstawanie,(a) all systems,30,0.44333333333333336,0.26666666666666666,0.6666666666666666
+ogrod 14.11,ogrod,LC29H,g3,przysiad / wstawanie,(b) whole sky,30,0.48333333333333334,0.4,0.6
+ogrod 14.11,ogrod,LC29H,g3,przysiad / wstawanie,(c) every signal,30,0.7,0.5666666666666667,0.8
+ogrod 14.11,ogrod,LC29H,g3,przysiad / wstawanie,(d) several templates,30,0.5333333333333333,0.5333333333333333,0.5333333333333333
+ogrod 14.11,ogrod,LC29H,g3,przysiad / wstawanie,all: (a)+(b)+(c)+(d),30,0.5666666666666667,0.5666666666666667,0.5666666666666667
+ogrod 14.11,ogrod,LC29H,g4,obrot / chodzenie,base,30,0.48333333333333334,0.36666666666666664,0.6
+ogrod 14.11,ogrod,LC29H,g4,obrot / chodzenie,(a) all systems,30,0.5833333333333334,0.4666666666666667,0.7333333333333333
+ogrod 14.11,ogrod,LC29H,g4,obrot / chodzenie,(b) whole sky,30,0.5033333333333333,0.36666666666666664,0.5333333333333333
+ogrod 14.11,ogrod,LC29H,g4,obrot / chodzenie,(c) every signal,30,0.4866666666666667,0.36666666666666664,0.7333333333333333
+ogrod 14.11,ogrod,LC29H,g4,obrot / chodzenie,(d) several templates,30,0.43333333333333335,0.43333333333333335,0.43333333333333335
+ogrod 14.11,ogrod,LC29H,g4,obrot / chodzenie,all: (a)+(b)+(c)+(d),30,0.5666666666666667,0.5666666666666667,0.5666666666666667
+ogrod 14.11,ogrod,Pixel,g1,machniecie L / P,base,30,0.4633333333333333,0.36666666666666664,0.6
+ogrod 14.11,ogrod,Pixel,g1,machniecie L / P,(a) all systems,30,0.45666666666666667,0.3333333333333333,0.5666666666666667
+ogrod 14.11,ogrod,Pixel,g1,machniecie L / P,(b) whole sky,30,0.5066666666666667,0.36666666666666664,0.6333333333333333
+ogrod 14.11,ogrod,Pixel,g1,machniecie L / P,(c) every signal,30,0.61,0.43333333333333335,0.7333333333333333
+ogrod 14.11,ogrod,Pixel,g1,machniecie L / P,(d) several templates,30,0.4666666666666667,0.4666666666666667,0.4666666666666667
+ogrod 14.11,ogrod,Pixel,g1,machniecie L / P,all: (a)+(b)+(c)+(d),30,0.4666666666666667,0.4666666666666667,0.4666666666666667
+ogrod 14.11,ogrod,Pixel,g2,reka / kolano,base,30,0.6233333333333333,0.5333333333333333,0.7
+ogrod 14.11,ogrod,Pixel,g2,reka / kolano,(a) all systems,30,0.56,0.36666666666666664,0.6666666666666666
+ogrod 14.11,ogrod,Pixel,g2,reka / kolano,(b) whole sky,30,0.66,0.4666666666666667,0.7666666666666667
+ogrod 14.11,ogrod,Pixel,g2,reka / kolano,(c) every signal,30,0.5966666666666667,0.4666666666666667,0.7
+ogrod 14.11,ogrod,Pixel,g2,reka / kolano,(d) several templates,30,0.6666666666666666,0.6666666666666666,0.6666666666666666
+ogrod 14.11,ogrod,Pixel,g2,reka / kolano,all: (a)+(b)+(c)+(d),30,0.6666666666666666,0.6666666666666666,0.6666666666666666
+ogrod 14.11,ogrod,Pixel,g3,przysiad / wstawanie,base,30,0.6,0.5,0.7666666666666667
+ogrod 14.11,ogrod,Pixel,g3,przysiad / wstawanie,(a) all systems,30,0.61,0.4,0.8
+ogrod 14.11,ogrod,Pixel,g3,przysiad / wstawanie,(b) whole sky,30,0.6133333333333333,0.4666666666666667,0.8
+ogrod 14.11,ogrod,Pixel,g3,przysiad / wstawanie,(c) every signal,30,0.6766666666666666,0.5666666666666667,0.8
+ogrod 14.11,ogrod,Pixel,g3,przysiad / wstawanie,(d) several templates,30,0.7333333333333333,0.7333333333333333,0.7333333333333333
+ogrod 14.11,ogrod,Pixel,g3,przysiad / wstawanie,all: (a)+(b)+(c)+(d),30,0.8333333333333334,0.8333333333333334,0.8333333333333334
+ogrod 14.11,ogrod,Pixel,g4,obrot / chodzenie,base,30,0.48333333333333334,0.4,0.6666666666666666
+ogrod 14.11,ogrod,Pixel,g4,obrot / chodzenie,(a) all systems,30,0.5133333333333333,0.43333333333333335,0.7
+ogrod 14.11,ogrod,Pixel,g4,obrot / chodzenie,(b) whole sky,30,0.55,0.4,0.7666666666666667
+ogrod 14.11,ogrod,Pixel,g4,obrot / chodzenie,(c) every signal,30,0.49333333333333335,0.4,0.6
+ogrod 14.11,ogrod,Pixel,g4,obrot / chodzenie,(d) several templates,30,0.5,0.5,0.5
+ogrod 14.11,ogrod,Pixel,g4,obrot / chodzenie,all: (a)+(b)+(c)+(d),30,0.5333333333333333,0.5333333333333333,0.5333333333333333
+pokoj 15.11,pokoj,LC29H,g1,machniecie L / P,base,30,0.49666666666666665,0.36666666666666664,0.6
+pokoj 15.11,pokoj,LC29H,g1,machniecie L / P,(a) all systems,30,0.48,0.3,0.5666666666666667
+pokoj 15.11,pokoj,LC29H,g1,machniecie L / P,(b) whole sky,30,0.51,0.43333333333333335,0.6666666666666666
+pokoj 15.11,pokoj,LC29H,g1,machniecie L / P,(c) every signal,30,0.47333333333333333,0.36666666666666664,0.6
+pokoj 15.11,pokoj,LC29H,g1,machniecie L / P,(d) several templates,30,0.5666666666666667,0.5666666666666667,0.5666666666666667
+pokoj 15.11,pokoj,LC29H,g1,machniecie L / P,all: (a)+(b)+(c)+(d),30,0.5333333333333333,0.5333333333333333,0.5333333333333333
+pokoj 15.11,pokoj,LC29H,g2,reka / kolano,base,30,0.53,0.36666666666666664,0.8
+pokoj 15.11,pokoj,LC29H,g2,reka / kolano,(a) all systems,30,0.5066666666666667,0.4,0.7
+pokoj 15.11,pokoj,LC29H,g2,reka / kolano,(b) whole sky,30,0.54,0.43333333333333335,0.8
+pokoj 15.11,pokoj,LC29H,g2,reka / kolano,(c) every signal,30,0.5033333333333333,0.3333333333333333,0.7666666666666667
+pokoj 15.11,pokoj,LC29H,g2,reka / kolano,(d) several templates,30,0.7,0.7,0.7
+pokoj 15.11,pokoj,LC29H,g2,reka / kolano,all: (a)+(b)+(c)+(d),30,0.5666666666666667,0.5666666666666667,0.5666666666666667
+pokoj 15.11,pokoj,LC29H,g3,przysiad / wstawanie,base,30,0.5433333333333333,0.23333333333333334,0.8666666666666667
+pokoj 15.11,pokoj,LC29H,g3,przysiad / wstawanie,(a) all systems,30,0.6133333333333333,0.23333333333333334,0.8333333333333334
+pokoj 15.11,pokoj,LC29H,g3,przysiad / wstawanie,(b) whole sky,30,0.5333333333333333,0.23333333333333334,0.7333333333333333
+pokoj 15.11,pokoj,LC29H,g3,przysiad / wstawanie,(c) every signal,30,0.5633333333333334,0.23333333333333334,0.8333333333333334
+pokoj 15.11,pokoj,LC29H,g3,przysiad / wstawanie,(d) several templates,30,0.7,0.7,0.7
+pokoj 15.11,pokoj,LC29H,g3,przysiad / wstawanie,all: (a)+(b)+(c)+(d),30,0.8666666666666667,0.8666666666666667,0.8666666666666667
+pokoj 15.11,pokoj,LC29H,g4,obrot / chodzenie,base,30,0.48333333333333334,0.36666666666666664,0.6
+pokoj 15.11,pokoj,LC29H,g4,obrot / chodzenie,(a) all systems,30,0.49333333333333335,0.43333333333333335,0.5666666666666667
+pokoj 15.11,pokoj,LC29H,g4,obrot / chodzenie,(b) whole sky,30,0.51,0.43333333333333335,0.6
+pokoj 15.11,pokoj,LC29H,g4,obrot / chodzenie,(c) every signal,30,0.5233333333333333,0.5,0.5666666666666667
+pokoj 15.11,pokoj,LC29H,g4,obrot / chodzenie,(d) several templates,30,0.6,0.6,0.6
+pokoj 15.11,pokoj,LC29H,g4,obrot / chodzenie,all: (a)+(b)+(c)+(d),30,0.5333333333333333,0.5333333333333333,0.5333333333333333
+pokoj 15.11,pokoj,Pixel,g1,machniecie L / P,base,30,0.5133333333333333,0.36666666666666664,0.6
+pokoj 15.11,pokoj,Pixel,g1,machniecie L / P,(a) all systems,30,0.5,0.3333333333333333,0.6333333333333333
+pokoj 15.11,pokoj,Pixel,g1,machniecie L / P,(b) whole sky,30,0.5166666666666667,0.23333333333333334,0.7
+pokoj 15.11,pokoj,Pixel,g1,machniecie L / P,(c) every signal,30,0.5433333333333333,0.4,0.6666666666666666
+pokoj 15.11,pokoj,Pixel,g1,machniecie L / P,(d) several templates,30,0.43333333333333335,0.43333333333333335,0.43333333333333335
+pokoj 15.11,pokoj,Pixel,g1,machniecie L / P,all: (a)+(b)+(c)+(d),30,0.4,0.4,0.4
+pokoj 15.11,pokoj,Pixel,g2,reka / kolano,base,30,0.45,0.36666666666666664,0.5666666666666667
+pokoj 15.11,pokoj,Pixel,g2,reka / kolano,(a) all systems,30,0.5933333333333334,0.43333333333333335,0.6666666666666666
+pokoj 15.11,pokoj,Pixel,g2,reka / kolano,(b) whole sky,30,0.51,0.4,0.7
+pokoj 15.11,pokoj,Pixel,g2,reka / kolano,(c) every signal,30,0.5133333333333333,0.36666666666666664,0.6666666666666666
+pokoj 15.11,pokoj,Pixel,g2,reka / kolano,(d) several templates,30,0.5,0.5,0.5
+pokoj 15.11,pokoj,Pixel,g2,reka / kolano,all: (a)+(b)+(c)+(d),30,0.8333333333333334,0.8333333333333334,0.8333333333333334
+pokoj 15.11,pokoj,Pixel,g3,przysiad / wstawanie,base,30,0.6233333333333333,0.3333333333333333,0.8
+pokoj 15.11,pokoj,Pixel,g3,przysiad / wstawanie,(a) all systems,30,0.6,0.3,0.7333333333333333
+pokoj 15.11,pokoj,Pixel,g3,przysiad / wstawanie,(b) whole sky,30,0.6033333333333334,0.3333333333333333,0.7
+pokoj 15.11,pokoj,Pixel,g3,przysiad / wstawanie,(c) every signal,30,0.6066666666666667,0.4,0.7
+pokoj 15.11,pokoj,Pixel,g3,przysiad / wstawanie,(d) several templates,30,0.4666666666666667,0.4666666666666667,0.4666666666666667
+pokoj 15.11,pokoj,Pixel,g3,przysiad / wstawanie,all: (a)+(b)+(c)+(d),30,0.6333333333333333,0.6333333333333333,0.6333333333333333
+pokoj 15.11,pokoj,Pixel,g4,obrot / chodzenie,base,30,0.6333333333333333,0.43333333333333335,0.7333333333333333
+pokoj 15.11,pokoj,Pixel,g4,obrot / chodzenie,(a) all systems,30,0.6333333333333333,0.43333333333333335,0.7333333333333333
+pokoj 15.11,pokoj,Pixel,g4,obrot / chodzenie,(b) whole sky,30,0.66,0.5333333333333333,0.7333333333333333
+pokoj 15.11,pokoj,Pixel,g4,obrot / chodzenie,(c) every signal,30,0.6166666666666667,0.43333333333333335,0.7
+pokoj 15.11,pokoj,Pixel,g4,obrot / chodzenie,(d) several templates,30,0.7666666666666667,0.7666666666666667,0.7666666666666667
+pokoj 15.11,pokoj,Pixel,g4,obrot / chodzenie,all: (a)+(b)+(c)+(d),30,0.6333333333333333,0.6333333333333333,0.6333333333333333
+ogrod 15.11,ogrod,LC29H,g1,machniecie L / P,base,30,0.4633333333333333,0.3333333333333333,0.6
+ogrod 15.11,ogrod,LC29H,g1,machniecie L / P,(a) all systems,30,0.5233333333333333,0.3333333333333333,0.6
+ogrod 15.11,ogrod,LC29H,g1,machniecie L / P,(b) whole sky,30,0.5266666666666666,0.43333333333333335,0.6666666666666666
+ogrod 15.11,ogrod,LC29H,g1,machniecie L / P,(c) every signal,30,0.5133333333333333,0.36666666666666664,0.6
+ogrod 15.11,ogrod,LC29H,g1,machniecie L / P,(d) several templates,30,0.4,0.4,0.4
+ogrod 15.11,ogrod,LC29H,g1,machniecie L / P,all: (a)+(b)+(c)+(d),30,0.5333333333333333,0.5333333333333333,0.5333333333333333
+ogrod 15.11,ogrod,LC29H,g2,reka / kolano,base,30,0.5133333333333333,0.36666666666666664,0.6
+ogrod 15.11,ogrod,LC29H,g2,reka / kolano,(a) all systems,30,0.47,0.3333333333333333,0.5666666666666667
+ogrod 15.11,ogrod,LC29H,g2,reka / kolano,(b) whole sky,30,0.4666666666666667,0.36666666666666664,0.6666666666666666
+ogrod 15.11,ogrod,LC29H,g2,reka / kolano,(c) every signal,30,0.5,0.3333333333333333,0.5666666666666667
+ogrod 15.11,ogrod,LC29H,g2,reka / kolano,(d) several templates,30,0.43333333333333335,0.43333333333333335,0.43333333333333335
+ogrod 15.11,ogrod,LC29H,g2,reka / kolano,all: (a)+(b)+(c)+(d),30,0.6666666666666666,0.6666666666666666,0.6666666666666666
+ogrod 15.11,ogrod,LC29H,g3,przysiad / wstawanie,base,30,0.56,0.4666666666666667,0.6666666666666666
+ogrod 15.11,ogrod,LC29H,g3,przysiad / wstawanie,(a) all systems,30,0.5833333333333334,0.3333333333333333,0.7
+ogrod 15.11,ogrod,LC29H,g3,przysiad / wstawanie,(b) whole sky,30,0.55,0.36666666666666664,0.7333333333333333
+ogrod 15.11,ogrod,LC29H,g3,przysiad / wstawanie,(c) every signal,30,0.5633333333333334,0.43333333333333335,0.6333333333333333
+ogrod 15.11,ogrod,LC29H,g3,przysiad / wstawanie,(d) several templates,30,0.5,0.5,0.5
+ogrod 15.11,ogrod,LC29H,g3,przysiad / wstawanie,all: (a)+(b)+(c)+(d),30,0.4666666666666667,0.4666666666666667,0.4666666666666667
+ogrod 15.11,ogrod,LC29H,g4,obrot / chodzenie,base,30,0.4866666666666667,0.3,0.7666666666666667
+ogrod 15.11,ogrod,LC29H,g4,obrot / chodzenie,(a) all systems,30,0.54,0.36666666666666664,0.7333333333333333
+ogrod 15.11,ogrod,LC29H,g4,obrot / chodzenie,(b) whole sky,30,0.5566666666666666,0.36666666666666664,0.8666666666666667
+ogrod 15.11,ogrod,LC29H,g4,obrot / chodzenie,(c) every signal,30,0.53,0.43333333333333335,0.7
+ogrod 15.11,ogrod,LC29H,g4,obrot / chodzenie,(d) several templates,30,0.7,0.7,0.7
+ogrod 15.11,ogrod,LC29H,g4,obrot / chodzenie,all: (a)+(b)+(c)+(d),30,0.43333333333333335,0.43333333333333335,0.43333333333333335
+ogrod 15.11,ogrod,Pixel,g1,machniecie L / P,base,30,0.45666666666666667,0.36666666666666664,0.6
+ogrod 15.11,ogrod,Pixel,g1,machniecie L / P,(a) all systems,30,0.45,0.3333333333333333,0.6666666666666666
+ogrod 15.11,ogrod,Pixel,g1,machniecie L / P,(b) whole sky,30,0.49333333333333335,0.4,0.6333333333333333
+ogrod 15.11,ogrod,Pixel,g1,machniecie L / P,(c) every signal,30,0.51,0.4,0.6333333333333333
+ogrod 15.11,ogrod,Pixel,g1,machniecie L / P,(d) several templates,30,0.4666666666666667,0.4666666666666667,0.4666666666666667
+ogrod 15.11,ogrod,Pixel,g1,machniecie L / P,all: (a)+(b)+(c)+(d),30,0.5,0.5,0.5
+ogrod 15.11,ogrod,Pixel,g2,reka / kolano,base,30,0.5866666666666667,0.43333333333333335,0.6666666666666666
+ogrod 15.11,ogrod,Pixel,g2,reka / kolano,(a) all systems,30,0.58,0.5,0.6666666666666666
+ogrod 15.11,ogrod,Pixel,g2,reka / kolano,(b) whole sky,30,0.56,0.4666666666666667,0.6666666666666666
+ogrod 15.11,ogrod,Pixel,g2,reka / kolano,(c) every signal,30,0.56,0.43333333333333335,0.7333333333333333
+ogrod 15.11,ogrod,Pixel,g2,reka / kolano,(d) several templates,30,0.6666666666666666,0.6666666666666666,0.6666666666666666
+ogrod 15.11,ogrod,Pixel,g2,reka / kolano,all: (a)+(b)+(c)+(d),30,0.7333333333333333,0.7333333333333333,0.7333333333333333
+ogrod 15.11,ogrod,Pixel,g3,przysiad / wstawanie,base,30,0.6666666666666666,0.4666666666666667,0.7666666666666667
+ogrod 15.11,ogrod,Pixel,g3,przysiad / wstawanie,(a) all systems,30,0.6033333333333334,0.36666666666666664,0.7333333333333333
+ogrod 15.11,ogrod,Pixel,g3,przysiad / wstawanie,(b) whole sky,30,0.55,0.4666666666666667,0.7
+ogrod 15.11,ogrod,Pixel,g3,przysiad / wstawanie,(c) every signal,30,0.6133333333333333,0.36666666666666664,0.7
+ogrod 15.11,ogrod,Pixel,g3,przysiad / wstawanie,(d) several templates,30,0.6,0.6,0.6
+ogrod 15.11,ogrod,Pixel,g3,przysiad / wstawanie,all: (a)+(b)+(c)+(d),30,0.5,0.5,0.5
+ogrod 15.11,ogrod,Pixel,g4,obrot / chodzenie,base,30,0.56,0.26666666666666666,0.6666666666666666
+ogrod 15.11,ogrod,Pixel,g4,obrot / chodzenie,(a) all systems,30,0.59,0.43333333333333335,0.7333333333333333
+ogrod 15.11,ogrod,Pixel,g4,obrot / chodzenie,(b) whole sky,30,0.51,0.36666666666666664,0.5666666666666667
+ogrod 15.11,ogrod,Pixel,g4,obrot / chodzenie,(c) every signal,30,0.5,0.43333333333333335,0.6
+ogrod 15.11,ogrod,Pixel,g4,obrot / chodzenie,(d) several templates,30,0.6333333333333333,0.6333333333333333,0.6333333333333333
+ogrod 15.11,ogrod,Pixel,g4,obrot / chodzenie,all: (a)+(b)+(c)+(d),30,0.4,0.4,0.4

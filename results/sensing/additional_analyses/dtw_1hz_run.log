@@ -1,0 +1,71 @@
+A7(e) plain DTW on the 1 Hz z-scores of all signals, pairs within a recording (chance 50%)
+  ogrod 24.10  LC29H  g1 machniecie L / P       mean-dist 56%  1-NN 65%
+  ogrod 24.10  LC29H  g2 reka / kolano          mean-dist 56%  1-NN 80%
+  ogrod 24.10  LC29H  g3 przysiad / wstawanie   mean-dist 99%  1-NN 99%
+  ogrod 24.10  LC29H  g4 obrot / chodzenie      mean-dist 73%  1-NN 85%
+  ogrod 24.10  Pixel  g1 machniecie L / P       mean-dist 83%  1-NN 70%
+  ogrod 24.10  Pixel  g2 reka / kolano          mean-dist 78%  1-NN 71%
+  ogrod 24.10  Pixel  g3 przysiad / wstawanie   mean-dist 100%  1-NN 100%
+  ogrod 24.10  Pixel  g4 obrot / chodzenie      mean-dist 82%  1-NN 91%
+  pokoj 13.11  LC29H  g1 machniecie L / P       mean-dist 50%  1-NN 60%
+  pokoj 13.11  LC29H  g2 reka / kolano          mean-dist 60%  1-NN 60%
+  pokoj 13.11  LC29H  g3 przysiad / wstawanie   mean-dist 100%  1-NN 100%
+  pokoj 13.11  LC29H  g4 obrot / chodzenie      mean-dist 95%  1-NN 90%
+  pokoj 13.11  Pixel  g1 machniecie L / P       mean-dist 55%  1-NN 50%
+  pokoj 13.11  Pixel  g2 reka / kolano          mean-dist 90%  1-NN 65%
+  pokoj 13.11  Pixel  g3 przysiad / wstawanie   mean-dist 100%  1-NN 100%
+  pokoj 13.11  Pixel  g4 obrot / chodzenie      mean-dist 70%  1-NN 65%
+  pokoj 14.11  LC29H  g1 machniecie L / P       mean-dist 67%  1-NN 60%
+  pokoj 14.11  LC29H  g2 reka / kolano          mean-dist 83%  1-NN 87%
+  pokoj 14.11  LC29H  g3 przysiad / wstawanie   mean-dist 97%  1-NN 73%
+  pokoj 14.11  LC29H  g4 obrot / chodzenie      mean-dist 63%  1-NN 67%
+  pokoj 14.11  Pixel  g1 machniecie L / P       mean-dist 63%  1-NN 63%
+  pokoj 14.11  Pixel  g2 reka / kolano          mean-dist 73%  1-NN 60%
+  pokoj 14.11  Pixel  g3 przysiad / wstawanie   mean-dist 100%  1-NN 100%
+  pokoj 14.11  Pixel  g4 obrot / chodzenie      mean-dist 90%  1-NN 93%
+  ogrod 14.11  LC29H  g1 machniecie L / P       mean-dist 87%  1-NN 80%
+  ogrod 14.11  LC29H  g2 reka / kolano          mean-dist 100%  1-NN 90%
+  ogrod 14.11  LC29H  g3 przysiad / wstawanie   mean-dist 100%  1-NN 100%
+  ogrod 14.11  LC29H  g4 obrot / chodzenie      mean-dist 73%  1-NN 73%
+  ogrod 14.11  Pixel  g1 machniecie L / P       mean-dist 73%  1-NN 67%
+  ogrod 14.11  Pixel  g2 reka / kolano          mean-dist 93%  1-NN 100%
+  ogrod 14.11  Pixel  g3 przysiad / wstawanie   mean-dist 100%  1-NN 100%
+  ogrod 14.11  Pixel  g4 obrot / chodzenie      mean-dist 90%  1-NN 90%
+  pokoj 15.11  LC29H  g1 machniecie L / P       mean-dist 57%  1-NN 60%
+  pokoj 15.11  LC29H  g2 reka / kolano          mean-dist 67%  1-NN 43%
+  pokoj 15.11  LC29H  g3 przysiad / wstawanie   mean-dist 97%  1-NN 50%
+  pokoj 15.11  LC29H  g4 obrot / chodzenie      mean-dist 63%  1-NN 43%
+  pokoj 15.11  Pixel  g1 machniecie L / P       mean-dist 60%  1-NN 63%
+  pokoj 15.11  Pixel  g2 reka / kolano          mean-dist 83%  1-NN 87%
+  pokoj 15.11  Pixel  g3 przysiad / wstawanie   mean-dist 93%  1-NN 100%
+  pokoj 15.11  Pixel  g4 obrot / chodzenie      mean-dist 97%  1-NN 93%
+  ogrod 15.11  LC29H  g1 machniecie L / P       mean-dist 77%  1-NN 50%
+  ogrod 15.11  LC29H  g2 reka / kolano          mean-dist 83%  1-NN 83%
+  ogrod 15.11  LC29H  g3 przysiad / wstawanie   mean-dist 100%  1-NN 100%
+  ogrod 15.11  LC29H  g4 obrot / chodzenie      mean-dist 93%  1-NN 100%
+  ogrod 15.11  Pixel  g1 machniecie L / P       mean-dist 90%  1-NN 80%
+  ogrod 15.11  Pixel  g2 reka / kolano          mean-dist 83%  1-NN 90%
+  ogrod 15.11  Pixel  g3 przysiad / wstawanie   mean-dist 100%  1-NN 100%
+  ogrod 15.11  Pixel  g4 obrot / chodzenie      mean-dist 83%  1-NN 90%
+
+Mean over the 24 pairs:
+  LC29H  DTW 1 Hz, 1-NN                             75.0% | machniecie L / P 62%, obrot / chodzenie 76%, przysiad / wstawanie 87%, reka / kolano 74%
+  LC29H  DTW 1 Hz, mean distance to all templates   79.0% | machniecie L / P 65%, obrot / chodzenie 77%, przysiad / wstawanie 99%, reka / kolano 75%
+  Pixel  DTW 1 Hz, 1-NN                             82.9% | machniecie L / P 66%, obrot / chodzenie 87%, przysiad / wstawanie 100%, reka / kolano 79%
+  Pixel  DTW 1 Hz, mean distance to all templates   84.6% | machniecie L / P 71%, obrot / chodzenie 85%, przysiad / wstawanie 99%, reka / kolano 84%
+
+8 classes on another day (S3), plain DTW 1 Hz, signals matched by name, mean distance to the class (chance 12.5%):
+  LC29H  Outdoor 24.10  11.8% (n 400)
+  LC29H  Indoor 13.11   7.5% (n 80)
+  LC29H  Indoor 14.11   7.5% (n 120)
+  LC29H  Outdoor 14.11  6.7% (n 120)
+  LC29H  Indoor 15.11   10.0% (n 120)
+  LC29H  Outdoor 15.11  12.5% (n 120)
+  LC29H  mean over 6 days 9.3%
+  Pixel  Outdoor 24.10  11.5% (n 400)
+  Pixel  Indoor 13.11   18.8% (n 80)
+  Pixel  Indoor 14.11   15.0% (n 120)
+  Pixel  Outdoor 14.11  15.0% (n 120)
+  Pixel  Indoor 15.11   12.5% (n 120)
+  Pixel  Outdoor 15.11  18.3% (n 120)
+  Pixel  mean over 6 days 15.2%

@@ -1,0 +1,107 @@
+gestures_csi.py v1 - satellite = subcarrier, each class separately; window +1..+5 s, baseline 2 s before, z-score relative to rest
+1710_g1 LC29H : 23 signals, repetitions 200, rest windows 279
+1710_g1 Pixel : 4 signals, repetitions 200, rest windows 279
+1710_g2 LC29H : 22 signals, repetitions 200, rest windows 280
+1710_g2 Pixel : 1 signals, repetitions 200, rest windows 280
+1710_g3 LC29H : 25 signals, repetitions 177, rest windows 134
+1710_g3 Pixel : 45 signals, repetitions 177, rest windows 134
+1710_g4 LC29H : 28 signals, repetitions 200, rest windows 280
+1710_g4 Pixel : 41 signals, repetitions 200, rest windows 280
+2410_g1 LC29H : 56 signals, repetitions 100, rest windows 264
+2410_g1 Pixel : 47 signals, repetitions 100, rest windows 264
+2410_g2 LC29H : 51 signals, repetitions 100, rest windows 265
+2410_g2 Pixel : 44 signals, repetitions 100, rest windows 265
+2410_g3 LC29H : 55 signals, repetitions 100, rest windows 252
+2410_g3 Pixel : 38 signals, repetitions 100, rest windows 252
+2410_g4 LC29H : 55 signals, repetitions 100, rest windows 265
+2410_g4 Pixel : 42 signals, repetitions 100, rest windows 265
+
+=== machnięcie L (MACHNIJ_LEWA)
+  1710_g1 LC29H  n=100 | AUC vs rest 0.53 (detected FA5% 5%) | AUC vs others 0.53 (perm p 0.249, perm 95% 0.57) | level CONTROL 0.69 | stability r1~r2 +0.25 (95% of random +0.30, p 0.146), vs other gesture +0.12
+      real time: sensitivity 5% (5/100), precision 36%, confusions 0.32/min, false 0.09/min, detections 14 in 22.1 min
+  1710_g1 Pixel  n=100 | AUC vs rest 0.59 (detected FA5% 5%) | AUC vs others 0.54 (perm p 0.199, perm 95% 0.58) | level CONTROL 0.63 | stability r1~r2 +0.20 (95% of random +0.32, p 0.128), vs other gesture +0.26
+      real time: sensitivity 8% (8/100), precision 44%, confusions 0.27/min, false 0.18/min, detections 18 in 22.1 min
+  2410_g1 LC29H  n= 50 | AUC vs rest 0.80 (detected FA5% 50%) | AUC vs others 0.74 (perm p 0.005, perm 95% 0.61) | level CONTROL 0.52 | stability r1~r2 +0.41 (95% of random +0.11, p 0.002), vs other gesture +0.10
+      real time: sensitivity 34% (17/50), precision 81%, confusions 0.09/min, false 0.27/min, detections 21 in 11.1 min
+  2410_g1 Pixel  n= 50 | AUC vs rest 0.86 (detected FA5% 50%) | AUC vs others 0.84 (perm p 0.005, perm 95% 0.61) | level CONTROL 0.47 | stability r1~r2 +0.43 (95% of random +0.03, p 0.002), vs other gesture -0.08
+      real time: sensitivity 34% (17/50), precision 81%, confusions 0.18/min, false 0.18/min, detections 21 in 11.1 min
+
+=== machnięcie P (MACHNIJ_PRAWA)
+  1710_g1 LC29H  n=100 | AUC vs rest 0.88 (detected FA5% 72%) | AUC vs others 0.86 (perm p 0.005, perm 95% 0.58) | level CONTROL 0.69 | stability r1~r2 +0.71 (95% of random +0.15, p 0.002), vs other gesture +0.10
+      real time: sensitivity 73% (73/100), precision 85%, confusions 0.36/min, false 0.23/min, detections 86 in 22.1 min
+  1710_g1 Pixel  n=100 | AUC vs rest 0.52 (detected FA5% 4%) | AUC vs others 0.51 (perm p 0.408, perm 95% 0.58) | level CONTROL 0.63 | stability r1~r2 +0.07 (95% of random +0.25, p 0.126), vs other gesture -0.10
+      real time: sensitivity 5% (5/100), precision 50%, confusions 0.09/min, false 0.14/min, detections 10 in 22.1 min
+  2410_g1 LC29H  n= 50 | AUC vs rest 0.68 (detected FA5% 18%) | AUC vs others 0.61 (perm p 0.065, perm 95% 0.61) | level CONTROL 0.52 | stability r1~r2 +0.24 (95% of random +0.14, p 0.002), vs other gesture +0.13
+      real time: sensitivity 14% (7/50), precision 54%, confusions 0.54/min, false 0.00/min, detections 13 in 11.1 min
+  2410_g1 Pixel  n= 50 | AUC vs rest 0.80 (detected FA5% 30%) | AUC vs others 0.81 (perm p 0.005, perm 95% 0.60) | level CONTROL 0.47 | stability r1~r2 +0.39 (95% of random +0.04, p 0.002), vs other gesture +0.03
+      real time: sensitivity 16% (8/50), precision 67%, confusions 0.18/min, false 0.18/min, detections 12 in 11.1 min
+
+=== ręka w górę (PODNIES_REKE)
+  1710_g2 LC29H  n=100 | AUC vs rest 0.84 (detected FA5% 48%) | AUC vs others 0.70 (perm p 0.005, perm 95% 0.57) | level CONTROL 0.79 | stability r1~r2 +0.70 (95% of random +0.25, p 0.002), vs other gesture +0.25
+      real time: sensitivity 39% (39/100), precision 70%, confusions 0.68/min, false 0.09/min, detections 56 in 22.1 min
+  1710_g2 Pixel  n=100 | AUC vs rest 0.55 (detected FA5% 6%) | AUC vs others 0.52 (perm p 0.368, perm 95% 0.58) | level CONTROL 0.36 | stability r1~r2 +0.03 (95% of random +0.79, p 0.473), vs other gesture -0.70
+      real time: sensitivity 7% (7/100), precision 30%, confusions 0.50/min, false 0.23/min, detections 23 in 22.1 min
+  2410_g2 LC29H  n= 50 | AUC vs rest 0.68 (detected FA5% 16%) | AUC vs others 0.68 (perm p 0.015, perm 95% 0.63) | level CONTROL 0.51 | stability r1~r2 +0.17 (95% of random +0.09, p 0.010), vs other gesture -0.03
+      real time: sensitivity 14% (7/50), precision 44%, confusions 0.54/min, false 0.27/min, detections 16 in 11.1 min
+  2410_g2 Pixel  n= 50 | AUC vs rest 0.61 (detected FA5% 14%) | AUC vs others 0.72 (perm p 0.010, perm 95% 0.60) | level CONTROL 0.45 | stability r1~r2 +0.24 (95% of random +0.17, p 0.006), vs other gesture -0.03
+      real time: sensitivity 8% (4/50), precision 80%, confusions 0.09/min, false 0.00/min, detections 5 in 11.1 min
+
+=== kolano w górę (PODNIES_NOGE)
+  1710_g2 LC29H  n=100 | AUC vs rest 0.84 (detected FA5% 47%) | AUC vs others 0.75 (perm p 0.005, perm 95% 0.55) | level CONTROL 0.79 | stability r1~r2 +0.67 (95% of random +0.28, p 0.002), vs other gesture +0.36
+      real time: sensitivity 44% (44/100), precision 80%, confusions 0.36/min, false 0.14/min, detections 55 in 22.1 min
+  1710_g2 Pixel  n=100 | AUC vs rest 0.47 (detected FA5% 9%) | AUC vs others 0.50 (perm p 0.612, perm 95% 0.59) | level CONTROL 0.36 | stability r1~r2 -0.21 (95% of random +0.63, p 0.902), vs other gesture +0.40
+      real time: sensitivity 19% (19/100), precision 51%, confusions 0.54/min, false 0.27/min, detections 37 in 22.1 min
+  2410_g2 LC29H  n= 50 | AUC vs rest 0.78 (detected FA5% 34%) | AUC vs others 0.78 (perm p 0.005, perm 95% 0.61) | level CONTROL 0.51 | stability r1~r2 +0.22 (95% of random +0.08, p 0.002), vs other gesture -0.02
+      real time: sensitivity 22% (11/50), precision 69%, confusions 0.27/min, false 0.18/min, detections 16 in 11.1 min
+  2410_g2 Pixel  n= 50 | AUC vs rest 0.73 (detected FA5% 22%) | AUC vs others 0.77 (perm p 0.005, perm 95% 0.62) | level CONTROL 0.45 | stability r1~r2 +0.19 (95% of random -0.02, p 0.002), vs other gesture -0.06
+      real time: sensitivity 12% (6/50), precision 75%, confusions 0.18/min, false 0.00/min, detections 8 in 11.1 min
+
+=== przysiad (KUCNIJ)
+  1710_g3 LC29H  n= 89 | AUC vs rest 0.99 (detected FA5% 94%) | AUC vs others 1.00 (perm p 0.005, perm 95% 0.57) | level CONTROL 0.96 | stability r1~r2 +0.80 (95% of random +0.30, p 0.002), vs other gesture -0.61
+      real time: sensitivity 93% (83/89), precision 100%, confusions 0.00/min, false 0.00/min, detections 83 in 18.6 min
+  1710_g3 Pixel  n= 89 | AUC vs rest 0.95 (detected FA5% 85%) | AUC vs others 0.99 (perm p 0.005, perm 95% 0.57) | level CONTROL 0.90 | stability r1~r2 +0.69 (95% of random +0.16, p 0.002), vs other gesture -0.59
+      real time: sensitivity 69% (61/89), precision 98%, confusions 0.05/min, false 0.00/min, detections 62 in 18.6 min
+  2410_g3 LC29H  n= 50 | AUC vs rest 0.96 (detected FA5% 86%) | AUC vs others 1.00 (perm p 0.005, perm 95% 0.61) | level CONTROL 0.67 | stability r1~r2 +0.48 (95% of random +0.02, p 0.002), vs other gesture -0.42
+      real time: sensitivity 82% (41/50), precision 98%, confusions 0.00/min, false 0.09/min, detections 42 in 11.1 min
+  2410_g3 Pixel  n= 50 | AUC vs rest 0.85 (detected FA5% 56%) | AUC vs others 0.99 (perm p 0.005, perm 95% 0.62) | level CONTROL 0.66 | stability r1~r2 +0.41 (95% of random +0.18, p 0.002), vs other gesture -0.43
+      real time: sensitivity 46% (23/50), precision 96%, confusions 0.00/min, false 0.09/min, detections 24 in 11.1 min
+
+=== wstawanie (WSTAN)
+  1710_g3 LC29H  n= 88 | AUC vs rest 0.98 (detected FA5% 86%) | AUC vs others 1.00 (perm p 0.005, perm 95% 0.56) | level CONTROL 0.96 | stability r1~r2 +0.69 (95% of random +0.15, p 0.002), vs other gesture -0.72
+      real time: sensitivity 74% (65/88), precision 98%, confusions 0.00/min, false 0.05/min, detections 66 in 18.6 min
+  1710_g3 Pixel  n= 88 | AUC vs rest 0.89 (detected FA5% 65%) | AUC vs others 0.97 (perm p 0.005, perm 95% 0.57) | level CONTROL 0.90 | stability r1~r2 +0.54 (95% of random +0.15, p 0.002), vs other gesture -0.54
+      real time: sensitivity 65% (57/88), precision 97%, confusions 0.05/min, false 0.05/min, detections 59 in 18.6 min
+  2410_g3 LC29H  n= 50 | AUC vs rest 0.93 (detected FA5% 72%) | AUC vs others 0.99 (perm p 0.005, perm 95% 0.61) | level CONTROL 0.67 | stability r1~r2 +0.48 (95% of random +0.20, p 0.002), vs other gesture -0.41
+      real time: sensitivity 68% (34/50), precision 97%, confusions 0.00/min, false 0.09/min, detections 35 in 11.1 min
+  2410_g3 Pixel  n= 50 | AUC vs rest 0.95 (detected FA5% 74%) | AUC vs others 1.00 (perm p 0.005, perm 95% 0.60) | level CONTROL 0.66 | stability r1~r2 +0.51 (95% of random +0.17, p 0.002), vs other gesture -0.47
+      real time: sensitivity 74% (37/50), precision 97%, confusions 0.09/min, false 0.00/min, detections 38 in 11.1 min
+
+=== obrót w lewo (OBROT_W_LEWO)
+  1710_g4 LC29H  n= 50 | AUC vs rest 0.63 (detected FA5% 28%) | AUC vs others 0.72 (perm p 0.005, perm 95% 0.58) | level CONTROL 0.78 | stability r1~r2 +0.34 (95% of random +0.27, p 0.026), vs other gesture -0.18
+      real time: sensitivity 28% (14/50), precision 34%, confusions 0.47/min, false 0.59/min, detections 41 in 25.4 min
+  1710_g4 Pixel  n= 50 | AUC vs rest 0.48 (detected FA5% 4%) | AUC vs others 0.49 (perm p 0.607, perm 95% 0.59) | level CONTROL 0.74 | stability r1~r2 -0.04 (95% of random +0.24, p 0.844), vs other gesture +0.00
+      real time: sensitivity 2% (1/50), precision 5%, confusions 0.31/min, false 0.39/min, detections 19 in 25.4 min
+  2410_g4 LC29H  n= 26 | AUC vs rest 0.59 (detected FA5% 15%) | AUC vs others 0.53 (perm p 0.373, perm 95% 0.62) | level CONTROL 0.47 | stability r1~r2 +0.08 (95% of random +0.07, p 0.042), vs other gesture -0.03
+      real time: sensitivity 4% (1/26), precision 33%, confusions 0.08/min, false 0.08/min, detections 3 in 12.8 min
+  2410_g4 Pixel  n= 26 | AUC vs rest 0.52 (detected FA5% 12%) | AUC vs others 0.59 (perm p 0.100, perm 95% 0.61) | level CONTROL 0.40 | stability r1~r2 +0.06 (95% of random +0.11, p 0.204), vs other gesture +0.02
+      real time: sensitivity 15% (4/26), precision 29%, confusions 0.55/min, false 0.23/min, detections 14 in 12.8 min
+
+=== obrót w prawo (OBROT_W_PRAWO)
+  1710_g4 LC29H  n= 50 | AUC vs rest 0.69 (detected FA5% 10%) | AUC vs others 0.65 (perm p 0.010, perm 95% 0.61) | level CONTROL 0.83 | stability r1~r2 +0.25 (95% of random +0.26, p 0.080), vs other gesture +0.02
+      real time: sensitivity 18% (9/50), precision 21%, confusions 0.63/min, false 0.67/min, detections 42 in 25.4 min
+  1710_g4 Pixel  n= 50 | AUC vs rest 0.61 (detected FA5% 16%) | AUC vs others 0.66 (perm p 0.005, perm 95% 0.59) | level CONTROL 0.73 | stability r1~r2 +0.20 (95% of random +0.20, p 0.060), vs other gesture -0.02
+      real time: sensitivity 10% (5/50), precision 17%, confusions 0.43/min, false 0.51/min, detections 29 in 25.4 min
+  2410_g4 LC29H  n= 24 | AUC vs rest 0.49 (detected FA5% 0%) | AUC vs others 0.39 (perm p 0.935, perm 95% 0.61) | level CONTROL 0.44 | stability r1~r2 -0.03 (95% of random +0.28, p 0.802), vs other gesture +0.30
+      real time: sensitivity 8% (2/24), precision 25%, confusions 0.31/min, false 0.16/min, detections 8 in 12.8 min
+  2410_g4 Pixel  n= 24 | AUC vs rest 0.53 (detected FA5% 12%) | AUC vs others 0.50 (perm p 0.517, perm 95% 0.62) | level CONTROL 0.49 | stability r1~r2 -0.03 (95% of random +0.14, p 0.603), vs other gesture +0.04
+      real time: sensitivity 4% (1/24), precision 8%, confusions 0.78/min, false 0.08/min, detections 12 in 12.8 min
+
+=== chodzenie (IDZ)
+  1710_g4 LC29H  n=100 | AUC vs rest 0.78 (detected FA5% 39%) | AUC vs others 0.76 (perm p 0.005, perm 95% 0.56) | level CONTROL 0.95 | stability r1~r2 +0.52 (95% of random +0.19, p 0.002), vs other gesture +0.08
+      real time: sensitivity 26% (26/100), precision 65%, confusions 0.39/min, false 0.16/min, detections 40 in 25.4 min
+  1710_g4 Pixel  n=100 | AUC vs rest 0.71 (detected FA5% 20%) | AUC vs others 0.70 (perm p 0.005, perm 95% 0.58) | level CONTROL 0.86 | stability r1~r2 +0.34 (95% of random +0.19, p 0.002), vs other gesture -0.01
+      real time: sensitivity 11% (11/100), precision 73%, confusions 0.00/min, false 0.16/min, detections 15 in 25.4 min
+  2410_g4 LC29H  n= 50 | AUC vs rest 0.97 (detected FA5% 84%) | AUC vs others 0.92 (perm p 0.005, perm 95% 0.60) | level CONTROL 0.45 | stability r1~r2 +0.58 (95% of random +0.08, p 0.002), vs other gesture +0.00
+      real time: sensitivity 82% (41/50), precision 79%, confusions 0.70/min, false 0.16/min, detections 52 in 12.8 min
+  2410_g4 Pixel  n= 50 | AUC vs rest 0.90 (detected FA5% 78%) | AUC vs others 0.85 (perm p 0.005, perm 95% 0.60) | level CONTROL 0.44 | stability r1~r2 +0.47 (95% of random +0.03, p 0.002), vs other gesture -0.15
+      real time: sensitivity 72% (36/50), precision 80%, confusions 0.62/min, false 0.08/min, detections 45 in 12.8 min

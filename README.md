@@ -1,6 +1,7 @@
 # GNSS measurement and sensing capability
 
-This repository has the data and results from my engineering thesis. I compared two GNSS receivers:
+Data, analysis code and results of the engineering thesis on the positioning accuracy and sensing capability of two
+low-cost GNSS receivers. Both receivers recorded at the same time:
 
 - **Quectel LC29H(DA)**, a dual-band module on a HAT for a Raspberry Pi 3 Model B+. I logged its raw output and also
   used its built-in RTK with ASG-EUPOS corrections.
@@ -10,21 +11,26 @@ Both were mounted on one lighting stand, about 0.28 m apart. I did not have a ge
 second receiver for a base station, so every reference used here comes from ASG-EUPOS or from the LC29H itself
 (see `measurement_accuracy/reference/reference.md`).
 
-The work had three parts, and the top-level folders follow them:
+The work had three goals, and the repository follows them:
 
-| Folder | What is inside |
+| Path | Content |
 |---|---|
-| `measurement_accuracy/` | goal 1: positioning accuracy outdoors (urban Krakow, open sky) |
-| `indoor_measurements/` | goal 2: signal reception and positioning inside a building |
-| `sensing/` | goal 3: using GNSS signals to sense people (presence, people counting, gestures, breathing) |
-| `results/` | figures and tables for every method, split by device |
-| `methods.md` | description of every method and its main result (section numbers used in `results/`) |
-| `SPLITS.md` | for every result table: which data the model was trained on and which data it was tested on |
-| `LOG.md` | extract from my project log: a description of every recording session (what, setup, Pixel warm-up, problems) and the numbers in `results/` and `scripts/` that come from notes, not from a file in this repository |
-| `scripts/` | analysis and recording scripts, with a map from every `results/` folder to the scripts |
+| `measurement_accuracy/` | goal 1 data: positioning accuracy outdoors (urban Krakow, open sky) |
+| `indoor_measurements/` | goal 2 data: signal reception and positioning inside a building |
+| `sensing/` | goal 3 data: sensing people with GNSS signals (presence, people counting, gestures, breathing) |
+| `results/` | figures, tables and summaries for every method, split by goal, method and device ([`results/README.md`](results/README.md)) |
+| `scripts/` | recording and analysis code, grouped by goal ([`scripts/README.md`](scripts/README.md)) |
+| [`methods.md`](methods.md) | every method and its main result; its section numbers are used throughout `results/` |
+| [`SPLITS.md`](SPLITS.md) | for every result: which data the model was trained on and which data it was tested on |
+| [`LOG.md`](LOG.md) | project log: every recording session (setup, Pixel warm-up, problems) and the source of every number that is not written to a file by a script |
 
-The analysis and recording scripts are in `scripts/` (one folder). `scripts/README.md` says which script produced which
-result, which data layout the scripts read and where they write (`results/script_outputs/`).
+## Where to start
+
+- **Main numbers:** `methods.md`, then `results/<goal>/<method>/<device>/results.txt`.
+- **A recording:** the sections below describe the folder layout of each goal; `LOG.md`, part A, describes how and
+  when each session was recorded.
+- **Re-running an analysis:** `python scripts/run.py <script>`; `scripts/README.md` lists every script, the result
+  it produced and the input data it expects.
 
 
 ## Things to know before using the data
@@ -64,12 +70,14 @@ measurement_accuracy/
 │   ├── 2026-10-05/             ~6 h session
 │   │   ├── lc29h/
 │   │   │   ├── rtk_live/       gga.csv and rtk_DDMM.pos: live RTK position from the receiver
-│   │   │   ├── rtklib_ppk/     ppk_f9p_251.pos: PPK in RTKLIB against the VRS base
+│   │   │   ├── rtklib_ppk/     ppk_lc29h_DDMM.pos, ppk_lc29h_l1e1_DDMM.pos: PPK in RTKLIB against the VRS base
+│   │   │   │                   (scripts/measurement_accuracy/ppk_rtklib.ps1, 03.12); ppk_f9p_251.pos: older run, superseded
 │   │   │   └── rtklib_spp/     spp_cn0_mask_40.pos, spp_no_cn0_mask.pos: SPP in RTKLIB with / without the C/N0
 │   │   │                       mask of 40 dB-Hz (06.10: only with the mask)
 │   │   ├── pixel/
 │   │   │   ├── chipset_fix/    fw_DDMM.pos: position computed by the phone
-│   │   │   ├── rtklib_ppk/     ppk_px35_DDMM.pos, ppk_px40_DDMM.pos (C/N0 mask 35 / 40 dB-Hz)
+│   │   │   ├── rtklib_ppk/     ppk_pixel_mask35_DDMM.pos, ppk_pixel_float_mask25/_nomask_DDMM.pos (03.12);
+│   │   │   │                   ppk_px35_DDMM.pos, ppk_px40_DDMM.pos: older runs, superseded
 │   │   │   └── rtklib_spp/     spp35_DDMM.pos, spp40_DDMM.pos
 │   │   └── raw/                krakow_<date>_raw.zip.001-003: raw logs (split zip)
 │   └── 2026-10-06/             ~5 h session, same layout
@@ -84,8 +92,8 @@ measurement_accuracy/
 │   │       ├── chipset_fix/
 │   │       ├── rtklib_ppk/
 │   │       └── rtklib_spp/
-│   └── 2026-10-04/             open sky, 5 h, layout as 03.10 (no SPP, no .nmea); live RTK kept a
-│                               wrong Fix for ~2 h - not in the accuracy tables
+│   └── 2026-10-04/             open sky, 5 h, layout as 03.10 (no SPP, no .nmea); second open-sky
+│                               session, live RTK kept a wrong Fix for ~2 h
 ├── base_station_asg_eupos/     zipped VRS / base RINEX from ASG-EUPOS, one zip per session
 ├── config/                     RTKLIB configuration files (rnx2rtkp, RTKLIB EX 2.5.1)
 └── reference/reference.md      reference coordinates and how they were obtained
@@ -103,8 +111,9 @@ differential` = age of the corrections (up to 120 s during the break). The VRS s
 (column `stacja`: 1468 in every epoch with corrections, empty in the SPP epochs).
 
 There was no surveyed point. In Krakow the reference is the median of the LC29H RTK Fix positions from both days.
-For the open sky session it is the median of the same session, so for the LC29H those numbers show precision rather
-than accuracy. Details are in `reference/reference.md`.
+For the open-sky sessions it is the median of the LC29H Fix positions of the same session (04.10: before the break
+in the corrections at 11:18 UTC), so for the LC29H those numbers show precision rather than accuracy. Details are in
+`reference/reference.md`.
 
 
 ## indoor_measurements/
@@ -223,40 +232,17 @@ sessions of a given site.
 | `outdoor_session_1` … `outdoor_session_3` | garden | 240° (SW), measured with a phone compass |
 
 
-## results/
+## results/ and scripts/
 
-Results are organised the same way as the methods in the thesis: goal, then method, then device.
+Results are organised like the methods of the thesis: goal, then method, then device
+(`results/<goal>/<method>/<device>/`). Each device folder has a `results.txt` with the main numbers and the sources
+of its files, the figures (PNG) and the numbers (CSV). `results/README.md` maps every folder to its section of
+`methods.md`; `results/sensing/additional_analyses/` and `results/sensing/upsampling_methods/` have their own README.
 
-```
-results/
-├── measurement_accuracy/
-│   ├── receiver_positioning/   LC29H live RTK, Pixel chipset fix
-│   ├── rtklib_ppk/
-│   └── rtklib_spp/
-├── indoor_measurements/
-│   ├── attenuation/            C/N0 drop indoors, tracked satellites
-│   └── indoor_positioning/     SPP and receiver position indoors
-└── sensing/
-    ├── presence/
-    ├── counting_mean_signals/
-    ├── counting_wifi_csi/
-    ├── gestures_wifi_csi/      every signal treated like a WiFi CSI subcarrier
-    ├── gestures_gpsense/       my reimplementation of GPSense (Dong et al., MobiCom 2024)
-    ├── breathing_gpsense/
-    └── breathing_rate/
-        (each method)
-        ├── lc29h/
-        └── pixel/
-```
+The scripts are grouped in the same way (`scripts/measurement_accuracy/`, `scripts/indoor_measurements/`,
+`scripts/sensing/<task>/`, plus `common/`, `recording/`, `figures/` and `diagnostics/`) and are started through the
+launcher `scripts/run.py`. `scripts/README.md` describes every script, says which result it produced and explains the
+input data layout the analysis scripts expect.
 
-Each device folder contains:
-
-- `results.txt` with the main numbers, a list of the files and where they came from. Start with this file.
-- PNG figures. A figure that shows both devices is copied into both folders.
-- CSV files with the numbers for that device.
-
-`results/README.md` lists which section of the thesis each folder belongs to. Some older figures still have Polish
-labels (the breathing spectra from 15.11 and the people-counting figure); this is noted in their `results.txt`.
-
-Confidence intervals are 95%: block bootstrap for goal 1, Wilson for accuracies and Hanley-McNeil for AUC. For
-goal 3 they assume that repetitions within one session are independent, so treat them as rough.
+Confidence intervals are 95%: moving-block bootstrap for goal 1, Wilson for accuracies and Hanley-McNeil for AUC.
+For goal 3 they assume that repetitions within one session are independent, so they are nominal.

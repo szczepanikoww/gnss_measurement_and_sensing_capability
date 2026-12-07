@@ -1,0 +1,89 @@
+A8/A9  loaded 48 recordings (30 s)
+
+Pairs within a recording (chance 50%), accuracy per mode:
+  Outdoor 24.10 LC29H  g1 machniecie L / P       all 54%  sides x el 55%  cone 83%  GPS only 55%   (cone: 6.7 signals)
+  Outdoor 24.10 LC29H  g2 reka / kolano          all 84%  sides x el 90%  cone 86%  GPS only 53%   (cone: 5.8 signals)
+  Outdoor 24.10 LC29H  g3 przysiad / wstawanie   all 53%  sides x el 65%  cone 59%  GPS only 69%   (cone: 6.5 signals)
+  Outdoor 24.10 LC29H  g4 obrot / chodzenie      all 70%  sides x el 83%  cone 77%  GPS only 61%   (cone: 6.3 signals)
+  Outdoor 24.10 Pixel  g1 machniecie L / P       all 74%  sides x el 72%  cone 96%  GPS only 52%   (cone: 3.7 signals)
+  Outdoor 24.10 Pixel  g2 reka / kolano          all 77%  sides x el 86%  cone 77%  GPS only 74%   (cone: 4.4 signals)
+  Outdoor 24.10 Pixel  g3 przysiad / wstawanie   all 77%  sides x el 92%  cone 80%  GPS only 71%   (cone: 6.4 signals)
+  Outdoor 24.10 Pixel  g4 obrot / chodzenie      all 79%  sides x el 84%  cone 78%  GPS only 77%   (cone: 5.1 signals)
+  Indoor 13.11  LC29H  g1 machniecie L / P       all 40%  sides x el 55%  cone 55%  GPS only 20%   (cone: 4.0 signals)
+  Indoor 13.11  LC29H  g2 reka / kolano          all 45%  sides x el 55%  cone 60%  GPS only 65%   (cone: 5.9 signals)
+  Indoor 13.11  LC29H  g3 przysiad / wstawanie   all 80%  sides x el 100%  cone 100%  GPS only 65%   (cone: 7.0 signals)
+  Indoor 13.11  LC29H  g4 obrot / chodzenie      all 85%  sides x el 85%  cone 95%  GPS only 75%   (cone: 7.0 signals)
+  Indoor 13.11  Pixel  g1 machniecie L / P       all 85%  sides x el 70%  cone 65%  GPS only 60%   (cone: 6.3 signals)
+  Indoor 13.11  Pixel  g2 reka / kolano          all 35%  sides x el 60%  cone 35%  GPS only 55%   (cone: 6.0 signals)
+  Indoor 13.11  Pixel  g3 przysiad / wstawanie   all 100%  sides x el 100%  cone 100%  GPS only 90%   (cone: 7.0 signals)
+  Indoor 13.11  Pixel  g4 obrot / chodzenie      all 85%  sides x el 90%  cone 85%  GPS only 85%   (cone: 7.0 signals)
+  Indoor 14.11  LC29H  g1 machniecie L / P       all 47%  sides x el 53%  cone 47%  GPS only 50%   (cone: 3.4 signals)
+  Indoor 14.11  LC29H  g2 reka / kolano          all 43%  sides x el 47%  cone 50%  GPS only 47%   (cone: 5.0 signals)
+  Indoor 14.11  LC29H  g3 przysiad / wstawanie   all 97%  sides x el 93%  cone 97%  GPS only 50%   (cone: 5.0 signals)
+  Indoor 14.11  LC29H  g4 obrot / chodzenie      all 87%  sides x el 87%  cone 90%  GPS only 70%   (cone: 5.2 signals)
+  Indoor 14.11  Pixel  g1 machniecie L / P       all 67%  sides x el 60%  cone 57%  GPS only 53%   (cone: 3.0 signals)
+  Indoor 14.11  Pixel  g2 reka / kolano          all 63%  sides x el 47%  cone 60%  GPS only 67%   (cone: 2.5 signals)
+  Indoor 14.11  Pixel  g3 przysiad / wstawanie   all 97%  sides x el 100%  cone 97%  GPS only 80%   (cone: 3.2 signals)
+  Indoor 14.11  Pixel  g4 obrot / chodzenie      all 90%  sides x el 90%  cone 90%  GPS only 90%   (cone: 6.0 signals)
+  Outdoor 14.11 LC29H  g1 machniecie L / P       all 60%  sides x el 67%  cone 57%  GPS only 70%   (cone: 4.6 signals)
+  Outdoor 14.11 LC29H  g2 reka / kolano          all 67%  sides x el 93%  cone 77%  GPS only 63%   (cone: 5.8 signals)
+  Outdoor 14.11 LC29H  g3 przysiad / wstawanie   all 50%  sides x el 87%  cone 57%  GPS only 97%   (cone: 3.3 signals)
+  Outdoor 14.11 LC29H  g4 obrot / chodzenie      all 57%  sides x el 80%  cone 77%  GPS only 57%   (cone: 4.1 signals)
+  Outdoor 14.11 Pixel  g1 machniecie L / P       all 67%  sides x el 60%  cone 60%  GPS only 60%   (cone: 2.2 signals)
+  Outdoor 14.11 Pixel  g2 reka / kolano          all 90%  sides x el 93%  cone 90%  GPS only 77%   (cone: 1.0 signals)
+  Outdoor 14.11 Pixel  g3 przysiad / wstawanie   all 100%  sides x el 100%  cone 100%  GPS only 100%   (cone: 1.0 signals)
+  Outdoor 14.11 Pixel  g4 obrot / chodzenie      all 70%  sides x el 80%  cone 93%  GPS only 67%   (cone: 3.0 signals)
+  Indoor 15.11  LC29H  g1 machniecie L / P       all 47%  sides x el 53%  cone 63%  GPS only 60%   (cone: 5.0 signals)
+  Indoor 15.11  LC29H  g2 reka / kolano          all 67%  sides x el 73%  cone 70%  GPS only 90%   (cone: 5.0 signals)
+  Indoor 15.11  LC29H  g3 przysiad / wstawanie   all 90%  sides x el 93%  cone 93%  GPS only 67%   (cone: 4.0 signals)
+  Indoor 15.11  LC29H  g4 obrot / chodzenie      all 87%  sides x el 87%  cone 90%  GPS only 87%   (cone: 4.0 signals)
+  Indoor 15.11  Pixel  g1 machniecie L / P       all 67%  sides x el 57%  cone 63%  GPS only 87%   (cone: 5.0 signals)
+  Indoor 15.11  Pixel  g2 reka / kolano          all 77%  sides x el 73%  cone 80%  GPS only 57%   (cone: 3.0 signals)
+  Indoor 15.11  Pixel  g3 przysiad / wstawanie   all 93%  sides x el 80%  cone 87%  GPS only 87%   (cone: 4.0 signals)
+  Indoor 15.11  Pixel  g4 obrot / chodzenie      all 90%  sides x el 90%  cone 90%  GPS only 83%   (cone: 3.6 signals)
+  Outdoor 15.11 LC29H  g1 machniecie L / P       all 73%  sides x el 73%  cone 77%  GPS only 70%   (cone: 4.0 signals)
+  Outdoor 15.11 LC29H  g2 reka / kolano          all 67%  sides x el 63%  cone 73%  GPS only 83%   (cone: 4.0 signals)
+  Outdoor 15.11 LC29H  g3 przysiad / wstawanie   all 97%  sides x el 100%  cone 90%  GPS only 70%   (cone: 1.0 signals)
+  Outdoor 15.11 LC29H  g4 obrot / chodzenie      all 83%  sides x el 93%  cone 80%  GPS only 77%   (cone: 1.0 signals)
+  Outdoor 15.11 Pixel  g1 machniecie L / P       all 63%  sides x el 53%  cone 80%  GPS only 60%   (cone: 3.0 signals)
+  Outdoor 15.11 Pixel  g2 reka / kolano          all 63%  sides x el 80%  cone 63%  GPS only 53%   (cone: 3.0 signals)
+  Outdoor 15.11 Pixel  g3 przysiad / wstawanie   all 93%  sides x el 100%  cone 93%  GPS only 73%   (cone: 1.0 signals)
+  Outdoor 15.11 Pixel  g4 obrot / chodzenie      all 90%  sides x el 97%  cone 90%  GPS only 67%   (cone: 1.0 signals)
+
+8 classes on another day, S3 = all other sessions without 17.10 (chance 12.5%):
+  LC29H  all         mean over 6 days 37.5% (t-CI 24.1%-51.0%); 15%, 36%, 48%, 36%, 39%, 51%
+  LC29H  sides x el  mean over 6 days 38.4% (t-CI 25.0%-51.8%); 14%, 50%, 41%, 46%, 42%, 38%
+  LC29H  cone        mean over 6 days 33.9% (t-CI 22.3%-45.4%); 15%, 31%, 41%, 43%, 29%, 43%
+  LC29H  GPS only    mean over 6 days 23.3% (t-CI 16.4%-30.2%); 16%, 19%, 35%, 26%, 22%, 22%
+  Pixel  all         mean over 6 days 33.8% (t-CI 24.8%-42.9%); 22%, 32%, 42%, 45%, 27%, 35%
+  Pixel  sides x el  mean over 6 days 35.9% (t-CI 23.8%-48.0%); 19%, 35%, 47%, 50%, 28%, 37%
+  Pixel  cone        mean over 6 days 33.0% (t-CI 20.0%-46.1%); 22%, 21%, 47%, 48%, 23%, 38%
+  Pixel  GPS only    mean over 6 days 28.0% (t-CI 18.4%-37.6%); 14%, 31%, 36%, 32%, 36%, 20%
+
+Sidereal time (room; 13.11 and 14.11 recorded at nearly the same sidereal time, 15.11 about 6.5 h apart):
+  LC29H  all       test Indoor 14.11 <- train Indoor 13.11 (same sidereal time): 42.5% (34%-51%, n 120)
+  LC29H  all       test Indoor 14.11 <- train Indoor 15.11 (6.5 h apart       ): 46.7% (38%-56%, n 120)
+  LC29H  all       test Indoor 13.11 <- train Indoor 14.11 (same sidereal time): 32.5% (23%-43%, n 80)
+  LC29H  all       test Indoor 13.11 <- train Indoor 15.11 (6.5 h apart       ): 35.0% (25%-46%, n 80)
+  LC29H  GPS only  test Indoor 14.11 <- train Indoor 13.11 (same sidereal time): 18.3% (12%-26%, n 120)
+  LC29H  GPS only  test Indoor 14.11 <- train Indoor 15.11 (6.5 h apart       ): 25.8% (19%-34%, n 120)
+  LC29H  GPS only  test Indoor 13.11 <- train Indoor 14.11 (same sidereal time): 26.2% (18%-37%, n 80)
+  LC29H  GPS only  test Indoor 13.11 <- train Indoor 15.11 (6.5 h apart       ): 13.8% (8%-23%, n 80)
+  Pixel  all       test Indoor 14.11 <- train Indoor 13.11 (same sidereal time): 31.7% (24%-40%, n 120)
+  Pixel  all       test Indoor 14.11 <- train Indoor 15.11 (6.5 h apart       ): 40.0% (32%-49%, n 120)
+  Pixel  all       test Indoor 13.11 <- train Indoor 14.11 (same sidereal time): 25.0% (17%-35%, n 80)
+  Pixel  all       test Indoor 13.11 <- train Indoor 15.11 (6.5 h apart       ): 40.0% (30%-51%, n 80)
+  Pixel  GPS only  test Indoor 14.11 <- train Indoor 13.11 (same sidereal time): 27.5% (20%-36%, n 120)
+  Pixel  GPS only  test Indoor 14.11 <- train Indoor 15.11 (6.5 h apart       ): 30.8% (23%-40%, n 120)
+  Pixel  GPS only  test Indoor 13.11 <- train Indoor 14.11 (same sidereal time): 21.2% (14%-31%, n 80)
+  Pixel  GPS only  test Indoor 13.11 <- train Indoor 15.11 (6.5 h apart       ): 26.2% (18%-37%, n 80)
+
+Summary, pairs within a recording (mean over the pairs; per pair type):
+  LC29H  all         mean 67.8% | machniecie L / P 53%, obrot / chodzenie 78%, przysiad / wstawanie 78%, reka / kolano 62%
+  LC29H  sides x el  mean 76.3% | machniecie L / P 59%, obrot / chodzenie 86%, przysiad / wstawanie 90%, reka / kolano 70%
+  LC29H  cone        mean 75.1% | machniecie L / P 64%, obrot / chodzenie 85%, przysiad / wstawanie 83%, reka / kolano 69%
+  LC29H  GPS only    mean 65.4% | machniecie L / P 54%, obrot / chodzenie 71%, przysiad / wstawanie 70%, reka / kolano 67%
+  Pixel  all         mean 78.8% | machniecie L / P 70%, obrot / chodzenie 84%, przysiad / wstawanie 93%, reka / kolano 68%
+  Pixel  sides x el  mean 79.7% | machniecie L / P 62%, obrot / chodzenie 88%, przysiad / wstawanie 95%, reka / kolano 73%
+  Pixel  cone        mean 79.6% | machniecie L / P 70%, obrot / chodzenie 88%, przysiad / wstawanie 93%, reka / kolano 68%
+  Pixel  GPS only    mean 71.8% | machniecie L / P 62%, obrot / chodzenie 78%, przysiad / wstawanie 84%, reka / kolano 64%

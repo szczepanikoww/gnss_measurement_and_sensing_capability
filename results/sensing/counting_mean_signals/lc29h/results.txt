@@ -1,7 +1,7 @@
 People counting - mean of 3 signals (methods.md 3.2, method 1) - LC29H
 ========================================================================
 
-Delta C/N0 against the neighbouring rest periods, 3 signals chosen leave-one-out, threshold from 86 pseudo-events of the background (5% false alarms). Indoors 1/2/3 persons recorded in blocks, outdoors 1/2 persons in random order. Numbers from LOG.md, part B, entries 2026-10-23 (indoor) and 2026-10-24 (outdoor).
+Delta C/N0 against the neighbouring rest periods, 3 signals chosen leave-one-out, threshold from 86 pseudo-events of the background (5% false alarms). Indoors 1/2/3 persons recorded in blocks, outdoors 1/2 persons in random order. Indoor numbers from LOG.md, part B, entry 2026-10-23. Outdoor 1 vs 2 persons from scripts/sensing/counting/time_control_mean_counting.py (time_control_mean_counting.txt in the parent folder, LOG.md entry 2026-12-05): the 3 signals are chosen again in every leave-one-out fold; time control = the same classifier on the rest periods labelled by stage.
 
 KEY NUMBERS
 -----------
@@ -12,7 +12,8 @@ KEY NUMBERS
   outdoor 24.10 (session b2, random)   N = 2: median -2.00 dB, detected 2/5, AUC 0.71
   indoor 17.10   number of persons 1/2/3, nearest centroid, leave-one-out (confounded with time - blocks): 67% (p 0.012)
   indoor 17.10   Spearman: response vs number of persons: +0.23 (p 0.42)
-  outdoor 24.10  1 vs 2 persons, nearest centroid, leave-one-out (chance 50%): 70% (7/10) (p 0.236)
+  outdoor 24.10  1 vs 2 persons, nearest centroid, leave-one-out (chance 50%): 40% (4/10, Wilson 17%-69%, permutation p 0.77);
+                 time control 56% (5/9, Wilson 27%-81%)
 Conclusion: presence is visible, the number of persons is not.
 Figure detection_by_number_of_persons.png: indoor session b only, Polish labels (report of 23.10).
 
@@ -21,3 +22,4 @@ FILES
   detection_by_number_of_persons.png
   detection_by_number_of_persons.csv  (5 rows)
   number_of_persons_tests.csv  (3 rows)
+  ../time_control_mean_counting.csv, .txt  outdoor 24.10 with time control (both devices)

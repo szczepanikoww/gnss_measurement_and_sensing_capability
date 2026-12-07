@@ -1,0 +1,12 @@
+Time leak, room 17.10 (classes in blocks): same movement, first vs last block (chance 50%)
+  LC29H  g1 wave L / wave R   class machniecie L   gap 11.6 min, 61 signals | same class, first vs last block: 64/100 64% (54%-73%)  same class, level control: 81/100 81% (72%-87%)  pair A vs B (usual task): 159/200 80% (73%-85%)  pair A vs B, level control: 144/200 72% (65%-78%)
+  LC29H  g2 arm up / knee up  class reka w gore    gap 11.6 min, 65 signals | same class, first vs last block: 68/100 68% (58%-76%)  same class, level control: 55/100 55% (45%-64%)  pair A vs B (usual task): 145/200 72% (66%-78%)  pair A vs B, level control: 161/200 80% (74%-85%)
+  LC29H  g3 squat / stand up  class przysiad       gap  0.7 min, 60 signals | same class, first vs last block: 57/89 64% (54%-73%)  same class, level control: 57/89 64% (54%-73%)  pair A vs B (usual task): 175/177 99% (96%-100%)  pair A vs B, level control: 154/177 87% (81%-91%)
+  LC29H  g4 turn / walk       class obrot          gap 14.9 min, 62 signals | same class, first vs last block: 74/100 74% (65%-82%)  same class, level control: 85/100 85% (77%-91%)  pair A vs B (usual task): 133/200 66% (60%-73%)  pair A vs B, level control: 160/200 80% (74%-85%)
+  Pixel  g1 wave L / wave R   class machniecie L   gap 11.6 min, 53 signals | same class, first vs last block: 80/100 80% (71%-87%)  same class, level control: 78/100 78% (69%-85%)  pair A vs B (usual task): 109/200 55% (48%-61%)  pair A vs B, level control: 132/200 66% (59%-72%)
+  Pixel  g2 arm up / knee up  class reka w gore    gap 11.6 min, 51 signals | same class, first vs last block: 65/100 65% (55%-74%)  same class, level control: 67/100 67% (57%-75%)  pair A vs B (usual task): 113/200 56% (50%-63%)  pair A vs B, level control: 125/200 62% (56%-69%)
+  Pixel  g3 squat / stand up  class przysiad       gap  0.7 min, 55 signals | same class, first vs last block: 61/89 69% (58%-77%)  same class, level control: 47/89 53% (43%-63%)  pair A vs B (usual task): 171/177 97% (93%-98%)  pair A vs B, level control: 129/177 73% (66%-79%)
+  Pixel  g4 turn / walk       class obrot          gap 14.9 min, 54 signals | same class, first vs last block: 76/100 76% (67%-83%)  same class, level control: 77/100 77% (68%-84%)  pair A vs B (usual task): 160/200 80% (74%-85%)  pair A vs B, level control: 152/200 76% (70%-81%)
+
+  same class, first vs last block: range 64%-80%, pooled 70% (545/778)
+  pair A vs B (usual task):        range 55%-99%, pooled 75%

@@ -30,9 +30,10 @@ lighting stand, about 0.28 m apart, and recorded at the same time. All data are 
   (open sky, data in `measurement_accuracy/open_sky_swietokrzyskie/2026-10-04/`) the receiver fell back to SPP six
   times between 11:18 and 11:49 UTC (444 s), then returned to Fix shifted by 1.4-1.9 m horizontally and about
   1.9 m vertically until the end of the session. The VRS station ID did not change and the NTRIP connection was
-  never lost, so the cause is wrong integer ambiguities. 04.10 is not used in the accuracy tables.
+  never lost, so the cause is wrong integer ambiguities. 04.10 is the second open-sky session of the accuracy
+  table (reference = median of the Fix epochs before the break, 11:18 UTC).
 - For comparison, the Pixel position computed by the phone is never below 10 cm:
-  - open sky 1.0 m (median),
+  - open sky 1.1 m (median),
   - next to buildings 2.4 m (05.10) and 2.7 m (06.10).
 
 ### 1.2. LC29H and Pixel 8 Pro in RTKLIB
@@ -44,21 +45,27 @@ RTKLIB EX 2.5.1 (rtklibexplorer): https://github.com/rtklibexplorer/RTKLIB/relea
   - **PPK** - after the session, with the VRS RINEX files ordered from ASG-EUPOS (POZGEO D).
 - Next to buildings RTKLIB is much worse than the software in the receivers. Signals reflected from buildings
   shift the position by up to about 60 m; the receiver firmware rejects them, RTKLIB does not.
-- **PPK of the LC29H** is weaker than live RTK also under open sky (03.10):
-  - Fix in 29% of the epochs (live RTK: 97%),
-  - all epochs: median 0.27 m, 95% within 0.50 m,
-  - Fix epochs only: median 2.6 cm, but 95% only within 35 cm (86% of the Fixes below 10 cm) - some Fixes are
-    wrong.
-  - Krakow: all epochs median 2.0 m (05.10) and 6.2 m (06.10); Fix epochs 1.37 m and 0.70 m; Fixes below 10 cm
-    24% (05.10) and 0% (06.10).
+- **PPK** - `scripts/measurement_accuracy/ppk_rtklib.ps1`, details and full table in
+  `results/measurement_accuracy/rtklib_ppk/README.md`. The base signal codes must be selected per base file
+  (`misc-rnxopt2`): the 03.10 and 06.10 VRS files use GPS L5Q / Galileo L1C, L5Q / BeiDou L5P, the 05.10 file the X
+  codes; a wrong selection silently drops Galileo of the base. Earlier runs made without this selection are kept
+  in `results/measurement_accuracy/rtklib_ppk/superseded/` and are not used.
+- **PPK of the LC29H:**
+  - open sky (03.10): Fix 89% (live RTK 97%), H50 of all epochs 1.3 cm, 99.8% of the Fixes below 10 cm,
+  - Krakow: Fix 28% (05.10) and 8% (06.10); H50 of the Fix epochs 8.6 cm and 4.8 m - weaker than live RTK,
+    especially on 06.10,
+  - control with GPS L1 + Galileo E1 only (no L5, no BeiDou): worse everywhere (03.10 Fix 34%, no Fix below 10 cm).
 - **Pixel in RTKLIB:**
-  - PPK Fixes are in practice wrong Fixes - none is below 10 cm,
-  - under open sky PPK is close to the position from the phone (0.74 m vs 1.02 m),
-  - next to buildings it is several times worse.
+  - PPK with fix-and-hold, mask 35: Fixes are wrong (none below 10 cm); H50 0.26 m (03.10), 14 m and 47 m (Krakow),
+  - float (no ambiguity resolution), mask 25 or none: 0.78-0.95 m under open sky (CI overlaps the phone's 1.10 m),
+    about 55-57 m in Krakow; a lower C/N0 mask lets more reflected signals in.
 - Single jumps of hundreds of metres make the mean and RMS meaningless, so the results are given as percentiles
-  (**H50 / H95** = median and 95th percentile of the horizontal error). The mean is reported as well, with 95%
-  confidence intervals from a moving-block bootstrap (60 s blocks, 500 resamples), for both Krakow days and the
-  open sky session.
+  (**H50 / H95** = median and 95th percentile of the horizontal error), with 95% confidence intervals from a
+  moving-block bootstrap with **900 s blocks** (wrong-Fix episodes last 7-15 min; 60 s blocks gave too narrow
+  intervals), 500 resamples. The mean is not reported. The accuracy table of the real-time solutions is in
+  `results/measurement_accuracy/receiver_positioning/accuracy_table/`.
+- The Pixel chipset fix is trimmed to the session window of the LC29H (03.10: the phone log started about 7 min
+  earlier, 3900 -> 3490 epochs) and duplicated time stamps are removed.
 - Reference points (no surveyed point was available): Krakow - median of the LC29H live RTK Fix epochs of both
   days (ground truth); open sky - median of the LC29H Fix epochs of the same session, so for the LC29H the open sky
   numbers describe precision, not accuracy. See `measurement_accuracy/reference/reference.md`.
@@ -134,7 +141,8 @@ fades, so it is not an artefact of the fade rule. Conclusion: a person at 1.5 m 
 2. outdoors: 1 or 2 persons, in random order.
 
 **Method 1 - mean of 3 signals** (as in presence detection): it shows that somebody is there, but not how many
-persons - neither in the room nor outdoors.
+persons - neither in the room nor outdoors. Outdoors (1 vs 2 persons, the 3 signals chosen again in every
+leave-one-out fold): LC29H 40% (4/10), Pixel 50% (5/10), chance 50%; time control 56% / 67%.
 
 **Method 2 - every signal as a WiFi CSI subcarrier.** L1 and L5 are separate subcarriers; the classifier uses all
 signals at once.
@@ -144,6 +152,9 @@ signals at once.
 | outdoors, 1 vs 2 persons | 80% | 90% |
 | room, 1/2/3 persons | 53% | 60% |
 
+Time control (the same classifier on the rest periods between the events, labelled by stage): outdoors 56% / 78%,
+room 7% / 0% (chance 50% and 33%).
+
 **Limits.** Only 10-15 events. The two receivers stand next to each other but do not see a common pattern
 (correlation about 0). Most likely the classifier learns the reflections of one particular arrangement of persons,
 not the number of persons. The GPSense reimplementation gives chance results (room 40-47%, outdoors 40-60%).
@@ -152,7 +163,9 @@ not the number of persons. The GPSense reimplementation gives chance results (ro
 
 8 gestures in 4 recordings of two classes each: wave left / wave right, arm up / knee up, squat / stand up, turn /
 walk. From 24.10 the classes inside a recording were cued in random order. On 17.10 (room) they were recorded in
-blocks, so the classes differ also by time; this session is **excluded** from the gesture results.
+blocks, so the classes differ also by time; this session is **excluded** from the gesture results. (Check: the
+same movement from the first and the last block of 17.10, 12-15 min apart, is told apart in 64-80% of the
+repetitions; `results/sensing/additional_analyses/`.)
 
 **How the results are scored.** With 8 classes a model can recognise the recording (time of day, satellites in the
 sky, C/N0 level) instead of the gesture: knowing the recording leaves two classes and gives up to 50% accuracy for
@@ -180,8 +193,9 @@ changes of all signals at once.
 - In the room the level control for squat / stand up is high (70-93%): part of that result is the change of body
   height, not the movement itself.
 
-**8 classes on another day** (S3, LC29H / Pixel): room 36-48% / 27-42%, outdoor 15-51% / 22-45%; significant on
-2 of 6 days for each receiver. The result comes mainly from squat and stand up.
+**8 classes on another day** (S3, LC29H / Pixel): mean over the 6 test days 37.5% (95% t-interval 24.1-51.0%) /
+33.8% (24.8-42.9%); room 36-48% / 27-42%, outdoor 15-51% / 22-45%; significant on 2 of 6 days for each receiver.
+The result comes mainly from squat and stand up.
 
 **Within one day (outdoor 24.10), each class vs the other classes:** squat / stand up AUC 0.99, walk about 0.9,
 hand waves and arm / knee 0.65-0.87. Turn: AUC 0.34 on the LC29H - **why AUC < 0.5:** the value is below the
@@ -209,8 +223,10 @@ Our data are 1 Hz. The paper uses 25 Hz receivers (97.6% for 8 activities); its 
 
 **Results:**
 - pairs within one recording: 53-58% on average (chance 50%); significant in 1 of 24 pairs per receiver,
-- 8 classes on another day: 8-18%, chance level (12.5%) on every day,
-- without phase, with more templates and with all constellations - no improvement,
+- 8 classes on another day: 8-18%, chance level (12.5%) on every day (mean over 6 days 11.4% / 12.1%),
+- ablation (pairs within a recording, LC29H / Pixel): base 53.9% / 55.5%; all systems, whole sky, every signal or
+  5 templates per class instead of one give 54.6-58.9%, all changes together 56.5% / 58.0% - no single step keeps
+  the method at chance level,
 - the first step of GPSense (which side of the body moved, left / right) is right in 45-51% of the cases, i.e. at
   chance.
 
@@ -269,7 +285,7 @@ rate. Nothing is learned, so the result does not depend on which satellites see 
 
 | Day | Stages |
 |---|---:|
-| 14.11 | 15/16 |
+| 14.11 | 16/16 |
 | 15.11 | 32/32 |
 
 - Error 0.01-0.28 breaths/min, on both receivers, in the room and outdoors; when the rhythm changes, the result

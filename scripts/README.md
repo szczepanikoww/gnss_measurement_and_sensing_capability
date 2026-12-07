@@ -1,34 +1,59 @@
 # Scripts
 
-The analysis and recording scripts used for the results in `results/`, all in this one folder. The code is the
-code that produced the results; comments and docstrings were removed and the paths were changed as described
-below. Nothing else was changed.
+Recording and analysis code behind the results in `results/`. The scripts are grouped by the goal they serve, in
+the same order as the top-level folders of the repository:
 
-## Paths
+```
+scripts/
+├── run.py                   launcher: runs any script below with all subfolders on the import path
+├── common/                  paths, data loaders and the RTCM3 MSM7 decoder shared by all analyses
+├── recording/               runs on the Raspberry Pi during the sessions
+├── measurement_accuracy/    goal 1: RTKLIB runs and accuracy statistics outdoors
+├── indoor_measurements/     goal 2: attenuation and positioning inside the building
+├── sensing/                 goal 3: confidence intervals and summary statistics
+│   ├── presence/
+│   ├── counting/
+│   ├── gestures/
+│   │   └── upsampling/
+│   └── breathing/
+├── figures/                 thesis figures assembled from the analysis results
+└── diagnostics/             data-quality checks (receiver clock, C/N0 resolution)
+```
 
-All paths go through `paths.py`:
+## Running a script
+
+The modules import each other by name across folders, so run them through the launcher:
+
+```
+python scripts/run.py <script> [arguments]       # e.g. python scripts/run.py reference_cross_day
+python scripts/run.py <script> --help             # options of a script, where it has any
+```
+
+`<script>` is a file name with or without `.py`; the launcher finds it in any subfolder, puts every subfolder on
+`sys.path` and runs it as `__main__`. The shell scripts (`.sh`, `.ps1`) are run directly.
+
+Requirements: Python 3.13 or newer with numpy, pandas, scipy and matplotlib (pyserial on the Raspberry Pi);
+RTKLIB EX 2.5.1 (`rnx2rtkp`) for the RTKLIB runs.
+
+## Paths and input data
+
+All paths go through `common/paths.py`:
 
 | Variable | Meaning | Default |
 |---|---|---|
-| `INZ_ROOT` | folder with the input data in the author's layout (`dane/...`, see below) | the repository folder |
-| `GNSS_RESULTS` | where every script writes its output | `results/script_outputs/` |
+| `INZ_ROOT` | folder with the raw input data in the author's working layout (see below) | the repository folder |
+| `GNSS_RESULTS` | where the analysis scripts write their output | `results/script_outputs/` |
 | `GNSS_CACHE` | cache files (`*.pkl`) | `cache/` |
-| `RTKLIB_DIR` / `RNX2RTKP` | RTKLIB EX 2.5.1 for `rtklib_run.sh` | - |
+| `GG_DANE` | gesture recordings of all days, for the scripts that compare days | - |
+| `GOAL1_FIGURES` | folder of the goal-1 figure code (`figures_goal1_v4/v5.py`), needed by `ppk_stats.py` | - |
 
-Output layout: `results/script_outputs/<analysis>/...` (for example `oddech_nowy_dzien/wyniki_okresowosc/`), and
-`results/script_outputs/sesje/<recording>/` for the scripts that analyse one recording (`table_a.py`,
-`auc_obecnosc*.py`, `breathing.py`, `breathing_rate.py`, `zebra.py`, `event_analysis.py`, `quick_b2.py`). Scripts that read
-the output of another script read it from there, so run them in the order of the table at the end. The RTKLIB
-configuration files come from `measurement_accuracy/config/` and `indoor_measurements/config/`.
-`results/script_outputs/` and `cache/` are not tracked by git.
+`results/script_outputs/` and `cache/` are not tracked by git. Inside them the scripts keep the folder names of the
+author's working layout (for example `gesty_nowy_dzien/`, `oddech_nowy_dzien/`, `sesje/<recording>/`); the curated
+results in `results/<goal>/<method>/<device>/` were copied from there. Scripts that read the output of another
+script read it from `results/script_outputs/`, so run them in the order of the last table below.
 
-The recording scripts (`rtk_watch.py`, `pilot.py`) run on the Raspberry Pi and write the recordings to `~/sesje`;
-`gga_from_raw.py` writes `gga.csv` next to `raw.bin` (input data, not a result).
-
-## Input data layout
-
-Except for `reference_cross_day.py`, which reads this repository, the scripts read the data in the author's
-layout under `INZ_ROOT`:
+Most analysis scripts read the raw recordings in the author's working layout under `INZ_ROOT`. The recordings are
+the same as in this repository, only arranged differently:
 
 | This repository | Author's layout under `INZ_ROOT` |
 |---|---|
@@ -39,155 +64,180 @@ layout under `INZ_ROOT`:
 | `sensing/room_session_3/`, `outdoor_session_2/` (14.11) | `dane/1411/` (`sw-*` = room, `og-*` = garden) |
 | `sensing/room_session_4/`, `outdoor_session_3/` (15.11) | `dane/1511/` (`sw-*` = room, `og-*` = garden) |
 | `measurement_accuracy/`, `indoor_measurements/` | `dane/malina_0211/sesje/<YYYYMMDD_HHMMSS_name>/`, ASG-EUPOS files in `dane/malina_0211/order_*/` |
-| local copies of the breathing / gesture data | `skrypty/<analysis>/dane/` |
 
 Inside a recording folder the scripts expect the files as recorded: `raw.bin`, `raw_f3_251.obs` / `.nav`,
-`zdarzenia.csv`, `fazy.csv`, `protokol.txt`, and the Pixel `gnss_log_*.txt`.
+`zdarzenia.csv`, `fazy.csv`, `protokol.txt` and the Pixel `gnss_log_*.txt`. The following scripts read this
+repository directly and need no `INZ_ROOT`: `reference_cross_day.py`, `aggregate_sensing_results.py`, the
+upsampling scripts and `figure_inner_room_lost.py`.
 
-## Naming
-
-All scripts have English names (they used to be Polish). The two shared helper modules that existed in two
-versions are `common.py` (formerly `wspolne.py`, 17.10 / 24.10 analyses) and `commonv2.py` (formerly
-`wspolne_0811.py`, the 08.11 supplements); in the same way `msm7v2.py` was `msm7_0811.py`, and
-`breathing_new_day_v1.py` / `breathing_new_day_v2.py` were `oddech_1411.py` / `oddech_1511.py`. Dates were removed
-from the other names. Output folder names under `results/script_outputs/` were left unchanged.
+Function and variable names inside the code, and the class labels in some outputs, are in Polish (for example
+`MACHNIJ_LEWA` = wave with the left arm); the stage names are explained in the top-level `README.md`.
 
 ## Script reference
 
-### Infrastructure
+### `common/`
 
 | Script | What it does |
 |---|---|
-| `paths.py` | Resolves input, output and cache folders (`INZ_ROOT`, `GNSS_RESULTS`, `GNSS_CACHE`); maps each started script to its shared output key. |
-| `common.py` | Shared loader for the 17.10 / 24.10 analyses: session table, LC29H (`raw.bin`) and Pixel log readers, C/N0 matrices, cache. |
-| `commonv2.py` | Newer version of the loader (08.11 supplements, 13.11-15.11 days): adds carrier phase and more sessions. |
-| `msm7.py`, `msm7v2.py` | RTCM3 MSM7 decoder for `raw.bin` (pseudorange, carrier phase, C/N0 per satellite and band); `v2` is the later copy used with `commonv2.py`. |
-| `reference_cross_day.py` | Compares the receiver position between the two Krakow days against the ground-truth point. |
+| `paths.py` | Resolves input, output and cache folders (`INZ_ROOT`, `GNSS_RESULTS`, `GNSS_CACHE`), finds scripts in the subfolders and maps each started script to its output folder. |
+| `common.py` | Loader for the 17.10 / 24.10 analyses: session table, LC29H (`raw.bin`) and Pixel log readers, C/N0 matrices, cache. |
+| `commonv2.py` | Extended loader for the later days (13.11-15.11): adds carrier phase and the newer sessions. |
+| `msm7.py`, `msm7v2.py` | RTCM3 MSM7 decoder for `raw.bin` (pseudorange, carrier phase, C/N0 per satellite and band); `msm7v2.py` is the copy used with `commonv2.py`. |
 
-### Recording (Raspberry Pi)
+### `recording/` (Raspberry Pi)
 
 | Script | What it does |
 |---|---|
-| `rtk_watch.py` | Records the LC29H stream and logs RTK status (fix / float / SPP) during a positioning session. |
-| `pilot.py` | Protocol runner for the sensing recordings: prompts stages (gestures, breathing, counting), writes `zdarzenia.csv`, `fazy.csv`, `protokol.txt`. |
-| `gga_from_raw.py` | Extracts GGA sentences from `raw.bin` into `gga.csv` (position quality, satellites, HDOP). |
+| `rtk_watch.py` | NTRIP client for the LC29H: passes the ASG-EUPOS corrections to the module over the serial port, sends a GGA sentence to the caster every 10 s, records the whole output stream to `raw.bin` and logs the RTK status. |
+| `pilot.py` | Protocol runner for the sensing recordings: cues the stages (sound + screen) and writes `zdarzenia.csv`, `fazy.csv`, `protokol.txt`. |
+| `gga_from_raw.py` | Extracts the GGA sentences from `raw.bin` into `gga.csv` (position quality, satellites, HDOP). |
 
-### Positioning accuracy and indoor measurements
+The recording scripts write to `~/sesje` on the Raspberry Pi.
+
+### `measurement_accuracy/` (goal 1)
 
 | Script | What it does |
 |---|---|
 | `stat_robust.py` | Robust horizontal / vertical error statistics (H50, H68, H95, share below 10 cm / 1 m / 5 m) of `.pos` files against a reference point. |
-| `rtklib_run.sh` | Runs RTKLIB `rnx2rtkp` (PPK and SPP variants) on the 03.10 session. |
-| `spp_goal2.sh` | Runs RTKLIB SPP on the indoor-measurement windows with several elevation masks and SNR weighting. |
-| `spp_goal2_table.py` | Summarises the SPP results of `spp_goal2.sh` into tables. |
-| `fw_goal2.py` | Indoor-positioning statistics for the goal-2 windows (reference, closed / open window, basement, ...). |
-| `attenuation_goal2.py` | C/N0 attenuation indoors versus the open-sky reference per system and band. |
-| `lost_satellites.py` | Counts satellites tracked outdoors but lost indoors (elevation cut, tracking share). |
-| `figures_goal2.py` | Thesis figures of goal 2: C/N0 attenuation inside the building per signal, elevation band, sky plot and time. |
+| `reference_cross_day.py` | Krakow reference check: LC29H Fix epochs of each day against the ground truth and against the median of the other day. |
+| `ppk_rtklib.ps1` | PPK of both receivers in RTKLIB for 03.10, 05.10 and 06.10, with the signal-code selection that matches each ASG-EUPOS base file (PowerShell: `-In <unpacked inputs> -Day 0310 [-Rnx rnx2rtkp.exe]`). |
+| `ppk_stats.py` | Statistics of the PPK runs with block-bootstrap intervals -> `results/measurement_accuracy/rtklib_ppk/ppk_stats.csv`. |
+| `rtklib_run.sh` | RTKLIB runs of 03.10: SPP of the Pixel with C/N0 masks 35 and 40 (`spp35_0310.pos`, `spp40_0310.pos`) and the earlier LC29H PPK (`ppk_f9p_251.pos`, superseded by `ppk_rtklib.ps1`). |
 
-### Presence and counting
+### `indoor_measurements/` (goal 2)
 
 | Script | What it does |
 |---|---|
-| `event_analysis.py` | Per-recording event analysis: reads LC29H and Pixel data, cuts event windows and computes C/N0 responses. |
-| `table_a.py` | Presence-detection tables (variants A/B/C of satellite selection, false-alarm control, per-distance / per-time results). |
+| `attenuation_goal2.py` | C/N0 attenuation indoors against the outdoor C/N0(elevation) curve, per system and band. |
+| `lost_satellites.py` | Satellites tracked outdoors but lost indoors (per epoch, by elevation). |
+| `figure_inner_room_lost.py` | Attenuation per elevation band next to the share of lost observations, one figure per receiver. |
+| `spp_goal2.sh` | RTKLIB SPP in the indoor windows with elevation masks 10 / 20 / 30 deg, with and without the C/N0 mask. |
+| `spp_goal2_table.py` | Summarises the SPP solutions of `spp_goal2.sh` into tables. |
+| `fw_goal2.py` | Statistics of the positions reported by the receivers indoors (reference, window closed / open, inner room, basement). |
+
+### `sensing/` (goal 3)
+
+| Script | What it does |
+|---|---|
+| `ci_sensing.py` | Confidence intervals for the sensing results (Wilson, Hanley-McNeil). |
+| `aggregate_sensing_results.py` | Summary statistics over the existing sensing results: gestures on all test days, breathing in windows, counting with time control -> `results/sensing/additional_analyses/`. |
+
+#### `sensing/presence/`
+
+| Script | What it does |
+|---|---|
+| `event_analysis.py` | Reads LC29H and Pixel data of one recording, cuts the event windows and computes the C/N0 responses. |
+| `presence_tables.py` | Presence detection tables: selection of the 3 signals, false-alarm control, results per distance and per duration. |
 | `auc_presence.py` | AUC (ROC) of presence detection with Hanley-McNeil intervals. |
-| `ci_sensing.py` | Confidence intervals for the sensing results. |
-| `zebra.py` | Event-timeline ("zebra") plots of a recording. |
-| `people_b.py` | People counting (0-3) from mean C/N0 signals, session B. |
-| `quick_b2.py` | Fast re-run of the counting analysis for the 24.10 `b2` recording. |
-| `counting_csi.py` | People counting where each satellite is treated as a Wi-Fi-CSI-like subcarrier (linear amplitude), with permutation tests. |
-| `data_counting.py` | Data loader for `counting_csi.py`. |
+| `auc_presence_figures.py` | Figures that explain the AUC below 0.5 at 1.5 m. |
+| `zebra.py` | Event-timeline plots of a recording. |
 
-### Gestures
+#### `sensing/counting/`
 
 | Script | What it does |
 |---|---|
-| `gestures.py`, `gestures8.py` | Gesture classification core (pairs of classes, 8 classes) used by the GPSense gesture analyses. |
-| `data_gpsense_gestures.py` | Data loader for the GPSense gesture analyses (sessions g1-g4, L1 / L5 wavelengths). |
-| `gpsense_gestures.py` | GPSense gesture detection on the 17.10 / 24.10 recordings. |
-| `phase_finesat.py` | LC29H carrier phase processed with the FineSat method for gestures. |
-| `gestures_interpolation.py` | Gesture analysis with interpolated signals; writes the per-pair tables and figures. |
-| `data_gestures.py`, `gestures_csi.py` | Loader and per-class analysis with satellite = subcarrier (Wi-Fi CSI style). |
-| `gestures_csi_rotation.py` | Same as `gestures_csi.py` with the two turn classes merged into one `OBROT`. |
-| `auc_rotation.py` | AUC with permutation null for the turn gestures. |
-| `gestures_new_day.py` | Gestures on a new recording day with the old days as training data. |
-| `gestures_new_day_3methods.py` | The same with three detection methods compared. |
-| `gestures_scenarios.py` | Train/test scenarios across days (room / garden) for the 13.11 and 14.11 data. |
-| `gestures_8class_without_first_session.py` | 8-class classification without the first (17.10) session, adding the 15.11 days. |
-| `gestures_pairs_in_recording.py` | Pair-wise gesture classification inside a single recording. |
-| `confusion_matrices_percent.py` | Row-normalised confusion matrices (percent) for the gesture results. |
-| `plots_gg.py` | Accuracy plot: original DTW-8 vs GPSense 1:1 vs BEST for the gestures g1-g4 (called by `gpsense_gestures.py`). |
-| `plots_a9.py` | Plots for the interpolation analysis: accuracy 1 Hz vs 25 Hz and an example squat (called by `gestures_interpolation.py`). |
+| `counting_mean_signals_room.py` | Counting 1 / 2 / 3 persons from the mean of 3 signals, room 17.10. |
+| `counting_all_signals_garden.py` | Counting 1 vs 2 persons in the garden 24.10 from the vector of C/N0 changes of all signals. |
+| `time_control_mean_counting.py` | Garden 24.10: the mean-of-3-signals classifier as described in the thesis and the all-signal classifier, each with its time control. |
+| `counting_csi.py`, `data_counting.py` | Counting with every signal as a WiFi CSI subcarrier (linear amplitude), permutation tests; and its data loader. |
+| `counting_mean_signals_figure.py` | Approximate English re-drawing of the counting figure (does not read data; see its docstring). |
 
-### Breathing
+#### `sensing/gestures/`
 
 | Script | What it does |
 |---|---|
-| `breathing.py` | Breathing-rate analysis of one recording (C/N0 and carrier phase, band 0.1-0.5 Hz, spectral estimation). |
-| `breathing_rate.py` | Breathing-rate estimator with whitened spectrum and cycle counting. |
-| `breathing_csi.py`, `data_breathing.py` | Breathing with satellite = subcarrier approach, and its data loader. |
-| `gpsense_core.py` | GPSense core for breathing (25 Hz, phase + C/N0 per satellite, GPS and BDS). |
-| `gpsense_breathing.py` | GPSense breathing analysis (1:1 amplitude peaks). |
-| `breathing_new_day_3methods.py` | Three breathing-rate methods compared on a new day (windowed, with margin). |
-| `breathing_new_day_v1.py`, `breathing_new_day_v2.py` | Run the three-method analysis on the 14.11 data (v1) and add the 15.11 sessions (v2). |
-| `breathing_rhythm_error.py` | Error of the estimated rate against the metronome rhythm (7.5 and 6 per minute). |
-| `breathing_rate_per_satellite.py` | Breathing rate per satellite within a tolerance of +-1 per minute (15.11 sessions). |
-| `gpsense_breathing_spectrum.py` | Spectra of the GPSense signal compared with `breathing_rate.py` (15.11). |
-| `breathing_periodicity.py` | Periodicity of breathing in windows (whole stage and shorter windows) with several methods. |
-| `breathing_periodicity_stage_control.py` | Control for `breathing_periodicity.py` using the stage windows. |
-| `same_satellite.py` | Checks whether the same satellite is selected by different methods (sky-region thresholds). |
+| `data_gestures.py`, `gestures_csi.py` | Loader and per-class analysis with signal = subcarrier (WiFi CSI style): AUC against rest and against the other classes. |
+| `gestures_csi_rotation.py` | The same with the two turn classes merged into one. |
+| `auc_rotation.py` | Turn vs walk: AUC with a permutation null. |
+| `gestures_pairs_in_recording.py` | Main gesture result: pairs of classes within one recording (interleaved split, both ways). |
+| `gestures_new_day.py`, `gestures_new_day_3methods.py` | 8 classes on a day not used for training; three methods compared. |
+| `gestures_scenarios.py`, `gestures_new_day_v2.py` | Training / test scenarios across days and places (S1, S3). |
+| `gestures_8class_without_first_session.py` | 8 classes on every test day, without the 17.10 session. |
+| `confusion_matrices_percent.py` | Row-normalised confusion matrices (percent). |
+| `gestures.py`, `gestures8.py` | Classification core (pairs, 8 classes) used by the GPSense gesture analyses. |
+| `data_gpsense_gestures.py` | Data loader for the GPSense gesture analyses (L1 / L5 wavelengths). |
+| `gpsense_gestures.py` | Reconstructed GPSense for gestures. |
+| `phase_finesat.py` | LC29H carrier phase processed with the FineSat method. |
+| `gestures_interpolation.py` | Gestures with interpolated signals: per-pair tables and figures. |
+| `plots_gpsense_gestures.py`, `plots_interpolation.py` | Plots called by `gpsense_gestures.py` and `gestures_interpolation.py`. |
+| `gestures_time_leak.py` | Time leak in the 17.10 session: the same movement from the first vs the last block. |
+| `gestures_csi_window6.py`, `gestures_csi_rotation_window6.py`, `auc_rotation_window6.py` | `gestures_csi.py`, `gestures_csi_rotation.py` and `auc_rotation.py` with the gesture window +1...+6 s. |
+| `gpsense_ablation.py` | Ablation of the reconstructed GPSense (systems, part of the sky, signal choice, number of templates). |
+| `gestures_dtw_1hz.py` | Plain DTW on the 1 Hz z-scores of all signals. |
+| `gestures_geometric_groups.py` | All-signal pattern with features in geometric groups of signals, and with GPS only. |
+| `upsampling/upsampling_methods.py` | The 13 upsampling methods (1 Hz -> 25 Hz), data access, statistics. |
+| `upsampling/gpsense_upsampling.py`, `upsampling/pairs_upsampling.py` | GPSense and signal = subcarrier with every upsampling method. |
+| `upsampling/table_upsampling.py` | Summary table of both upsampling analyses. |
 
-### Thesis figures and diagnosis b1
-
-Status: the figure scripts (`external_style.py`, `figures_*.py`, `all_figures_v2.py`, `all_figures_v3.py`) import
-`thesis_style.py` and the fonts in `fonts/`, which are not in this folder at the moment, so these scripts do not run
-until the style module is added back. `lost_satellites.py` imports `figures_goal2.py` and is affected too. The
-diagnosis b2 / b3 / b5 scripts and `figures_diagnosis.py` were removed (they need the `cache_b2` pickles built from
-local data that is not included); `all_figures_v3.py` no longer has the `diagnosis` step.
+#### `sensing/breathing/`
 
 | Script | What it does |
 |---|---|
-| `external_style.py` | The English restyling of figures produced by analysis scripts. |
-| `figures_thesis.py` | Thesis figures of goals 1-3 and the sensing chapters, drawn from the results of the analysis scripts. |
-| `figures_goal2.py` | Goal 2: C/N0 attenuation inside the building per signal, elevation band, sky plot and time. |
-| `figures_scatter.py` | Scatter plots of the receiver position (Krakow sessions, open sky). |
-| `figures_signals.py` | Figures that show the signals themselves (C/N0 images, spectra, sky plots). |
-| `figures_setup.py` | Schematic figures of the measurement setups, gesture pictograms and the breathing / presence / counting layouts. |
-| `all_figures_v2.py`, `all_figures_v3.py` | Build all thesis figures in one run: `v2` is the base (goal 1, goal 2, gestures, breathing), `v3` adds the later figures and confidence intervals. |
-| `auc_presence_figures.py` | Figures that explain why the presence AUC at 1.5 m is below 0.5. |
-| `breathing_rate_phase.py` | Breathing rate from the carrier phase (v1.1): whitened spectrum, windows of 90 s, H threshold from the control. |
-| `gestures_new_day_v2.py` | Runs the scenarios of `gestures_scenarios.py` for the sessions of the later day. |
-| `b1_data.py`, `b1_report.py`, `b1_figure.py` | Diagnosis b1: clock and C/N0 resolution checks (GSV vs MSM7, Raspberry clock, gesture-window energy). |
+| `breathing.py` | Breathing analysis of one recording (C/N0 and carrier phase, band 0.1-0.5 Hz, spectral estimate). |
+| `breathing_rate.py` | Breathing rate from the whitened, summed spectrum of all signals (main breathing method). |
+| `breathing_csi.py`, `data_breathing.py` | Breathing with signal = subcarrier, and its data loader. |
+| `gpsense_core.py`, `gpsense_breathing.py` | Reconstructed GPSense for breathing (25 Hz, phase + C/N0, GPS and BDS) and its analysis. |
+| `breathing_new_day_3methods.py` | Three breathing-rate methods compared on a new day. |
+| `breathing_new_day_v1.py`, `breathing_new_day_v2.py` | The three-method analysis on 14.11 (v1) and with the 15.11 sessions added (v2). |
+| `breathing_rhythm_error.py` | Error of the estimated rate against the metronome (7.5 and 6 per minute). |
+| `breathing_rate_per_satellite.py` | Breathing rate per satellite within +-1 per minute. |
+| `gpsense_breathing_spectrum.py` | Spectra of the GPSense signal compared with `breathing_rate.py`. |
+| `breathing_periodicity.py` | Periodicity-based signal selection (M1, M2) in 60 s windows and whole stages, with controls. |
+| `breathing_periodicity_stage_control.py` | Control of `breathing_periodicity.py` on whole-stage windows of the empty background. |
+| `same_satellite.py` | Checks whether different methods select the same satellite. |
+| `breathing_rate_phase.py` | Breathing rate from the carrier phase (whitened spectrum, 90 s windows). |
 
-## Notes
+### `figures/`
 
-- Python 3.13 or 3.14 (`py.exe -3.14 <script>.py`) with numpy, pandas 3.0, scipy and matplotlib; pyserial on the
-  Raspberry Pi. `--help` lists the options of a script.
-- Four modules had the same name in different analyses and were renamed: `data_gestures.py`, `data_breathing.py`,
-  `data_counting.py` (all three were `dane.py`) and `msm7v2.py` (the older `msm7.py`).
-- Modules that were used by two analyses (`gpsense_gestures.py`, `data_gpsense_gestures.py`, `gestures_interpolation.py`,
-  `plots_gg.py`, `msm7.py`, `phase_finesat.py`, `gestures.py`, `gestures8.py`, `common.py`, `commonv2.py`) take
-  their data and output folder from the script that was started (`paths.klucz_wspolny`).
-- `attenuation_goal2.py`, `fw_goal2.py`, `spp_goal2_table.py` and `quick_b2.py` run when they are started or imported
-  (no `main()`); `stat_robust.py` takes the reference point and the `.pos` files as arguments.
+| Script | What it does |
+|---|---|
+| `make_figures.py` | Builds all thesis figures in one run (steps per goal, confidence intervals); uses `make_figures_base.py`. |
+| `make_figures_base.py` | Base of the figure build: goal 1, goal 2, gestures, breathing. |
+| `figures_thesis.py` | Result figures of goals 1-3. |
+| `figures_goal2.py` | Goal 2: attenuation per signal and elevation band, sky plot, C/N0 in time. |
+| `figures_scatter.py` | Scatter plots of the receiver positions. |
+| `figures_signals.py` | Figures of the signals themselves (C/N0 images, spectra). |
+| `figures_setup.py` | Schematic figures of the setups and gesture pictograms. |
+| `external_style.py` | English restyling of figures produced by the analysis scripts. |
+
+### `diagnostics/`
+
+| Script | What it does |
+|---|---|
+| `clock_cn0_check_data.py`, `clock_cn0_check_report.py`, `clock_cn0_check_figure.py` | Clock and C/N0 resolution checks: GSV vs MSM7 C/N0, Raspberry Pi clock, energy in the gesture windows. |
 
 ## Which script produced which result
 
 | `results/...` | Scripts |
 |---|---|
-| `measurement_accuracy/receiver_positioning` | `rtk_watch.py` (recording), `stat_robust.py` (both Krakow days), `all_figures_v3.py` steps `goal1`, `goal1_cdf`, `ci`, `reference_cross_day.py` |
-| `measurement_accuracy/rtklib_ppk`, `rtklib_spp` | `rtklib_run.sh` (03.10), `stat_robust.py`, `all_figures_v3.py` |
-| `indoor_measurements/attenuation` | `attenuation_goal2.py`, `lost_satellites.py`, `all_figures_v3.py` steps `goal2`, `goal2_sats` |
-| `indoor_measurements/indoor_positioning` | `spp_goal2.sh`, then `spp_goal2_table.py`, then `fw_goal2.py`; `gga_from_raw.py` (`gga.csv` of the inner room and basement) |
-| `sensing/presence` | `table_a.py`, `auc_presence.py`, `auc_presence_figures.py`, `ci_sensing.py` |
-| `sensing/counting_mean_signals` | `people_b.py`, `quick_b2.py` |
+| `measurement_accuracy/receiver_positioning` | `rtk_watch.py` (recording), `stat_robust.py`, `reference_cross_day.py`, `make_figures.py` (steps `goal1`, `goal1_cdf`, `ci`); `accuracy_table/`: goal-1 figure code (see its README) |
+| `measurement_accuracy/rtklib_ppk` | `ppk_rtklib.ps1`, then `ppk_stats.py` |
+| `measurement_accuracy/rtklib_spp` | `rtklib_run.sh` (03.10), `stat_robust.py`, `make_figures.py` |
+| `indoor_measurements/attenuation` | `attenuation_goal2.py`, `lost_satellites.py`, `figure_inner_room_lost.py`, `make_figures.py` (steps `goal2`, `goal2_sats`) |
+| `indoor_measurements/indoor_positioning` | `spp_goal2.sh`, then `spp_goal2_table.py`, then `fw_goal2.py`; `gga_from_raw.py` (`gga.csv` of the inner room and the basement) |
+| `sensing/presence` | `presence_tables.py`, `auc_presence.py`, `auc_presence_figures.py`, `ci_sensing.py` |
+| `sensing/counting_mean_signals` | `counting_mean_signals_room.py` (room 17.10), `time_control_mean_counting.py` (garden 24.10) |
 | `sensing/counting_wifi_csi` | `counting_csi.py`, `ci_sensing.py` |
 | `sensing/gestures_wifi_csi` | `gestures_pairs_in_recording.py`, `gestures_8class_without_first_session.py` (uses `gestures_scenarios.py`, `gestures_new_day_3methods.py`), `confusion_matrices_percent.py`; `gestures_csi.py`, `gestures_csi_rotation.py`, `auc_rotation.py` |
-| `sensing/gestures_gpsense` | `gpsense_gestures.py`, the scripts above for pairs / 8 classes |
+| `sensing/gestures_gpsense` | `gpsense_gestures.py`, and the scripts above for pairs and 8 classes |
 | `sensing/breathing_gpsense` | `breathing_periodicity.py`, then `breathing_periodicity_stage_control.py`; `gpsense_breathing_spectrum.py` |
 | `sensing/breathing_rate` | `breathing_rate.py`, `breathing_rate_per_satellite.py`, `breathing_new_day_v1.py`, `breathing_new_day_v2.py`, `same_satellite.py`; `figures_signals.py` (`sb_spectrum_*`) |
-| `sensing/*/zdarzenia.csv`, `fazy.csv` | `pilot.py` |
+| `sensing/additional_analyses` | see `results/sensing/additional_analyses/README.md` |
+| `sensing/upsampling_methods` | `gpsense_upsampling.py`, `pairs_upsampling.py`, `table_upsampling.py` |
+| `sensing/*/zdarzenia.csv`, `fazy.csv`, `protokol.txt` | `pilot.py` |
 
-The numbers of `counting_mean_signals` and a few numbers drawn in `figures_thesis.py` were typed in from earlier
-runs of the scripts listed above.
+## Known limitations
+
+- The figure scripts in `figures/` (and `lost_satellites.py`, which imports `figures_goal2.py`) import the thesis
+  style module `thesis_style.py` and its fonts, which are not part of this repository, so they do not run without
+  it. The numbers shown in the figures come from the analysis scripts and are in `results/`.
+- `ppk_stats.py` and the table in `results/measurement_accuracy/receiver_positioning/accuracy_table/` rely on the
+  goal-1 figure code of the thesis (`figures_goal1_v4/v5.py`), which is not included.
+- A few numbers are not written to a file by any script and were taken from the console output of earlier runs:
+  the indoor counting results of `counting_mean_signals_room.py` and some numbers drawn in `figures_thesis.py`.
+  `LOG.md`, part B, lists every such number with its source.
+- `attenuation_goal2.py`, `fw_goal2.py`, `spp_goal2_table.py` and `counting_all_signals_garden.py` run their
+  analysis when imported (they have no `main()`); `stat_robust.py` takes the reference point and the `.pos` files
+  as arguments.
+- Comments and docstrings were removed from the older scripts when they were copied into this repository. Apart
+  from that, and from the paths going through `paths.py`, the code is the code that produced the results.
